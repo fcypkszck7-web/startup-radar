@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-11-28",
+ "abgerufen": "2026-11-29",
  "koepfe": [
   "Top Beiträge",
+  "Weniger Autodiebstähle: Warum die Kasko trotzdem teuer bleibt",
   "20 % billiger: Chinesische E-Lkw gibt es in Deutschland bald zur Miete",
   "SPS 2026: Automatisierer setzen auf Wachstum und Kooperationen",
   "Tesla greift nach EMAG: Wie begehrt Deutschlands industrielles Know-how ist",
   "Wasserstoff in 1500 m Tiefe: Uniper testet neue Speichertechnik",
-  "3500 E-Autos und Wärmepumpen helfen dem Stromnetz, die Besitzer merken das kaum",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
+  "Weniger Autodiebstähle: Warum die Kasko trotzdem teuer bleibt",
   "20 % billiger: Chinesische E-Lkw gibt es in Deutschland bald zur Miete",
   "SPS 2026: Automatisierer setzen auf Wachstum und Kooperationen",
   "Tesla greift nach EMAG: Wie begehrt Deutschlands industrielles Know-how ist",
-  "Wasserstoff in 1500 m Tiefe: Uniper testet neue Speichertechnik",
   "Firmenprofile"
  ],
  "links": [
@@ -50,6 +50,16 @@
   {
    "text": "Digitalisierung Bau",
    "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "Weniger Autodiebstähle: Warum die Kasko trotzdem teuer bleibt",
+   "url": "https://www.ingenieur.de/weniger-autodiebstaehle-warum-die-kasko-trotzdem-teuer-bleibt-15122c0c-88a1-4b5e-8714-9f8d0ebed22a/",
    "extern": false
   },
   {
@@ -90,16 +100,6 @@
   {
    "text": "Wasserstoff in 1500 m Tiefe: Uniper testet neue Speichertechnik",
    "url": "https://www.ingenieur.de/wasserstoff-in-1-500-m-tiefe-uniper-testet-neue-speichertechnik-9b379eef-8e9a-4b42-a142-28c6148587d6/",
-   "extern": false
-  },
-  {
-   "text": "Stromnetze",
-   "url": "https://www.ingenieur.de/stromnetze/",
-   "extern": false
-  },
-  {
-   "text": "3500 E-Autos und Wärmepumpen helfen dem Stromnetz, die Besitzer merken das kaum",
-   "url": "https://www.ingenieur.de/3500-e-autos-und-warmepumpen-helfen-dem-stromnetz-die-besitzer-merken-das-kaum-08a96795-043d-4e16-a76b-ac11dbce15bc/",
    "extern": false
   },
   {
@@ -188,88 +188,8 @@
    "extern": true
   },
   {
-   "text": "mehr zu Produktmanager &#8211; Infantry Fighting Systems (w/m/d) bei HENSOLDT (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/produktmanager-infantry-fighting-systems-w-m-d-064655960?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Ingenieur/in oder Techniker/in für unseren Straßenbau und unsere Ingenieurbauwerke (w/m/d) bei Stadt Hemer (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/ingenieur-in-oder-techniker-in-fuer-unseren-strassenbau-und-unsere-ingenieurbauwerke-w-m-d-064666063?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Prozesstechniker (m/w/d) Kunststofftechnik bei Diehl Metal Applications GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/prozesstechniker-m-w-d-kunststofftechnik-064757113?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Chemiker / Ingenieur Normungsarbeit &#8211; Wasser / Chemie (m/w/d) bei BRITA (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/chemiker-ingenieur-normungsarbeit-wasser-chemie-m-w-d-064753650?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Ingenieur / Techniker (m/w/d) HKLS im Bundesbau bei Gebäudemanagement Schleswig-Holstein (GMSH) (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/ingenieur-techniker-m-w-d-hkls-im-bundesbau-064759468?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Ingenieurin (m/w/d) für Raumlufttechnik bei Gebäudemanagement Schleswig-Holstein (GMSH) (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/ingenieurin-m-w-d-fuer-raumlufttechnik-064759467?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Projektleiterin (w/m/d) Tunnelbauprojekte bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektleiterin-w-m-d-tunnelbauprojekte-064825186?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Spezialist Planung Bauwerke (m/w/d) bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/spezialist-planung-bauwerke-m-w-d-064837385?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Bauingenieur Brückenbau/Konstruktiver Ingenieurbau &#8211; Bauüberwachung (m/w/d) bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/bauingenieur-brueckenbau-konstruktiver-ingenieurbau-bauueberwachung-m-w-d-064837387?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Büroleitung Ingenieurbüro (m/w/d) Perspektive Geschäftsführung bei ARINA GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/bueroleitung-ingenieurbuero-m-w-d-perspektive-geschaeftsfuehrung-064839380?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Ingenieur zentrale Leittechnik (m/w/d) bei Thyssengas GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/ingenieur-zentrale-leittechnik-m-w-d-064839449?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Systems Engineer (m/w/d) &#8211; Sonar &#038; Signalverarbeitung bei ELAC SONAR GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/systems-engineer-m-w-d-sonar-signalverarbeitung-064841736?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Tischlermeister / Holztechniker (w/m/d) für die Arbeitsvorbereitung bei Dula-Werke Dustmann & Co. GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/tischlermeister-holztechniker-w-m-d-fuer-die-arbeitsvorbereitung-064843362?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Projektingenieur (m/w/d) Freileitungstrassierung bei FUCHS EuroTrass (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektingenieur-m-w-d-freileitungstrassierung-064843903?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
    "text": "mehr zu Bereichsleiter*in Elektrotechnik im Gebäudebetrieb bei Deutsche Rentenversicherung Bund (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/bereichsleiter-in-elektrotechnik-im-gebaeudebetrieb-064296819?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Projektleitung Haustechnik / Technische Gebäudeausrüstung (TGA) &#8211; Neubau &#038; Modernisierung (w/m/d) bei STADT UND LAND Wohnbauten-Gesellschaft ",
-   "url": "https://jobs.ingenieur.de/job/projektleitung-haustechnik-technische-gebaeudeausruestung-tga-neubau-modernisierung-w-m-d-064402599?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Entwicklungsingenieur Leistungselektronik (all genders) bei VINCORION Advanced Systems GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/entwicklungsingenieur-leistungselektronik-all-genders-064402788?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -285,6 +205,86 @@
   {
    "text": "mehr zu Senior Solution Architect Enterprise Cloud Platform (m/w/d) bei WIRTGEN GmbH (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/senior-solution-architect-enterprise-cloud-platform-m-w-d-064473151?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Software-Ingenieur (m/w/d) Elektrotechnik &#8211; mobile Arbeitsmaschinen bei WIRTGEN GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/software-ingenieur-m-w-d-elektrotechnik-mobile-arbeitsmaschinen-064473150?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Werkleiter (w/m/d) bei WITTENSTEIN SE (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/werkleiter-w-m-d-064475108?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu TGA-Ingenieur (m/w/d) in Leverkusen bei Dohm Pharmaceutical Engineering (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/tga-ingenieur-m-w-d-in-leverkusen-064466966?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Leiter Programmanagement Netzausbau Nord-West (m/w/d) bei TenneT (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/leiter-programmanagement-netzausbau-nord-west-m-w-d-064475060?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu ARCHITEKT:IN &#8211; LP 2-5 HOAI (m/w/d) bei Rabensteiner GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/architekt-in-lp-2-5-hoai-m-w-d-064476254?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleiter (m/w/d) für die Planung der Gebäudeautomation im Bereich TGA bei GePlan Ingenieure (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleiter-m-w-d-fuer-die-planung-der-gebaeudeautomation-im-bereich-tga-064466967?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Entwicklungsingenieur Automotive Hardware (m/w/d) bei Rheinmetall Landsysteme GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/entwicklungsingenieur-automotive-hardware-m-w-d-064759537?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Mechatroniker für Leit- und Sicherungstechnik / Signalmechaniker / Stellwerkstechniker (m/w/d) bei YARA Rostock, Zweigniederlassung der Yara GmbH & Co. ",
+   "url": "https://jobs.ingenieur.de/job/mechatroniker-fuer-leit-und-sicherungstechnik-signalmechaniker-stellwerkstechniker-m-w-d-064476372?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Entwicklungsingenieur Embedded Software / Automotive (m/w/d) bei Rheinmetall Landsysteme GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/entwicklungsingenieur-embedded-software-automotive-m-w-d-064759538?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Site Construction Manager &#8211; Offshore Platform (m/f/d) bei TenneT (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/site-construction-manager-offshore-platform-m-f-d-064855323?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Ingenieur Elektrotechnik (m/w/d) Prüflabor bei Schaltbau GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/ingenieur-elektrotechnik-m-w-d-prueflabor-064780588?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleitung / Bauleitung im kommunalen Tiefbau (m/w/x) bei Sweco GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleitung-bauleitung-im-kommunalen-tiefbau-m-w-x-064859672?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Systemingenieur / Schiffstechniker HVAC &#8211; Yachtbau (m/w/d) bei Lürssen Werft Rendsburg GmbH & Co. KG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/systemingenieur-schiffstechniker-hvac-yachtbau-m-w-d-064403411?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Bauingenieur (w/m/d) Straßenplanung und Straßenentwurf &#8211; Außenstelle Netphen (nahe Siegen) bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenst",
+   "url": "https://jobs.ingenieur.de/job/bauingenieur-w-m-d-strassenplanung-und-strassenentwurf-aussenstelle-netphen-nahe-siegen-064422902?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Bauingenieur (w/m/d) Konstruktiver Ingenieurbau/ Brückenbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/bauingenieur-w-m-d-konstruktiver-ingenieurbau-brueckenbau-064422903?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Bauingenieur (w/m/d) konstruktiver Ingenieurbau &#8211; Außenstelle Netphen (nahe Siegen) bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/bauingenieur-w-m-d-konstruktiver-ingenieurbau-aussenstelle-netphen-nahe-siegen-064422904?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -305,6 +305,16 @@
   {
    "text": "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
    "url": "https://www.ingenieur.de/sie-ist-nur-23-cm-gross-und-sucht-selbststaendig-nach-rissen-in-bruecken-ddacd0fe-df20-4f24-b92c-bb415f1f5a7d/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "Weniger Autodiebstähle: Warum die Kasko trotzdem teuer bleibt",
+   "url": "https://www.ingenieur.de/weniger-autodiebstaehle-warum-die-kasko-trotzdem-teuer-bleibt-15122c0c-88a1-4b5e-8714-9f8d0ebed22a/",
    "extern": false
   },
   {
@@ -338,68 +348,18 @@
    "extern": false
   },
   {
-   "text": "Energiespeicher",
-   "url": "https://www.ingenieur.de/energiespeicher/",
-   "extern": false
-  },
-  {
-   "text": "Wasserstoff in 1500 m Tiefe: Uniper testet neue Speichertechnik",
-   "url": "https://www.ingenieur.de/wasserstoff-in-1-500-m-tiefe-uniper-testet-neue-speichertechnik-9b379eef-8e9a-4b42-a142-28c6148587d6/",
-   "extern": false
-  },
-  {
    "text": "Alle Arbeitgeber",
    "url": "https://www.ingenieur.de/firmenprofile/",
    "extern": false
   },
   {
-   "text": "Akkodis",
-   "url": "https://www.ingenieur.de/firmenprofile/akkodis/",
+   "text": "Unilever",
+   "url": "https://www.ingenieur.de/firmenprofile/unilever/",
    "extern": false
   },
   {
-   "text": "Jungheinrich AG",
-   "url": "https://www.ingenieur.de/firmenprofile/jungheinrich-ag/",
-   "extern": false
-  },
-  {
-   "text": "ISCUE GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/iscue-gmbh-co-kg/",
-   "extern": false
-  },
-  {
-   "text": "HENSOLDT",
-   "url": "https://www.ingenieur.de/firmenprofile/hensoldt/",
-   "extern": false
-  },
-  {
-   "text": "Fernstraßen-Bundesamt",
-   "url": "https://www.ingenieur.de/firmenprofile/fernstrassen-bundesamt/",
-   "extern": false
-  },
-  {
-   "text": "Baumüller Nürnberg GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/baumueller-nuernberg-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "TenneT TSO GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/tennet-tso-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "ENERCON GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/enercon-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "WACKER Chemie AG",
-   "url": "https://www.ingenieur.de/firmenprofile/wacker-chemie-ag/",
-   "extern": false
-  },
-  {
-   "text": "EPLAN Software & Service GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/eplan-software-service-gmbh-co-kg/",
+   "text": "CADFEM Germany",
+   "url": "https://www.ingenieur.de/firmenprofile/cadfem-germany/",
    "extern": false
   },
   {
@@ -408,8 +368,48 @@
    "extern": false
   },
   {
-   "text": "Unilever",
-   "url": "https://www.ingenieur.de/firmenprofile/unilever/",
+   "text": "Region Mainfranken GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/region-mainfranken-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "ZCC Cutting Tools Europe GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/zcc-cutting-tools-europe-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "COSCOM Computer GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/coscom-computer-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "Knorr-Bremse AG",
+   "url": "https://www.ingenieur.de/firmenprofile/knorr-bremse-ag/",
+   "extern": false
+  },
+  {
+   "text": "Beckhoff Automation",
+   "url": "https://www.ingenieur.de/firmenprofile/beckhoff-automation/",
+   "extern": false
+  },
+  {
+   "text": "Capgemini Engineering",
+   "url": "https://www.ingenieur.de/firmenprofile/capgemini-engineering/",
+   "extern": false
+  },
+  {
+   "text": "Physik Instrumente (PI) GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/physik-instrumente-pi-gmbh-co-kg/",
+   "extern": false
+  },
+  {
+   "text": "ZEISS",
+   "url": "https://www.ingenieur.de/firmenprofile/zeiss/",
+   "extern": false
+  },
+  {
+   "text": "Deutsche Bahn AG",
+   "url": "https://www.ingenieur.de/firmenprofile/deutsche-bahn-ag/",
    "extern": false
   }
  ],
