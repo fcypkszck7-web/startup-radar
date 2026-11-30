@@ -766,7 +766,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Übersichtsseite statt Termin"
    }
   ],
   "v": 2
@@ -887,7 +887,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Übersichtsseite statt Termin"
    }
   ],
   "v": 2
@@ -1564,7 +1564,7 @@
   "v": 2
  },
  "https://startupverband.de/events/owlstartupmonitor2025–regionaleinsightsmitnationalerrelevanz-26-11-2025": {
-  "geholt": "2026-11-29",
+  "geholt": "2026-11-30",
   "events": [],
   "fehler": "UnicodeEncodeError"
  },
@@ -2132,7 +2132,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Übersichtsseite statt Termin"
    }
   ],
   "v": 2
@@ -4329,7 +4329,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Übersichtsseite statt Termin"
    }
   ],
   "v": 2
@@ -4745,7 +4745,7 @@
      "baystartup"
     ],
     "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "businessplan-wettbewerb-2027-q-a-session-phase-1-2027",
+    "erfasst_als": "businessplan-wettbewerb-2027-q-a-session-phase-1-2026",
     "entscheidung": "aufgenommen: businessplan-wettbewerb-2027-q-a-session-phase-1-2027"
    }
   ],
@@ -5058,7 +5058,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -5370,7 +5370,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -5522,7 +5522,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -6042,7 +6042,14 @@
     "quelle_id": "auma-bau",
     "quelle_name": "AUMA Messedatenbank – Messen finden",
     "region_hinweis": "Deutschland",
-    "branchen_vorschlag": []
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-10|auma.de/messen-finden/details",
+    "quellen": [
+     "auma-bau"
+    ],
+    "zuerst_gesehen": "2026-11-04",
+    "erfasst_als": null,
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -6796,7 +6803,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -7259,7 +7266,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -7556,7 +7563,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=sharjah_the-middle-east-trade-show-for-the-metal-w_228886": {
-  "geholt": "2026-11-04",
+  "geholt": "2026-11-30",
   "events": [
    {
     "titel": "SteelFab",
@@ -8890,7 +8897,7 @@
      "messe-augsburg"
     ],
     "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
+    "erfasst_als": "infratech-2027",
     "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
    }
   ],
@@ -11825,7 +11832,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=dubai_mena-s-leading-event-for-the-lighting-and_228461": {
-  "geholt": "2026-11-04",
+  "geholt": "2026-11-30",
   "events": [
    {
     "titel": "Light + Intelligent Building Middle East",
@@ -13248,7 +13255,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -13280,7 +13287,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -13352,7 +13359,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -13659,7 +13666,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -13720,7 +13727,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -13813,7 +13820,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -13883,7 +13890,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -13979,7 +13986,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14077,7 +14084,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14147,7 +14154,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14251,7 +14258,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14283,7 +14290,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14315,7 +14322,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14350,7 +14357,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14387,7 +14394,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -14420,7 +14427,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -14452,7 +14459,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14495,7 +14502,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14528,7 +14535,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14560,7 +14567,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14594,7 +14601,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14626,7 +14633,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14660,7 +14667,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14692,7 +14699,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14726,7 +14733,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14758,7 +14765,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -14790,7 +14797,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -18969,7 +18976,7 @@
      "messe-brussels-expo"
     ],
     "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
+    "erfasst_als": "infratech-2027",
     "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
    }
   ],
@@ -24933,7 +24940,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -26140,8 +26147,8 @@
      "messe-berlin"
     ],
     "zuerst_gesehen": "2026-11-28",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "ila-berlin-2028",
+    "entscheidung": "aufgenommen: ila-berlin-2028"
    }
   ],
   "v": 2
@@ -31707,7 +31714,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -33228,7 +33235,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
    }
   ],
   "v": 2
@@ -33261,7 +33268,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
    }
   ],
   "v": 2
@@ -34343,7 +34350,7 @@
   "v": 2
  },
  "https://www.hwkno.de/termine/stolperfallen-bei-kauf-und-werkvertraegen-im-ausland-76,0,evedetail.html?eve=1488": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [
    {
     "titel": "Stolperfallen bei Kauf- und Werkverträgen im Ausland",
@@ -34581,127 +34588,127 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/rail-transport-forum/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/estetica-expo/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/pharmacy-expo/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/hair-barber-week-poland/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/spa-wellness-tech/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/labotech/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/senior-care-expo-poland/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/cosmetic-ingredients-sourcing-expo/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-industry-automatica/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/valvespumps/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/tube-technic/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/laser-technica-poland/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/chemtec-poland/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/filtratec-expo/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/coil-expo/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/pneumatics-warsaw/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/water-poland/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/animals-veterinary-days/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/electronics-show/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/battery-forum-poland/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/autotechnika-expo/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/door-tec/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/furnitech-expo/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-floor-expo/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/furniture-contract-expo/": {
-  "geholt": "2026-11-08",
+  "geholt": "2026-11-30",
   "events": [],
   "v": 2
  },
@@ -44946,7 +44953,7 @@
     ],
     "zuerst_gesehen": "2026-11-18",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "schon erfasst: ki-schulungs-programm-fuer-esg-professionals-2026"
    }
   ],
   "v": 2
@@ -46510,8 +46517,8 @@
      "it-region-stuttgart"
     ],
     "zuerst_gesehen": "2026-11-19",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "xr-in-der-aus-und-weiterbildung-lab-visit-am-vdc-2026",
+    "entscheidung": "aufgenommen: xr-in-der-aus-und-weiterbildung-lab-visit-am-vdc-2026"
    }
   ],
   "v": 2
@@ -49691,7 +49698,7 @@
     ],
     "zuerst_gesehen": "2026-11-24",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -49721,7 +49728,7 @@
     ],
     "zuerst_gesehen": "2026-11-24",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -49788,7 +49795,7 @@
     ],
     "zuerst_gesehen": "2026-11-24",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -49820,8 +49827,8 @@
      "bayern-innovativ"
     ],
     "zuerst_gesehen": "2026-11-24",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "dynamo-forum-fuer-fahrdynamik-antriebsstrang-und-motortechni-2027",
+    "entscheidung": "aufgenommen: dynamo-forum-fuer-fahrdynamik-antriebsstrang-und-motortechni-2027"
    }
   ],
   "v": 2
@@ -49884,8 +49891,8 @@
      "unternehmertum"
     ],
     "zuerst_gesehen": "2026-11-24",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "forum-unternehmertum-2027",
+    "entscheidung": "aufgenommen: forum-unternehmertum-2027"
    }
   ],
   "v": 2
@@ -49917,8 +49924,8 @@
      "bayern-innovativ"
     ],
     "zuerst_gesehen": "2026-11-24",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "schluesseltechnologien-fuer-die-halbleiterfertigung-2026",
+    "entscheidung": "aufgenommen: schluesseltechnologien-fuer-die-halbleiterfertigung-2026"
    }
   ],
   "v": 2
@@ -50008,7 +50015,7 @@
     ],
     "zuerst_gesehen": "2026-11-24",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -50072,8 +50079,8 @@
      "bayern-innovativ"
     ],
     "zuerst_gesehen": "2026-11-24",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "bayerischer-batteriekongress-2027",
+    "entscheidung": "aufgenommen: bayerischer-batteriekongress-2027"
    }
   ],
   "v": 2
@@ -50168,7 +50175,7 @@
     ],
     "zuerst_gesehen": "2026-11-24",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -50322,8 +50329,8 @@
      "startupticker"
     ],
     "zuerst_gesehen": "2026-11-24",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "campus-impuls-marketing-et-communication-2026",
+    "entscheidung": "aufgenommen: campus-impuls-marketing-et-communication-2026"
    }
   ],
   "v": 2
@@ -50355,7 +50362,7 @@
     ],
     "zuerst_gesehen": "2026-11-24",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -50386,8 +50393,8 @@
      "startupticker"
     ],
     "zuerst_gesehen": "2026-11-24",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "pr-t-partez-pitch-2026-la-finale-2026",
+    "entscheidung": "aufgenommen: pr-t-partez-pitch-2026-la-finale-2026"
    }
   ],
   "v": 2
@@ -50419,8 +50426,8 @@
      "business-upper-austria"
     ],
     "zuerst_gesehen": "2026-11-24",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "erfa-industrial-data-termin-4-thema-industrielle-ki-projekte-2026",
+    "entscheidung": "aufgenommen: erfa-industrial-data-termin-4-thema-industrielle-ki-projekte-2026"
    }
   ],
   "v": 2
@@ -50598,7 +50605,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Reise, kein Veranstaltungsformat des Radars"
    }
   ],
   "v": 2
@@ -50633,7 +50640,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -50663,7 +50670,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -50698,7 +50705,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -50788,7 +50795,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -50818,7 +50825,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -50852,8 +50859,8 @@
      "oth-regensburg"
     ],
     "zuerst_gesehen": "2026-11-25",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "ingenieurbau-rund-um-regensburg-und-weltweit-2027",
+    "entscheidung": "aufgenommen: ingenieurbau-rund-um-regensburg-und-weltweit-2027"
    }
   ],
   "v": 2
@@ -50888,7 +50895,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -51116,7 +51123,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -51146,7 +51153,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -51176,7 +51183,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Termin abgesagt"
    }
   ],
   "v": 2
@@ -51236,7 +51243,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -51268,7 +51275,7 @@
     ],
     "zuerst_gesehen": "2026-11-25",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -51669,7 +51676,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -51704,7 +51711,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -51736,7 +51743,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -51828,8 +51835,8 @@
      "techbase-events"
     ],
     "zuerst_gesehen": "2026-11-26",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "deine-start-up-idee-rechtlich-gut-aufgestellt-2026",
+    "entscheidung": "schon erfasst: deine-start-up-idee-rechtlich-gut-aufgestellt-2026"
    }
   ],
   "v": 2
@@ -51859,7 +51866,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -52032,8 +52039,8 @@
      "hwk-muenchen"
     ],
     "zuerst_gesehen": "2026-11-26",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muench-2026",
+    "entscheidung": "aufgenommen: einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muench-2026"
    }
   ],
   "v": 2
@@ -52231,7 +52238,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Publikumsmesse"
    }
   ],
   "v": 2
@@ -52292,7 +52299,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Termin bereits vorbei"
    }
   ],
   "v": 2
@@ -52385,7 +52392,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -52414,8 +52421,8 @@
      "business-upper-austria"
     ],
     "zuerst_gesehen": "2026-11-26",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "erfa-hse-gesundheit-sicherheit-und-umwelt-integrierte-hse-sy-2026",
+    "entscheidung": "aufgenommen: erfa-hse-gesundheit-sicherheit-und-umwelt-integrierte-hse-sy-2026"
    }
   ],
   "v": 2
@@ -52445,7 +52452,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -52474,8 +52481,8 @@
      "startupticker"
     ],
     "zuerst_gesehen": "2026-11-26",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "cr-er-son-entreprise-2026",
+    "entscheidung": "aufgenommen: cr-er-son-entreprise-2026"
    }
   ],
   "v": 2
@@ -52506,8 +52513,8 @@
      "startupticker"
     ],
     "zuerst_gesehen": "2026-11-26",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "pitch-n-bar-economie-de-proximit-2026",
+    "entscheidung": "aufgenommen: pitch-n-bar-economie-de-proximit-2026"
    }
   ],
   "v": 2
@@ -52567,7 +52574,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: außerhalb Europas"
    }
   ],
   "v": 2
@@ -52597,7 +52604,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -52631,7 +52638,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -52726,8 +52733,8 @@
      "it-region-stuttgart"
     ],
     "zuerst_gesehen": "2026-11-26",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "routine-ad-erstelle-deinen-eigenen-ki-agenten-2026",
+    "entscheidung": "aufgenommen: routine-ad-erstelle-deinen-eigenen-ki-agenten-2026"
    }
   ],
   "v": 2
@@ -52790,8 +52797,8 @@
      "it-region-stuttgart"
     ],
     "zuerst_gesehen": "2026-11-26",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "startup-xpress-curriculum-advanced-geschaeftsmodell-und-busi-2026",
+    "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-geschaeftsmodell-und-busi-2026"
    }
   ],
   "v": 2
@@ -52884,8 +52891,8 @@
      "wrs-termine"
     ],
     "zuerst_gesehen": "2026-11-26",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "nachhaltigkeitsberichterstattung-effizient-gestalten-ki-als-2026",
+    "entscheidung": "aufgenommen: nachhaltigkeitsberichterstattung-effizient-gestalten-ki-als-2026"
    }
   ],
   "v": 2
@@ -52946,7 +52953,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -53005,7 +53012,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -53072,8 +53079,8 @@
      "techbase-events"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "baubq-stammtisch-neu-gedacht-von-der-nasa-zur-baustelle-2026",
+    "entscheidung": "aufgenommen: baubq-stammtisch-neu-gedacht-von-der-nasa-zur-baustelle-2026"
    }
   ],
   "v": 2
@@ -53107,7 +53114,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -53138,8 +53145,8 @@
      "dgo-termine"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "deine-start-up-idee-rechtlich-gut-aufgestellt-2026",
+    "entscheidung": "aufgenommen: deine-start-up-idee-rechtlich-gut-aufgestellt-2026"
    }
   ],
   "v": 2
@@ -53171,7 +53178,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -53202,7 +53209,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -53237,7 +53244,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -53297,7 +53304,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -53334,7 +53341,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -53416,8 +53423,8 @@
      "bayern-innovativ"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "physical-ai-von-intelligenter-automation-bis-zur-robotik-von-2027",
+    "entscheidung": "aufgenommen: physical-ai-von-intelligenter-automation-bis-zur-robotik-von-2027"
    }
   ],
   "v": 2
@@ -53570,8 +53577,8 @@
      "startup-region-stuttgart"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "young-business-network-2026",
+    "entscheidung": "aufgenommen: young-business-network-2026"
    }
   ],
   "v": 2
@@ -53639,8 +53646,8 @@
      "startup-region-stuttgart"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "start-up-grow-goes-future-ideen-und-loesungen-fuer-die-wirts-2026",
+    "entscheidung": "aufgenommen: start-up-grow-goes-future-ideen-und-loesungen-fuer-die-wirts-2026"
    }
   ],
   "v": 2
@@ -53670,8 +53677,8 @@
      "startup-region-stuttgart"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "start-up-bw-women-lab-huerden-fuer-gruenderinnen-erkennen-un-2026",
+    "entscheidung": "aufgenommen: start-up-bw-women-lab-huerden-fuer-gruenderinnen-erkennen-un-2026"
    }
   ],
   "v": 2
@@ -53701,8 +53708,8 @@
      "startup-region-stuttgart"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "pr-t-partez-pitch-2026-la-finale-2026",
+    "entscheidung": "aufgenommen: finale-von-co-vision-2026"
    }
   ],
   "v": 2
@@ -53732,8 +53739,8 @@
      "startup-region-stuttgart"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "start-up-basics-geld-foerderung-finanzierung-2026",
+    "entscheidung": "aufgenommen: start-up-basics-geld-foerderung-finanzierung-2026"
    }
   ],
   "v": 2
@@ -53795,8 +53802,8 @@
      "business-upper-austria"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "erfa-softwarequalitaet-termin-4-ki-getriebene-dokumentation-2026",
+    "entscheidung": "aufgenommen: erfa-softwarequalitaet-termin-4-ki-getriebene-dokumentation-2026"
    }
   ],
   "v": 2
@@ -53826,7 +53833,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -53886,7 +53893,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -53917,8 +53924,8 @@
      "startupticker"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "think-global-earlier-why-most-startups-expand-too-late-or-to-2026",
+    "entscheidung": "aufgenommen: think-global-earlier-why-most-startups-expand-too-late-or-to-2026"
    }
   ],
   "v": 2
@@ -53948,7 +53955,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -53980,7 +53987,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -54010,7 +54017,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Fristhinweis ohne Veranstaltung"
    }
   ],
   "v": 2
@@ -54040,7 +54047,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -54070,7 +54077,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -54102,7 +54109,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -54132,7 +54139,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -54162,7 +54169,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -54193,8 +54200,8 @@
      "startupticker"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "venture-briefing-zhdk-2026",
+    "entscheidung": "aufgenommen: venture-briefing-zhdk-2026"
    }
   ],
   "v": 2
@@ -54228,7 +54235,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -54258,7 +54265,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -54288,7 +54295,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -54320,7 +54327,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Fristhinweis ohne Veranstaltung"
    }
   ],
   "v": 2
@@ -54350,7 +54357,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -54379,8 +54386,8 @@
      "startupticker"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "award-ceremony-boldbrain-2026",
+    "entscheidung": "aufgenommen: award-ceremony-boldbrain-2026"
    }
   ],
   "v": 2
@@ -54410,7 +54417,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Fristhinweis ohne Veranstaltung"
    }
   ],
   "v": 2
@@ -54442,7 +54449,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -54506,7 +54513,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "schon erfasst: ki-schulungs-programm-fuer-esg-professionals-2026"
    }
   ],
   "v": 2
@@ -54537,8 +54544,8 @@
      "wrs-termine"
     ],
     "zuerst_gesehen": "2026-11-27",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "bim-award-2026",
+    "entscheidung": "aufgenommen: bim-award-2026"
    }
   ],
   "v": 2
@@ -54603,7 +54610,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: außerhalb Europas"
    }
   ],
   "v": 2
@@ -54673,7 +54680,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -54703,7 +54710,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -54733,7 +54740,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -54780,7 +54787,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -54810,7 +54817,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -54877,7 +54884,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -54912,7 +54919,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
    }
   ],
   "v": 2
@@ -54956,8 +54963,8 @@
      "gruenderland-bayern"
     ],
     "zuerst_gesehen": "2026-11-28",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "webinar-zur-betriebsfuehrung-in-kleinunternehmen-2027",
+    "entscheidung": "aufgenommen: webinar-zur-betriebsfuehrung-in-kleinunternehmen-2027"
    }
   ],
   "v": 2
@@ -55007,8 +55014,8 @@
      "startup-region-stuttgart"
     ],
     "zuerst_gesehen": "2026-11-28",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "informationen-zur-existenzgruendung-waiblingen-2026",
+    "entscheidung": "aufgenommen: informationen-zur-existenzgruendung-waiblingen-2026"
    }
   ],
   "v": 2
@@ -55038,8 +55045,8 @@
      "startup-region-stuttgart"
     ],
     "zuerst_gesehen": "2026-11-28",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "informationen-zur-existenzgruendung-esslingen-2026",
+    "entscheidung": "aufgenommen: informationen-zur-existenzgruendung-stuttgart-2026"
    }
   ],
   "v": 2
@@ -55150,7 +55157,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "aufgenommen: internationale-handwerksmesse-ihm-2027"
    }
   ],
   "v": 2
@@ -55182,8 +55189,8 @@
      "bayern-innovativ"
     ],
     "zuerst_gesehen": "2026-11-28",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "brauchen-unternehmen-noch-berufseinsteiger-einstieg-und-tale-2026",
+    "entscheidung": "aufgenommen: brauchen-unternehmen-noch-berufseinsteiger-einstieg-und-tale-2026"
    }
   ],
   "v": 2
@@ -55215,8 +55222,8 @@
      "startupticker"
     ],
     "zuerst_gesehen": "2026-11-28",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "verhandeln-der-erfolgsfaktor-fuer-dein-start-up-2026",
+    "entscheidung": "aufgenommen: verhandeln-der-erfolgsfaktor-fuer-dein-start-up-2026"
    }
   ],
   "v": 2
@@ -55246,7 +55253,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -55276,7 +55283,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -55316,7 +55323,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -55348,7 +55355,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
    }
   ],
   "v": 2
@@ -55410,7 +55417,7 @@
     ],
     "zuerst_gesehen": "2026-11-28",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -55557,7 +55564,7 @@
     ],
     "zuerst_gesehen": "2026-11-29",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -55589,7 +55596,7 @@
     ],
     "zuerst_gesehen": "2026-11-29",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
    }
   ],
   "v": 2
@@ -55619,9 +55626,549 @@
     ],
     "zuerst_gesehen": "2026-11-29",
     "erfasst_als": null,
+    "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/03-12-2026_terrains-kritische-perspektiven-und-methoden-in-geographie-anthropologie-und-geschichte-7": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Veranstaltung: Terrains: Kritische Perspektiven und Methoden in Geographie, Anthropologie und Geschichte",
+    "start": "2026-12-03",
+    "ende": "2026-12-03",
+    "ort": "H8",
+    "land": "",
+    "online": false,
+    "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/03-12-2026_terrains-kritische-perspektiven-und-methoden-in-geographie-anthropologie-und-geschichte-7",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-regensburg",
+    "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-03|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/03-12-2026_terrains-kritische-perspektiven-und-methoden-in-geographie-anthropologie-und-geschichte-7",
+    "quellen": [
+     "uni-regensburg"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
     "entscheidung": ""
    }
   ],
   "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/03-12-2026_nur-fliegen-ist-schoener-als-physiker-auf-mondmission": {
+  "geholt": "2026-11-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.uni-passau.de/veranstaltungskalender/detail/event/einkommenssteuererklaerung-fuer-einsteigerinnen-und-einsteiger-1": {
+  "geholt": "2026-11-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/03-12-2026_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-6": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Veranstaltung: Verfassungsdebatten: Antike Ursprünge, historische Wirkung, aktuelle Relevanz",
+    "start": "2026-12-03",
+    "ende": "2026-12-03",
+    "ort": "H23",
+    "land": "",
+    "online": false,
+    "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/03-12-2026_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-6",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-regensburg",
+    "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-03|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/03-12-2026_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-6",
+    "quellen": [
+     "uni-regensburg"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.oth-regensburg.de/termine/detailansicht/philosophisches-cafe-die-gut-erzogene-maschine-kann-ki-einen-guten-charakter-haben": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Philosophisches Café – Die gut erzogene Maschine: Kann KI einen guten Charakter haben?",
+    "start": "2026-12-08",
+    "ende": "2026-12-08",
+    "ort": "Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.oth-regensburg.de/termine/detailansicht/philosophisches-cafe-die-gut-erzogene-maschine-kann-ki-einen-guten-charakter-haben",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "oth-regensburg",
+    "quelle_name": "OTH Regensburg – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2026-12-08|oth-regensburg.de/termine/detailansicht/philosophisches-cafe-die-gut-erzogene-maschine-kann-ki-einen-guten-charakter-haben",
+    "quellen": [
+     "oth-regensburg"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-passau.de/veranstaltungskalender/detail/event/einkommenssteuererklaerung-fuer-einsteigerinnen-und-einsteiger-2": {
+  "geholt": "2026-11-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/04-12-2026_echoes-of-solidarity-political-cultures-of-counter-collectivity": {
+  "geholt": "2026-11-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622532": {
+  "geholt": "2026-11-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.bayern-innovativ.de/events-termine/gesundheit/detail/allianz-fuer-nachhaltige-medizintechnik-materialwende-fuer-die-medizintechnik-ppwr-in-der-praxis/": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Allianz für nachhaltige Medizintechnik: Materialwende für die Medizintechnik - PPWR in der Praxis",
+    "start": "2026-12-11",
+    "ende": "2026-12-11",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.bayern-innovativ.de/events-termine/gesundheit/detail/allianz-fuer-nachhaltige-medizintechnik-materialwende-fuer-die-medizintechnik-ppwr-in-der-praxis/",
+    "veranstalter": "",
+    "kurz": "Die neue EU-Verpackungsverordnung (PPWR) bringt neue Anforderungen an nachhaltige Verpackungslösungen. Doch wie lassen sich Nachhaltigkeit, Sicherheit, Funktionalität und Wirtschaftlichkeit vereinen?\r\n\r\nLucas Pianegonda ",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "bayern-innovativ",
+    "quelle_name": "Bayern Innovativ – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Material & Kreislauf"
+    ],
+    "schluessel": "2026-12-11|bayern-innovativ.de/events-termine/gesundheit/detail/allianz-fuer-nachhaltige-medizintechnik-materialwende-fuer-die-medizintechnik-ppwr-in-der-praxis",
+    "quellen": [
+     "bayern-innovativ"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/618149": {
+  "geholt": "2026-11-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/619388": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Ausstellung InterCultureLab: Amina Iskander in der Stadelgalerie \"Stadel temporär\"",
+    "start": "2026-11-29",
+    "ende": "2026-11-29",
+    "ort": "Künstlerhaus Andreas-Stadel, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/619388",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-11-29|regensburg.de/veranstaltungen/detail/619388",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/detail/battery-show-2027/": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Battery Show 2027",
+    "start": "2027-06-22",
+    "ende": "2027-06-22",
+    "ort": "Stuttgart",
+    "land": "",
+    "online": false,
+    "url": "https://www.bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/detail/battery-show-2027/",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "bayern-innovativ",
+    "quelle_name": "Bayern Innovativ – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Energie & Solar"
+    ],
+    "schluessel": "2027-06-22|bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/detail/battery-show-2027",
+    "quellen": [
+     "bayern-innovativ"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": "metec-2027",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620520": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Ausstellung \"25 Jahre FEK-Europamedaille Kaiser Karl IV.\"",
+    "start": "2026-11-29",
+    "ende": "2026-11-29",
+    "ort": "AKUSO Regensburg, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/620520",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-11-29|regensburg.de/veranstaltungen/detail/620520",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.bayern-innovativ.de/events-termine/transformation/detail/allianz-fuer-nachhaltige-medizintechnik-materialwende-fuer-die-medizintechnik-ppwr-in-der-praxis/": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Allianz für nachhaltige Medizintechnik: Materialwende für die Medizintechnik - PPWR in der Praxis",
+    "start": "2026-12-11",
+    "ende": "2026-12-11",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.bayern-innovativ.de/events-termine/transformation/detail/allianz-fuer-nachhaltige-medizintechnik-materialwende-fuer-die-medizintechnik-ppwr-in-der-praxis/",
+    "veranstalter": "",
+    "kurz": "Die neue EU-Verpackungsverordnung (PPWR) bringt neue Anforderungen an nachhaltige Verpackungslösungen. Doch wie lassen sich Nachhaltigkeit, Sicherheit, Funktionalität und Wirtschaftlichkeit vereinen?\r\n\r\nLucas Pianegonda ",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "bayern-innovativ",
+    "quelle_name": "Bayern Innovativ – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Material & Kreislauf"
+    ],
+    "schluessel": "2026-12-11|bayern-innovativ.de/events-termine/transformation/detail/allianz-fuer-nachhaltige-medizintechnik-materialwende-fuer-die-medizintechnik-ppwr-in-der-praxis",
+    "quellen": [
+     "bayern-innovativ"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620518": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Ausstellung \"Regensburg – Patenstadt der Sudetendeutschen Volksgruppe \"",
+    "start": "2026-11-29",
+    "ende": "2026-11-29",
+    "ort": "AKUSO Regensburg, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/620518",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-11-29|regensburg.de/veranstaltungen/detail/620518",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622897": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Ausstellung: Licht, Schatten und viele Farben - Die Filmfestivals in Spanien im Spiegel ihrer Plakate",
+    "start": "2026-12-18",
+    "ende": "2026-12-18",
+    "ort": "Universität Regensburg - Universitätsbibliothek - Zentralbibliothek Oberes Foyer, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/622897",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-18|regensburg.de/veranstaltungen/detail/622897",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startup-region-stuttgart.de/termine/geschaeftsmodell-und-business-plan-business-model-canvas-lean-canvas-business-plan-swot-finales-usp-startup-xpress-curriculum-advanced/": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Geschäftsmodell und Business Plan (Business Model Canvas, Lean Canvas, Business Plan, SWOT (finales USP) – STARTUP xpress CURRICULUM Advanced",
+    "start": "2026-12-08",
+    "ende": "2026-12-08",
+    "ort": "AI xpress",
+    "land": "",
+    "online": false,
+    "url": "https://www.startup-region-stuttgart.de/termine/geschaeftsmodell-und-business-plan-business-model-canvas-lean-canvas-business-plan-swot-finales-usp-startup-xpress-curriculum-advanced/",
+    "veranstalter": "",
+    "kurz": "Mit einem überzeugenden Geschäftskonzept werden die Weichen für einen guten Start in die Selbstständigkeit gelegt.",
+    "methode": "json-ld",
+    "quelle_id": "startup-region-stuttgart",
+    "quelle_name": "Start-up-Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2026-12-08|startup-region-stuttgart.de/termine/geschaeftsmodell-und-business-plan-business-model-canvas-lean-canvas-business-plan-swot-finales-usp-startup-xpress-curriculum-advanced",
+    "quellen": [
+     "startup-region-stuttgart"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": "startup-xpress-curriculum-advanced-geschaeftsmodell-und-busi-2026",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/index.php/en/events/businessplan-basic-en-%285%29": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Businessplan Basic (EN)",
+    "start": "2026-12-15",
+    "ende": "2026-12-15",
+    "ort": "Online",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/index.php/en/events/businessplan-basic-en-%285%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-15|startupticker.ch/index.php/en/events/businessplan-basic-en-%285%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": "businessplan-wettbewerb-2027-q-a-session-phase-1-2026",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/index.php/en/events/creer-son-entreprise-en-suisse-en-tant-que-personne-etrangere": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Créer son entreprise en Suisse en tant que personne étrangère",
+    "start": "2027-02-13",
+    "ende": "2027-02-13",
+    "ort": "En ligne",
+    "land": "",
+    "online": false,
+    "url": "https://www.startupticker.ch/index.php/en/events/creer-son-entreprise-en-suisse-en-tant-que-personne-etrangere",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-13|startupticker.ch/index.php/en/events/creer-son-entreprise-en-suisse-en-tant-que-personne-etrangere",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/index.php/en/events/einfuehrung-buchhaltung-%2853%29": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Einführung Buchhaltung",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "Online",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/index.php/en/events/einfuehrung-buchhaltung-%2853%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-16|startupticker.ch/index.php/en/events/einfuehrung-buchhaltung-%2853%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/index.php/en/events/ip-workshop-sind-softwareloesungen-patentierbar-%286%29": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "IP-Workshop: Sind Softwarelösungen patentierbar?",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "Online",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/index.php/en/events/ip-workshop-sind-softwareloesungen-patentierbar-%286%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2026-12-16|startupticker.ch/index.php/en/events/ip-workshop-sind-softwareloesungen-patentierbar-%286%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-11-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.gruenderkueche.de/news/events/termin-highlights-fuer-startups-und-gruendende-vom-30-november-bis-6-dezember-2026/": {
+  "geholt": "2026-11-30",
+  "zeilen": []
+ },
+ "https://www.intersolar.de/konferenz/call-for-abstracts?ref=m5f53a666f3a2cb2fee160554-s648b1d3a246f8c29905bc943-t1796048576-c1a90b480": {
+  "geholt": "2026-11-30",
+  "events": [
+   {
+    "titel": "Vortragseinreichungen The smarter E Europe Conference 2027",
+    "start": "2026-12-07",
+    "ende": "2026-12-07",
+    "ort": "Termin",
+    "land": "",
+    "online": true,
+    "url": "https://www.intersolar.de/konferenz/call-for-abstracts?ref=m5f53a666f3a2cb2fee160554-s648b1d3a246f8c29905bc943-t1796048576-c1a90b480",
+    "veranstalter": "",
+    "kurz": "Vortragseinreichungen der The smarter E Europe Conference sind vom 16. November bis 7. Dezember 2026 möglich.",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "intersolar-events",
+    "quelle_name": "The smarter E Europe – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Energie & Solar"
+    ],
+    "schluessel": "2026-12-07|intersolar.de/konferenz/call-for-abstracts",
+    "quellen": [
+     "intersolar-events"
+    ],
+    "zuerst_gesehen": "2026-11-04",
+    "erfasst_als": null,
+    "entscheidung": "abgelehnt: als Frist bei intersolar-2027 eingetragen"
+   }
+  ],
+  "v": 2
+ },
+ "https://www.viparis.com/en/news-events/events/cosmet-agora-7": {
+  "geholt": "2026-11-30",
+  "events": [],
+  "v": 2
+ },
+ "firma:https://www.gradyent.ai/": {
+  "geholt": "2026-11-30",
+  "profil": {
+   "website": "https://www.gradyent.ai/de",
+   "name": "Modernisieren Sie Ihr Wärmesystem mit unserem leistungsstarken Digitalen Zwilling",
+   "kurz": "Mit uns können Sie Ihr Wärmesystem optimieren, dekarbonisieren und transformieren. Wir unterstützen Sie dabei, die Herausforderungen des Klimawandels zu bewältigen."
+  }
  }
 }
