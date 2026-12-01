@@ -2,7 +2,7 @@
  "quelle": "liste-groundbreakers",
  "name": "GROUNDBREAKERS – Start-ups",
  "url": "https://groundbreakers.io/en",
- "abgerufen": "2026-11-30",
+ "abgerufen": "2026-12-01",
  "koepfe": [
   "What brings you here?",
   "From pitch deck to paying customer",
@@ -16,8 +16,8 @@
   "Nice to meet you",
   "Hi Tech! Match",
   "Hi Tech! x Breakfast with Stuttgart Startups",
+  "Cyber Valley Impulse: AI in Architecture, Engineering and Construction",
   "AECO Hackathon @BAU 2027",
-  "GROUNDBREAKERS Summit 2027",
   "Your Innovation­Department",
   "Venture Clienting",
   "GROUNDBREAKERS Tool",
@@ -64,7 +64,6 @@
   "Your focus areas",
   "Good to know",
   "Bring your solution into practice",
-  "Investor-ready.Not someday.Now",
   "Most founders lose their investors before the pitch",
   "Standard VC playbooks aren't built for this",
   "When you raise doesn't matter.Being ready does",
@@ -103,10 +102,13 @@
   "Ask Nelly",
   "Anyone can google startups. Finding the right ones is different.",
   "What the GROUNDBREAKERS Tool can do",
-  "GROUNDBREAKERS Tool",
-  "Research lists for your search fields",
-  "AI-powered research",
-  "A shared platform for venture clienting",
+  "Discover relevant startups",
+  "Capture innovation needs",
+  "Evaluate with confidence",
+  "Manage pilot projects",
+  "Assess the business case",
+  "Innovate together",
+  "Bring in industry experts",
   "Why the tool is worth it for your company",
   "Save time",
   "Better decisions",
@@ -115,6 +117,7 @@
   "Define your search field",
   "Get your selection",
   "Start the conversation",
+  "Good to know",
   "Get to know the GROUNDBREAKERS Tool",
   "AI-RE",
   "Arctis AI",
@@ -358,7 +361,6 @@
   "Integration",
   "What that means in practice",
   "Ready for the first step?",
-  "The Companies Behind GROUNDBREAKERS",
   "Sika Deutschland",
   "WOLFF & MÜLLER",
   "Schwarz Campus Service",
@@ -401,9 +403,7 @@
   "How a StrawBrick is made",
   "ConTech and PropTech Explained: Definition, Origin, Difference",
   "5 Reasons to Attend the GROUNDBREAKERS Summit",
-  "Kickoff for Accelerator Batch #3",
-  "AI Revolution on Fast-Forward: PELICAD & WOLFF & MÜLLER",
-  "StrawBrick Wins the European GROUNDBREAKERS Challenge"
+  "Kickoff for Accelerator Batch #3"
  ],
  "links": [
   {
@@ -477,17 +477,32 @@
    "extern": false
   },
   {
+   "text": "Hydrop systems",
+   "url": "https://www.groundbreakers.io/en/alumni/hydrop-systems",
+   "extern": false
+  },
+  {
+   "text": "Pelicad",
+   "url": "https://www.groundbreakers.io/en/alumni/pelicad",
+   "extern": false
+  },
+  {
+   "text": "Azekura",
+   "url": "https://www.groundbreakers.io/en/alumni/azekura",
+   "extern": false
+  },
+  {
+   "text": "Register Now >",
+   "url": "https://www.eventbrite.de/e/cyber-valley-impulse-on-aec-tickets-2004758351195",
+   "extern": true
+  },
+  {
    "text": "Info & Application >",
    "url": "https://hackathonhub.eu/aeco-bau-2027",
    "extern": true
   },
   {
-   "text": "More on the Summit >",
-   "url": "https://www.groundbreakers.io/en/summit",
-   "extern": false
-  },
-  {
-   "text": "View All >",
+   "text": "+1 more events View All >",
    "url": "https://www.groundbreakers.io/en/events",
    "extern": false
   },
@@ -680,6 +695,11 @@
    "text": "Startup Welcome Package",
    "url": "https://wesayhi.tech/startup-welcome-package",
    "extern": true
+  },
+  {
+   "text": "Become a partner",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner-werden",
+   "extern": false
   },
   {
    "text": "Book a Demo with Frieder Lindner >",
@@ -2260,6 +2280,26 @@
    "text": "More on the Hi Tech! Batch >",
    "url": "https://www.groundbreakers.io/en/international-batch",
    "extern": false
+  },
+  {
+   "text": "Hydrop systems",
+   "url": "https://www.groundbreakers.io/en/alumni/hydrop-systems",
+   "extern": false
+  },
+  {
+   "text": "Pelicad",
+   "url": "https://www.groundbreakers.io/en/alumni/pelicad",
+   "extern": false
+  },
+  {
+   "text": "Azekura",
+   "url": "https://www.groundbreakers.io/en/alumni/azekura",
+   "extern": false
+  },
+  {
+   "text": "Register Now >",
+   "url": "https://www.eventbrite.de/e/cyber-valley-impulse-on-aec-tickets-2004758351195",
+   "extern": true
   },
   {
    "text": "Info & Application >",

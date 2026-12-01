@@ -7529,7 +7529,14 @@
     "quelle_id": "auma-bau",
     "quelle_name": "AUMA Messedatenbank – Messen finden",
     "region_hinweis": "Deutschland",
-    "branchen_vorschlag": []
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-12|auma.de/messen-finden/details",
+    "quellen": [
+     "auma-bau"
+    ],
+    "zuerst_gesehen": "2026-11-04",
+    "erfasst_als": null,
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -7540,7 +7547,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=hongkong_hktdc-hong-kong-baby-products-fair_230869": {
-  "geholt": "2026-11-04",
+  "geholt": "2026-12-01",
   "events": [
    {
     "titel": "HKTDC Hong Kong Baby Products Fair",
@@ -11664,7 +11671,7 @@
      "messe-berlin"
     ],
     "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "efa-2027",
+    "erfasst_als": "fachpack-2027",
     "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
    }
   ],
@@ -11728,7 +11735,7 @@
      "baystartup"
     ],
     "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "intergalva-2027",
+    "erfasst_als": "achema-2027",
     "entscheidung": ""
    }
   ],
@@ -11758,7 +11765,7 @@
      "messe-berlin"
     ],
     "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "efa-2027",
+    "erfasst_als": "fachpack-2027",
     "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
    }
   ],
@@ -13085,7 +13092,7 @@
      "startbase-events"
     ],
     "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "intergalva-2027",
+    "erfasst_als": "achema-2027",
     "entscheidung": ""
    }
   ],
@@ -13254,7 +13261,7 @@
      "messe-berlin"
     ],
     "zuerst_gesehen": "2026-11-28",
-    "erfasst_als": null,
+    "erfasst_als": "ifat-2028",
     "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
@@ -22406,7 +22413,7 @@
      "messe-nec"
     ],
     "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "for-therm-2027",
+    "erfasst_als": "betontage-2027",
     "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
    },
    {
@@ -22429,7 +22436,7 @@
      "messe-nec"
     ],
     "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "for-therm-2027",
+    "erfasst_als": "betontage-2027",
     "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
    }
   ],
@@ -33961,7 +33968,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=dubai_the-leading-trade-fair-for-safety-security_228462": {
-  "geholt": "2026-11-07",
+  "geholt": "2026-12-01",
   "events": [
    {
     "titel": "Intersec",
@@ -34195,7 +34202,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/grind-tech-expo/": {
-  "geholt": "2026-11-07",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
@@ -35012,12 +35019,12 @@
   "v": 2
  },
  "https://www.viparis.com/en/news-events/events/open-source-experience-2": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://www.rai.nl/agenda/jimmy-car-2026": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [
    {
     "titel": "Jimmy Carr",
@@ -35047,12 +35054,12 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/window-tech-expo/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://www.rai.nl/agenda/amsterdamse-winterparadijs-2026": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [
    {
     "titel": "Het Amsterdamse Winterparadijs",
@@ -35082,117 +35089,117 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/glass-tech-poland/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/bath-ceramics-expo/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/photonics-expo-poland/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/hydrogeology-forum/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/geotech-expo/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/compressortech-expo-poland/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-food-expo/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/cold-tech-poland/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/bakery-tech-poland/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/post-delivery-logistics-expo/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/drinktech-expo-poland/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/food-ingredients-insupplements-expo/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/wind-energy-expo/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/biurotech-expo/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/energetica-expo/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-auto-tuning-show/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-modular-home-trade-fair/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-housing-fair/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/aluminium-tech/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/beauty-days/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-ecotech-week/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/recycling-tech/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/wodkan-tech/": {
-  "geholt": "2026-11-09",
+  "geholt": "2026-12-01",
   "events": [],
   "v": 2
  },
@@ -40719,7 +40726,7 @@
     ],
     "zuerst_gesehen": "2026-11-13",
     "erfasst_als": "opportunity-hunters-talks-2026-1210",
-    "entscheidung": "aufgenommen: opportunity-hunters-talks-2026-1210"
+    "entscheidung": "aufgenommen: opportunity-hunters-talks-2026"
    }
   ],
   "v": 2
@@ -43423,7 +43430,7 @@
      "hs-landshut"
     ],
     "zuerst_gesehen": "2026-11-17",
-    "erfasst_als": null,
+    "erfasst_als": "infoabend-zum-thema-gih-ausbildung-gebaeudeenergieberatende-2026",
     "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
@@ -49287,7 +49294,7 @@
     ],
     "zuerst_gesehen": "2026-11-23",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -49322,7 +49329,7 @@
     ],
     "zuerst_gesehen": "2026-11-23",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -49382,7 +49389,7 @@
     ],
     "zuerst_gesehen": "2026-11-23",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -49472,7 +49479,7 @@
     ],
     "zuerst_gesehen": "2026-11-23",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -49955,7 +49962,7 @@
     ],
     "zuerst_gesehen": "2026-11-24",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur/Geisteswissenschaft)"
    }
   ],
   "v": 2
@@ -50970,8 +50977,8 @@
      "hwk-muenchen"
     ],
     "zuerst_gesehen": "2026-11-25",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "hybrid-veranstaltung-null-haftung-bei-werbung-und-wettbewerb-2026",
+    "entscheidung": "aufgenommen: hybrid-veranstaltung-null-haftung-bei-werbung-und-wettbewerb-2026"
    }
   ],
   "v": 2
@@ -52008,7 +52015,7 @@
     ],
     "zuerst_gesehen": "2026-11-26",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -53274,7 +53281,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
    }
   ],
   "v": 2
@@ -53771,7 +53778,7 @@
     ],
     "zuerst_gesehen": "2026-11-27",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -55076,8 +55083,8 @@
      "startup-region-stuttgart"
     ],
     "zuerst_gesehen": "2026-11-28",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "informationen-zur-existenzgruendung-esslingen-2026",
+    "entscheidung": "aufgenommen: informationen-zur-existenzgruendung-esslingen-2026"
    }
   ],
   "v": 2
@@ -55282,7 +55289,7 @@
      "startupticker"
     ],
     "zuerst_gesehen": "2026-11-28",
-    "erfasst_als": null,
+    "erfasst_als": "ki-workshop-fuer-den-mittelstand-2026",
     "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
@@ -55656,7 +55663,7 @@
     ],
     "zuerst_gesehen": "2026-11-30",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur/Geisteswissenschaft)"
    }
   ],
   "v": 2
@@ -55696,7 +55703,7 @@
     ],
     "zuerst_gesehen": "2026-11-30",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur/Geisteswissenschaft)"
    }
   ],
   "v": 2
@@ -55775,7 +55782,7 @@
     ],
     "zuerst_gesehen": "2026-11-30",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Schwerpunkt Medizintechnik/Gesundheit"
    }
   ],
   "v": 2
@@ -55904,7 +55911,7 @@
     ],
     "zuerst_gesehen": "2026-11-30",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: Schwerpunkt Medizintechnik/Gesundheit"
    }
   ],
   "v": 2
@@ -55964,7 +55971,7 @@
     ],
     "zuerst_gesehen": "2026-11-30",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur/Geisteswissenschaft)"
    }
   ],
   "v": 2
@@ -56055,7 +56062,7 @@
     ],
     "zuerst_gesehen": "2026-11-30",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -56085,7 +56092,7 @@
     ],
     "zuerst_gesehen": "2026-11-30",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -56117,7 +56124,7 @@
     ],
     "zuerst_gesehen": "2026-11-30",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
    }
   ],
   "v": 2
@@ -56227,8 +56234,8 @@
      "thd-events"
     ],
     "zuerst_gesehen": "2026-12-01",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
+    "entscheidung": "aufgenommen: webinar-quantum-computing-and-smart-energy-systems-2026"
    }
   ],
   "v": 2
@@ -56292,8 +56299,8 @@
      "thd-events"
     ],
     "zuerst_gesehen": "2026-12-01",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
+    "entscheidung": "abgelehnt: interne Gremiensitzung"
    }
   ],
   "v": 2
@@ -56324,8 +56331,8 @@
      "thd-events"
     ],
     "zuerst_gesehen": "2026-12-01",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
+    "entscheidung": "aufgenommen: ki-workshop-fuer-den-mittelstand-2026"
    }
   ],
   "v": 2
@@ -56390,7 +56397,7 @@
      "thd-events"
     ],
     "zuerst_gesehen": "2026-12-01",
-    "erfasst_als": "tag-der-forschung-thd-2027",
+    "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
     "entscheidung": ""
    }
   ],
@@ -56427,7 +56434,7 @@
     ],
     "zuerst_gesehen": "2026-12-01",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: interne Gremiensitzung"
    }
   ],
   "v": 2
@@ -56456,7 +56463,7 @@
      "thd-events"
     ],
     "zuerst_gesehen": "2026-12-01",
-    "erfasst_als": "hannover-messe-2027",
+    "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
     "entscheidung": ""
    }
   ],
@@ -56493,8 +56500,8 @@
      "ihk-nuernberg"
     ],
     "zuerst_gesehen": "2026-12-01",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "ihk-energie-und-ressourcen-scouts-qualifizierung-fuer-auszub-2027",
+    "entscheidung": "aufgenommen: ihk-energie-und-ressourcen-scouts-qualifizierung-fuer-auszub-2027"
    }
   ],
   "v": 2
@@ -56534,8 +56541,8 @@
      "ihk-nuernberg"
     ],
     "zuerst_gesehen": "2026-12-01",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "energiemanager-training-ihk-european-energymanager-2027",
+    "entscheidung": "aufgenommen: energiemanager-training-ihk-european-energymanager-2027"
    }
   ],
   "v": 2
@@ -56582,7 +56589,7 @@
     ],
     "zuerst_gesehen": "2026-12-01",
     "erfasst_als": null,
-    "entscheidung": ""
+    "entscheidung": "abgelehnt: interne Gremiensitzung"
    }
   ],
   "v": 2
@@ -56643,6 +56650,1319 @@
     ],
     "zuerst_gesehen": "2026-12-01",
     "erfasst_als": "grindtec-2027",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/04-12-2026_zusammenarbeit-mit-vorgesetzten-und-kolleginnen": {
+  "geholt": "2026-12-01",
+  "events": [],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/05-12-2026_workshop-wege-zur-inklusion-im-sportunterricht-schwerpunkt-mobilitaetsbeeintraechtigung": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Veranstaltung: Workshop \"Wege zur Inklusion im Sportunterricht - Schwerpunkt Mobilitätsbeeinträchtigung\"",
+    "start": "2026-12-05",
+    "ende": "2026-12-05",
+    "ort": "jeweils 9.00 Uhr s.t. in der Turnhalle des Sportzentrums",
+    "land": "",
+    "online": false,
+    "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/05-12-2026_workshop-wege-zur-inklusion-im-sportunterricht-schwerpunkt-mobilitaetsbeeintraechtigung",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-regensburg",
+    "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-05|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/05-12-2026_workshop-wege-zur-inklusion-im-sportunterricht-schwerpunkt-mobilitaetsbeeintraechtigung",
+    "quellen": [
+     "uni-regensburg"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-passau.de/veranstaltungskalender/detail/event/hiv-infoabend": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "HIV-Infoabend",
+    "start": "2026-12-02",
+    "ende": "2026-12-02",
+    "ort": "",
+    "land": "",
+    "online": false,
+    "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/hiv-infoabend",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-passau",
+    "quelle_name": "Universität Passau – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-02|uni-passau.de/veranstaltungskalender/detail/event/hiv-infoabend",
+    "quellen": [
+     "uni-passau"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": "infoabend-zum-thema-gih-ausbildung-gebaeudeenergieberatende-2026",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-01&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=operations-supply-chain-management-informationsveranstaltung-zum-kompetenzmodul&cHash=972139dd7541ca9dcb123349646df986": {
+  "geholt": "2026-12-01",
+  "events": [],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/07-12-2026_ringvorlesung-mehrsprachigkeitsforschung-4": {
+  "geholt": "2026-12-01",
+  "events": [],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/08-12-2026_wissen-schafft-zukunft-sozial-und-geisteswissenschaftliche-perspektiven-auf-nachhaltigen-konsum-7": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Veranstaltung: Wissen schafft Zukunft. Sozial- und geisteswissenschaftliche Perspektiven auf nachhaltigen Konsum",
+    "start": "2026-12-15",
+    "ende": "2026-12-15",
+    "ort": "H9",
+    "land": "",
+    "online": false,
+    "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/08-12-2026_wissen-schafft-zukunft-sozial-und-geisteswissenschaftliche-perspektiven-auf-nachhaltigen-konsum-7",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-regensburg",
+    "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [
+     "Material & Kreislauf"
+    ],
+    "schluessel": "2026-12-15|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/08-12-2026_wissen-schafft-zukunft-sozial-und-geisteswissenschaftliche-perspektiven-auf-nachhaltigen-konsum-7",
+    "quellen": [
+     "uni-regensburg"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-02&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=organisationskonzepte-personalmanagement-informationsveranstaltung-zum-kompetenzmodul&cHash=f833e16766bec41eb621b7cb26a7c51c": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Organisationskonzepte & Personalmanagement Informationsveranstaltung zum Kompetenzmodul",
+    "start": "2026-12-02",
+    "ende": "2026-12-02",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.haw-landshut.de/veranstaltungen/termin/organisationskonzepte-personalmanagement-informationsveranstaltung-zum-kompetenzmodul",
+    "veranstalter": "",
+    "kurz": "Onlineveranstaltung am Mittwoch, 02.12.2026, 14:00 - 14:30 Uhr (Zoom)",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "hs-landshut",
+    "quelle_name": "Hochschule Landshut – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-02|haw-landshut.de/veranstaltungen/termin/organisationskonzepte-personalmanagement-informationsveranstaltung-zum-kompetenzmodul",
+    "quellen": [
+     "hs-landshut"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/617604": {
+  "geholt": "2026-12-01",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622568": {
+  "geholt": "2026-12-01",
+  "events": [],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-02&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=marketing-u-vertriebsmanagement-bzw-marketing-vertrieb-kommunikation-informationsveranstaltung-zum-kompetenzmodul-1&cHash=9649117346c76b479bc6af39249cd816": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Marketing u. Vertriebsmanagement bzw. Marketing, Vertrieb & Kommunikation Informationsveranstaltung zum Kompetenzmodul",
+    "start": "2026-12-02",
+    "ende": "2026-12-02",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.haw-landshut.de/veranstaltungen/termin/marketing-u-vertriebsmanagement-bzw-marketing-vertrieb-kommunikation-informationsveranstaltung-zum-kompetenzmodul-1",
+    "veranstalter": "",
+    "kurz": "Onlineveranstaltung am Mittwoch, 2.12.2026, 13:30 – 14:15 Uhr (Zoom)",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "hs-landshut",
+    "quelle_name": "Hochschule Landshut – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-02|haw-landshut.de/veranstaltungen/termin/marketing-u-vertriebsmanagement-bzw-marketing-vertrieb-kommunikation-informationsveranstaltung-zum-kompetenzmodul-1",
+    "quellen": [
+     "hs-landshut"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.baystartup.de/termine/detailview/event-515f239ca1424ccf99e2204023161d15?no_cache=1": {
+  "geholt": "2026-12-01",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622844": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Vernissage zur Ausstellung \"Albert Hiller - Regensburger Leben & Werk, Modelle & Gemälde\"",
+    "start": "2027-01-04",
+    "ende": "2027-01-04",
+    "ort": "AKUSO Regensburg, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/622844",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622844",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.bayern-innovativ.de/events-termine/produktion/detail/data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarbeitung-in-echtzeit-und-erzielung-von-mehrwert/": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Data to Value: Wie wird aus Daten echter Mehrwert? | Datenverarbeitung in Echtzeit und Erzielung von Mehrwert",
+    "start": "2027-03-15",
+    "ende": "2027-03-15",
+    "ort": "Schwandorf",
+    "land": "",
+    "online": false,
+    "url": "https://www.bayern-innovativ.de/events-termine/produktion/detail/data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarbeitung-in-echtzeit-und-erzielung-von-mehrwert/",
+    "veranstalter": "",
+    "kurz": "Auf dieser bereichsübergreifenden Veranstaltung mit dem Projekt Data Innovation diskutieren Sie mit Akteuren aus der Industrie, Praxis und Forschung relevante Themen wie die Gestaltung anschlussfähiger, fairer und wirtsc",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "bayern-innovativ",
+    "quelle_name": "Bayern Innovativ – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Software, KI & Daten",
+     "Industrie & Fertigung",
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-03-15|bayern-innovativ.de/events-termine/produktion/detail/data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarbeitung-in-echtzeit-und-erzielung-von-mehrwert",
+    "quellen": [
+     "bayern-innovativ"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-03&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=wirtschaftsinformatik-informationsveranstaltung-zum-kompetenzmodul&cHash=cb2cbb8d7301ff2ef15d1c15e40267a1": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Wirtschaftsinformatik Informationsveranstaltung zum Kompetenzmodul",
+    "start": "2026-12-03",
+    "ende": "2026-12-03",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.haw-landshut.de/veranstaltungen/termin/wirtschaftsinformatik-informationsveranstaltung-zum-kompetenzmodul",
+    "veranstalter": "",
+    "kurz": "Onlineveranstaltung am Donnerstag, 03.12.2026, 12:30 – 13:30 Uhr (Zoom)",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "hs-landshut",
+    "quelle_name": "Hochschule Landshut – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-03|haw-landshut.de/veranstaltungen/termin/wirtschaftsinformatik-informationsveranstaltung-zum-kompetenzmodul",
+    "quellen": [
+     "hs-landshut"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.baystartup.de/termine/detailview/event-25582903dc9f4601ab212bfe4ede0276?no_cache=1": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Investorenkonferenz VentureCon Bioeconomy",
+    "start": "2027-06-01",
+    "ende": "2027-06-01",
+    "ort": "Werksviertel München",
+    "land": "",
+    "online": true,
+    "url": "https://www.baystartup.de/termine/detailview/event-25582903dc9f4601ab212bfe4ede0276?no_cache=1",
+    "veranstalter": "BayStartUP",
+    "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "baystartup",
+    "quelle_name": "BayStartUP – Events",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-06-01|baystartup.de/termine/detailview/event-25582903dc9f4601ab212bfe4ede0276",
+    "quellen": [
+     "baystartup"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621287": {
+  "geholt": "2026-12-01",
+  "events": [],
+  "v": 2
+ },
+ "https://www.bayern-innovativ.de/events-termine/digitalisierung/detail/data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarbeitung-in-echtzeit-und-erzielung-von-mehrwert/": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Data to Value: Wie wird aus Daten echter Mehrwert? | Datenverarbeitung in Echtzeit und Erzielung von Mehrwert",
+    "start": "2027-03-15",
+    "ende": "2027-03-15",
+    "ort": "Schwandorf",
+    "land": "",
+    "online": false,
+    "url": "https://www.bayern-innovativ.de/events-termine/digitalisierung/detail/data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarbeitung-in-echtzeit-und-erzielung-von-mehrwert/",
+    "veranstalter": "",
+    "kurz": "Auf dieser bereichsübergreifenden Veranstaltung mit dem Projekt Data Innovation diskutieren Sie mit Akteuren aus der Industrie, Praxis und Forschung relevante Themen wie die Gestaltung anschlussfähiger, fairer und wirtsc",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "bayern-innovativ",
+    "quelle_name": "Bayern Innovativ – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Software, KI & Daten",
+     "Industrie & Fertigung",
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-03-15|bayern-innovativ.de/events-termine/digitalisierung/detail/data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarbeitung-in-echtzeit-und-erzielung-von-mehrwert",
+    "quellen": [
+     "bayern-innovativ"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621489": {
+  "geholt": "2026-12-01",
+  "events": [],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-03&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=externes-rechnungs-u-pruefungswesen-informationsveranstaltung-zum-kompetenzmodul&cHash=baafd5766cf8faae51424222a74d09ba": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Externes Rechnungs- u. Prüfungswesen Informationsveranstaltung zum Kompetenzmodul",
+    "start": "2026-12-03",
+    "ende": "2026-12-03",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.haw-landshut.de/veranstaltungen/termin/externes-rechnungs-u-pruefungswesen-informationsveranstaltung-zum-kompetenzmodul",
+    "veranstalter": "",
+    "kurz": "Onlineveranstaltung am Donnerstag, 03.12.2026 um 18:30 Uhr (Zoom)",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "hs-landshut",
+    "quelle_name": "Hochschule Landshut – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-03|haw-landshut.de/veranstaltungen/termin/externes-rechnungs-u-pruefungswesen-informationsveranstaltung-zum-kompetenzmodul",
+    "quellen": [
+     "hs-landshut"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620794": {
+  "geholt": "2026-12-01",
+  "events": [],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-03&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=controlling-informationsveranstaltung-zum-kompetenzmodul&cHash=694cddc4c71322860847b2858041847f": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Controlling Informationsveranstaltung zum Kompetenzmodul",
+    "start": "2026-12-03",
+    "ende": "2026-12-03",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.haw-landshut.de/veranstaltungen/termin/controlling-informationsveranstaltung-zum-kompetenzmodul",
+    "veranstalter": "",
+    "kurz": "Hybridveranstaltung am Donnerstag, 03.12.2026, 18:00 Uhr in Raum A0 04",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "hs-landshut",
+    "quelle_name": "Hochschule Landshut – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-03|haw-landshut.de/veranstaltungen/termin/controlling-informationsveranstaltung-zum-kompetenzmodul",
+    "quellen": [
+     "hs-landshut"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621793": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Uni Art Fair",
+    "start": "2026-12-02",
+    "ende": "2026-12-02",
+    "ort": "Universität Regensburg, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/621793",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-02|regensburg.de/veranstaltungen/detail/621793",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-04&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=wirtschaftspsychologie-informationsveranstaltung-zum-kompetenzmodul&cHash=9bbd9c948da5c24161d5418c2e1a9470": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Wirtschaftspsychologie Informationsveranstaltung zum Kompetenzmodul",
+    "start": "2026-12-04",
+    "ende": "2026-12-04",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.haw-landshut.de/veranstaltungen/termin/wirtschaftspsychologie-informationsveranstaltung-zum-kompetenzmodul",
+    "veranstalter": "",
+    "kurz": "Onlineveranstaltung am Freitag, 04.12.2026 14:00-15:00 Uhr (Zoom)",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "hs-landshut",
+    "quelle_name": "Hochschule Landshut – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-04|haw-landshut.de/veranstaltungen/termin/wirtschaftspsychologie-informationsveranstaltung-zum-kompetenzmodul",
+    "quellen": [
+     "hs-landshut"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startup-region-stuttgart.de/termine/gruendungs-werkstatt-marke-eigenbau/": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Gründungs-Werkstatt – Marke: Eigenbau",
+    "start": "2026-12-03",
+    "ende": "2026-12-03",
+    "ort": "Tinkertank-Co-Making-Space",
+    "land": "",
+    "online": false,
+    "url": "https://www.startup-region-stuttgart.de/termine/gruendungs-werkstatt-marke-eigenbau/",
+    "veranstalter": "",
+    "kurz": "Wie wird aus einer Geschäftsidee eine Marke zum Anfassen? Bei der Gründungs-Werkstatt „Marke: Eigenbau“ am 3. Dezember 2026 in Ludwigsburg können Gründerinnen und Gründer kreativ werden und ihre ersten eigenen Merchandis",
+    "methode": "json-ld",
+    "quelle_id": "startup-region-stuttgart",
+    "quelle_name": "Start-up-Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2026-12-03|startup-region-stuttgart.de/termine/gruendungs-werkstatt-marke-eigenbau",
+    "quellen": [
+     "startup-region-stuttgart"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-04&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=finanzmanagement-informationsveranstaltung-zum-kompetenzmodul&cHash=58c9ec94a3e249be6c9ec8faf1ce61a4": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Finanzmanagement Informationsveranstaltung zum Kompetenzmodul",
+    "start": "2026-12-04",
+    "ende": "2026-12-04",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.haw-landshut.de/veranstaltungen/termin/finanzmanagement-informationsveranstaltung-zum-kompetenzmodul",
+    "veranstalter": "",
+    "kurz": "Onlineveranstaltung am Freitag, 04.12.2026; 15:30 – 16:30 Uhr (Zoom)",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "hs-landshut",
+    "quelle_name": "Hochschule Landshut – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-04|haw-landshut.de/veranstaltungen/termin/finanzmanagement-informationsveranstaltung-zum-kompetenzmodul",
+    "quellen": [
+     "hs-landshut"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://messe-muenchen.de/de/veranstaltungen/asean-ceramics-vietnam/": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "ceramics Vietnam",
+    "start": "2026-12-04",
+    "ende": "2026-12-04",
+    "ort": "",
+    "land": "",
+    "online": false,
+    "url": "https://messe-muenchen.de/de/veranstaltungen/asean-ceramics-vietnam/",
+    "veranstalter": "Messe München GmbH",
+    "kurz": "Südostasiens führende internationale Fachmesse für die keramische Industrie. Die Veranstaltung findet jährlich abwechselnd in Thailand und Vietnam statt. Die ASEAN Ceramics 2026 findet in Vietnam statt und wird von MMI A",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "messe-muenchen",
+    "quelle_name": "Messe München – Messekalender",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Industrie & Fertigung"
+    ],
+    "schluessel": "2026-12-04|messe-muenchen.de/de/veranstaltungen/asean-ceramics-vietnam",
+    "quellen": [
+     "messe-muenchen"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/medkap-pitchevent-at-at-orbiz-josef-%281%29": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "MEDKAP Pitchevent at at ORBIZ Josef",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "214a Josefstrasse 8005 Zürich",
+    "land": "",
+    "online": false,
+    "url": "https://www.startupticker.ch/en/events/medkap-pitchevent-at-at-orbiz-josef-%281%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2026-12-16|startupticker.ch/en/events/medkap-pitchevent-at-at-orbiz-josef-%281%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.biz-up.at/veranstaltung/foerderberatung-in-ihrer-region-bezirk-braunau-03-12-2026": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Förderberatung in Ihrer Region: Bezirk Braunau",
+    "start": "2026-12-03",
+    "ende": "2026-12-03",
+    "ort": "Braunau am Inn",
+    "land": "",
+    "online": false,
+    "url": "https://www.biz-up.at/veranstaltung/foerderberatung-in-ihrer-region-bezirk-braunau-03-12-2026",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "business-upper-austria",
+    "quelle_name": "Business Upper Austria – Veranstaltungen",
+    "region_hinweis": "Österreich",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-03|biz-up.at/veranstaltung/foerderberatung-in-ihrer-region-bezirk-braunau-03-12-2026",
+    "quellen": [
+     "business-upper-austria"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/index.php/en/events/introduction-a-la-generation-de-prospects-%285%29": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Introduction à la génération de prospects",
+    "start": "2027-02-13",
+    "ende": "2027-02-13",
+    "ort": "Online",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/index.php/en/events/introduction-a-la-generation-de-prospects-%285%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-13|startupticker.ch/index.php/en/events/introduction-a-la-generation-de-prospects-%285%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.biz-up.at/veranstaltung/roadmap2security-vertiefungsmodul-6-forschungsfoerderung-04-12-2026": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Roadmap2Security – Vertiefungsmodul 6: Forschungsförderung",
+    "start": "2026-12-04",
+    "ende": "2026-12-04",
+    "ort": "Linz",
+    "land": "",
+    "online": false,
+    "url": "https://www.biz-up.at/veranstaltung/roadmap2security-vertiefungsmodul-6-forschungsfoerderung-04-12-2026",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "business-upper-austria",
+    "quelle_name": "Business Upper Austria – Veranstaltungen",
+    "region_hinweis": "Österreich",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-04|biz-up.at/veranstaltung/roadmap2security-vertiefungsmodul-6-forschungsfoerderung-04-12-2026",
+    "quellen": [
+     "business-upper-austria"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/deadline-eic-accelerator": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Deadline EIC Accelerator",
+    "start": "2026-12-17",
+    "ende": "2026-12-17",
+    "ort": "Swiss startups can apply",
+    "land": "",
+    "online": false,
+    "url": "https://www.startupticker.ch/en/events/deadline-eic-accelerator",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2026-12-17|startupticker.ch/en/events/deadline-eic-accelerator",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.biz-up.at/veranstaltung/foerdersprechtag-ooe-foerderinformation-im-einzelgespraech-09-12-2026": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Fördersprechtag OÖ: Förderinformation im Einzelgespräch",
+    "start": "2026-12-09",
+    "ende": "2026-12-09",
+    "ort": "Linz",
+    "land": "",
+    "online": false,
+    "url": "https://www.biz-up.at/veranstaltung/foerdersprechtag-ooe-foerderinformation-im-einzelgespraech-09-12-2026",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "business-upper-austria",
+    "quelle_name": "Business Upper Austria – Veranstaltungen",
+    "region_hinweis": "Österreich",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-09|biz-up.at/veranstaltung/foerdersprechtag-ooe-foerderinformation-im-einzelgespraech-09-12-2026",
+    "quellen": [
+     "business-upper-austria"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/horizon-europe-swiss-implementation-day": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Horizon Europe Swiss Implementation Day",
+    "start": "2026-12-17",
+    "ende": "2026-12-17",
+    "ort": "Brückenstrasse 79 (Marzili) Zip 3007 City Bern",
+    "land": "",
+    "online": false,
+    "url": "https://www.startupticker.ch/en/events/horizon-europe-swiss-implementation-day",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-17|startupticker.ch/en/events/horizon-europe-swiss-implementation-day",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/index.php/en/events/wie-gruende-ich-eine-firma-%286%29": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Wie gründe ich eine Firma",
+    "start": "2026-12-17",
+    "ende": "2026-12-17",
+    "ort": "Online",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/index.php/en/events/wie-gruende-ich-eine-firma-%286%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2026-12-17|startupticker.ch/index.php/en/events/wie-gruende-ich-eine-firma-%286%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/index.php/en/events/ip-basisworkshop-%2822%29": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "IP-Basisworkshop",
+    "start": "2026-12-17",
+    "ende": "2026-12-17",
+    "ort": "Online",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/index.php/en/events/ip-basisworkshop-%2822%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-17|startupticker.ch/index.php/en/events/ip-basisworkshop-%2822%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/deadline-swiss-logistics-award": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Deadline Swiss Logistics Award",
+    "start": "2026-12-18",
+    "ende": "2026-12-18",
+    "ort": "Startup Camp India",
+    "land": "",
+    "online": false,
+    "url": "https://www.startupticker.ch/en/events/deadline-swiss-logistics-award",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Logistik & Handel"
+    ],
+    "schluessel": "2026-12-18|startupticker.ch/en/events/deadline-swiss-logistics-award",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/ip-workshop-searching-patents-in-public-databases-%2818%29": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "IP Workshop: Searching Patents in public databases",
+    "start": "2026-12-18",
+    "ende": "2026-12-18",
+    "ort": "Remote",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/ip-workshop-searching-patents-in-public-databases-%2818%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2026-12-18|startupticker.ch/en/events/ip-workshop-searching-patents-in-public-databases-%2818%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/ip-workshop-patenting-in-life-science-%2816%29": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "IP Workshop: Patenting in Life Science",
+    "start": "2026-12-22",
+    "ende": "2026-12-22",
+    "ort": "Remote",
+    "land": "",
+    "online": false,
+    "url": "https://www.startupticker.ch/en/events/ip-workshop-patenting-in-life-science-%2816%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-22|startupticker.ch/en/events/ip-workshop-patenting-in-life-science-%2816%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2811%29": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "IP Workshop: Searching with The Lens",
+    "start": "2026-12-23",
+    "ende": "2026-12-23",
+    "ort": "Remote",
+    "land": "",
+    "online": false,
+    "url": "https://www.startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2811%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-23|startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2811%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/deadline-i4n-award": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Deadline Ernst Göhner Stiftung",
+    "start": "2026-12-31",
+    "ende": "2026-12-31",
+    "ort": "Startup Camp India",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/deadline-i4n-award",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-31|startupticker.ch/en/events/deadline-i4n-award",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/deadline-w-a-de-vigier-foundation-startup-award": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Deadline W A de Vigier Foundation Startup Award",
+    "start": "2027-01-04",
+    "ende": "2027-01-04",
+    "ort": "Startup Camp India",
+    "land": "",
+    "online": false,
+    "url": "https://www.startupticker.ch/en/events/deadline-w-a-de-vigier-foundation-startup-award",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-01-04|startupticker.ch/en/events/deadline-w-a-de-vigier-foundation-startup-award",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.intersolar.de/konferenz/call-for-abstracts?ref=m5f53a666f3a2cb2fee160554-s648b1d3a246f8c29905bc943-t1796162193-ceae57b19": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Vortragseinreichungen The smarter E Europe Conference 2027",
+    "start": "2026-12-07",
+    "ende": "2026-12-07",
+    "ort": "Termin",
+    "land": "",
+    "online": false,
+    "url": "https://www.intersolar.de/konferenz/call-for-abstracts?ref=m5f53a666f3a2cb2fee160554-s648b1d3a246f8c29905bc943-t1796162193-ceae57b19",
+    "veranstalter": "",
+    "kurz": "Vortragseinreichungen der The smarter E Europe Conference sind vom 16. November bis 7. Dezember 2026 möglich.",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "intersolar-events",
+    "quelle_name": "The smarter E Europe – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Energie & Solar"
+    ],
+    "schluessel": "2026-12-07|intersolar.de/konferenz/call-for-abstracts",
+    "quellen": [
+     "intersolar-events"
+    ],
+    "zuerst_gesehen": "2026-11-04",
+    "erfasst_als": null,
+    "entscheidung": "abgelehnt: als Frist bei intersolar-2027 eingetragen"
+   }
+  ],
+  "v": 2
+ },
+ "https://wrs.region-stuttgart.de/termine/xr-in-der-aus-und-weiterbildung-lab-visit-am-vdc/": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "XR in der Aus- und Weiterbildung – Lab Visit am VDC",
+    "start": "2026-12-03",
+    "ende": "2026-12-03",
+    "ort": "Virtual Dimension Center (VDC), Fellbach",
+    "land": "",
+    "online": false,
+    "url": "https://wrs.region-stuttgart.de/termine/xr-in-der-aus-und-weiterbildung-lab-visit-am-vdc/",
+    "veranstalter": "",
+    "kurz": "Exklusive Einblicke in XR-Lösungen für Training und Qualifizierung sowie Vorstellung der Projekte InnoVET PLUS XR-Upskill und InnoVET PLUS XR2ACH",
+    "methode": "json-ld",
+    "quelle_id": "wrs-termine",
+    "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-03|wrs.region-stuttgart.de/termine/xr-in-der-aus-und-weiterbildung-lab-visit-am-vdc",
+    "quellen": [
+     "wrs-termine"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": "xr-in-der-aus-und-weiterbildung-lab-visit-am-vdc-2026",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://it.region-stuttgart.de/termine/women-of-tech-im-laendle-2/": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Women of Tech im Ländle: XMAS Special",
+    "start": "2026-12-08",
+    "ende": "2026-12-08",
+    "ort": "men of Tech im ...Women ...",
+    "land": "",
+    "online": false,
+    "url": "https://it.region-stuttgart.de/termine/women-of-tech-im-laendle-2/",
+    "veranstalter": "IT Region Stuttgart",
+    "kurz": "Punsch & Prompting: Mit Mut die eigene Zukunft gestalten mit dem Women of Tech im Ländle XMAS Special.",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "it-region-stuttgart",
+    "quelle_name": "IT-Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2026-12-08|it.region-stuttgart.de/termine/women-of-tech-im-laendle-2",
+    "quellen": [
+     "it-region-stuttgart"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://wrs.region-stuttgart.de/termine/wer-macht-heute-die-nachrichten-newsfluencer-und-creator-journalism-im-fokus-beim-m%c2%b3/": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Wer macht heute die Nachrichten? Newsfluencer und Creator Journalism im Fokus beim M³",
+    "start": "2026-12-03",
+    "ende": "2026-12-03",
+    "ort": "Das Gutbrod",
+    "land": "",
+    "online": false,
+    "url": "https://wrs.region-stuttgart.de/termine/wer-macht-heute-die-nachrichten-newsfluencer-und-creator-journalism-im-fokus-beim-m%c2%b3/",
+    "veranstalter": "",
+    "kurz": "Wie werden Journalist*innen zu Newsfluencern und wie bleiben dabei journalistische Qualität und Glaubwürdigkeit gewährleistet?",
+    "methode": "json-ld",
+    "quelle_id": "wrs-termine",
+    "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-03|wrs.region-stuttgart.de/termine/wer-macht-heute-die-nachrichten-newsfluencer-und-creator-journalism-im-fokus-beim-m%c2%b3",
+    "quellen": [
+     "wrs-termine"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-12/": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Cybersecurity Region Stuttgart Meetup | 2026.12 @ WRS",
+    "start": "2026-12-08",
+    "ende": "2026-12-08",
+    "ort": "Stuttgart",
+    "land": "",
+    "online": false,
+    "url": "https://it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-12/",
+    "veranstalter": "IT Region Stuttgart",
+    "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "it-region-stuttgart",
+    "quelle_name": "IT-Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2026-12-08|it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-12",
+    "quellen": [
+     "it-region-stuttgart"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://wrs.region-stuttgart.de/termine/panel-get-together-ueberlaenge/": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "PANEL & GET-TOGETHER ‚ÜBERLÄNGE‘",
+    "start": "2026-12-04",
+    "ende": "2026-12-04",
+    "ort": "Schankstelle, Stuttgart",
+    "land": "",
+    "online": false,
+    "url": "https://wrs.region-stuttgart.de/termine/panel-get-together-ueberlaenge/",
+    "veranstalter": "",
+    "kurz": "Film Commission Region Stuttgart lädt im Rahmen der 32. Filmschau Baden-Württemberg zum Panel mit anschließendem Get-Together ein.",
+    "methode": "json-ld",
+    "quelle_id": "wrs-termine",
+    "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-04|wrs.region-stuttgart.de/termine/panel-get-together-ueberlaenge",
+    "quellen": [
+     "wrs-termine"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-geschaftsmodell26-2/": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "STARTUP xpress CURRICULUM Advanced: Geschäftsmodell und Businessplan",
+    "start": "2026-12-08",
+    "ende": "2026-12-08",
+    "ort": "AI xpress",
+    "land": "",
+    "online": false,
+    "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-geschaftsmodell26-2/",
+    "veranstalter": "",
+    "kurz": "Präsenz-Workshop für Startups",
+    "methode": "json-ld",
+    "quelle_id": "wrs-termine",
+    "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2026-12-08|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-geschaftsmodell26-2",
+    "quellen": [
+     "wrs-termine"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": "startup-xpress-curriculum-advanced-geschaeftsmodell-und-busi-2026",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://it.region-stuttgart.de/termine/zeit-fuer-meine-zukunft-weiterbildung-3/": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Zeit für meine Zukunft: Weiterbildung!",
+    "start": "2026-12-09",
+    "ende": "2026-12-09",
+    "ort": "zd-bb.de/events/think-big-zeit-f…",
+    "land": "",
+    "online": false,
+    "url": "https://it.region-stuttgart.de/termine/zeit-fuer-meine-zukunft-weiterbildung-3/",
+    "veranstalter": "IT Region Stuttgart",
+    "kurz": "Sie stehen im Job, bei der Arbeitssuche oder beim Wiedereinstieg in den Beruf vor Herausforderungen? Sie überlegen, ob eine Weiterbildung hilfreich sein könnte?",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "it-region-stuttgart",
+    "quelle_name": "IT-Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2026-12-09|it.region-stuttgart.de/termine/zeit-fuer-meine-zukunft-weiterbildung-3",
+    "quellen": [
+     "it-region-stuttgart"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.thenec.co.uk/events/pokémon-regional-championships-birmingham/": {
+  "geholt": "2026-12-01",
+  "events": [],
+  "fehler": "UnicodeEncodeError"
+ },
+ "https://een.ec.europa.eu/events/interclustering-mission-step-paris-2026": {
+  "geholt": "2026-12-01",
+  "events": [
+   {
+    "titel": "Interclustering mission at STEP Paris 2026",
+    "start": "2026-12-02",
+    "ende": "2026-12-02",
+    "ort": "",
+    "land": "",
+    "online": false,
+    "url": "https://een.ec.europa.eu/events/interclustering-mission-step-paris-2026",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "een-events",
+    "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-02|een.ec.europa.eu/events/interclustering-mission-step-paris-2026",
+    "quellen": [
+     "een-events"
+    ],
+    "zuerst_gesehen": "2026-12-01",
+    "erfasst_als": null,
     "entscheidung": ""
    }
   ],
