@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-11-30 14:25 UTC",
- "quellen_gesamt": 162,
- "quellen_ok": 161,
- "kandidaten": 828,
- "neu": 23,
+ "abgerufen": "2026-12-01 05:49 UTC",
+ "quellen_gesamt": 164,
+ "quellen_ok": 162,
+ "kandidaten": 839,
+ "neu": 30,
  "quellen": [
   {
    "id": "auma-bau",
@@ -19,7 +19,7 @@
    "id": "austrianstartups",
    "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
+   "zuletzt_ok": "2026-12-01",
    "methoden": [],
    "fehler": ""
   },
@@ -40,6 +40,14 @@
     "detailseiten:2"
    ],
    "fehler": ""
+  },
+  {
+   "id": "baunetzwissen-veranstaltungen",
+   "ok": false,
+   "anzahl": 0,
+   "zuletzt_ok": "",
+   "methoden": [],
+   "fehler": "RuntimeError: alle Seiten fehlgeschlagen: HTTPError, HTTPError, HTTPError, HTTPError, HTTPError"
   },
   {
    "id": "bayern-innovativ",
@@ -63,7 +71,7 @@
    "id": "bayika",
    "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
+   "zuletzt_ok": "2026-12-01",
    "methoden": [
     "datumszeilen"
    ],
@@ -93,7 +101,7 @@
    "id": "bitkom",
    "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
+   "zuletzt_ok": "2026-12-01",
    "methoden": [
     "detailseiten:1",
     "datumszeilen"
@@ -104,7 +112,7 @@
    "id": "bsw-solar",
    "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
+   "zuletzt_ok": "2026-12-01",
    "methoden": [
     "detailseiten:2"
    ],
@@ -122,7 +130,7 @@
    "id": "buildingsmart",
    "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
+   "zuletzt_ok": "2026-12-01",
    "methoden": [
     "detailseiten:1"
    ],
@@ -145,6 +153,17 @@
    "zuletzt_ok": "2026-11-30",
    "methoden": [
     "json-ld"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "carmen-ev",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-01",
+   "methoden": [
+    "tribe-api-fehler:HTTPError",
+    "datumszeilen"
    ],
    "fehler": ""
   },
@@ -256,7 +275,7 @@
    "id": "energieagentur-regensburg",
    "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
+   "zuletzt_ok": "2026-12-01",
    "methoden": [
     "datumszeilen"
    ],
@@ -532,7 +551,7 @@
    "id": "gruenderkueche-termine",
    "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
+   "zuletzt_ok": "2026-12-01",
    "methoden": [
     "datumszeilen"
    ],
@@ -634,9 +653,12 @@
   {
    "id": "ihk-nuernberg",
    "ok": true,
-   "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
-   "methoden": [],
+   "anzahl": 17,
+   "zuletzt_ok": "2026-12-01",
+   "methoden": [
+    "json-ld",
+    "detailseiten:7"
+   ],
    "fehler": ""
   },
   {
@@ -719,7 +741,7 @@
    "id": "link-landshut",
    "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
+   "zuletzt_ok": "2026-12-01",
    "methoden": [
     "tribe-api-fehler:HTTPError"
    ],
@@ -1263,8 +1285,10 @@
    "id": "pv-magazine-webinare",
    "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
-   "methoden": [],
+   "zuletzt_ok": "2026-12-01",
+   "methoden": [
+    "datumszeilen"
+   ],
    "fehler": ""
   },
   {
@@ -1366,7 +1390,7 @@
    "id": "startup-salzburg",
    "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
+   "zuletzt_ok": "2026-12-01",
    "methoden": [],
    "fehler": ""
   },
@@ -1422,9 +1446,11 @@
   {
    "id": "thd-events",
    "ok": true,
-   "anzahl": 0,
-   "zuletzt_ok": "2026-11-30",
-   "methoden": [],
+   "anzahl": 6,
+   "zuletzt_ok": "2026-12-01",
+   "methoden": [
+    "detailseiten:22"
+   ],
    "fehler": ""
   },
   {
