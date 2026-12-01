@@ -2129,7 +2129,8 @@
     "https://www.baunetzwissen.de/nachhaltig-bauen/tipps/veranstaltungen"
    ],
    "folge": "/tipps/veranstaltungen/[a-z0-9-]+-\\d{6,}",
-   "notiz": "neu 12/2026: Fachveranstaltungen Bau/Holz/Dach/Solar"
+   "notiz": "12/2026 angelegt, Abruf scheitert (HTTP-Fehler, vermutlich Sperre) – per Websuche abdecken",
+   "aktiv": false
   },
   {
    "id": "carmen-ev",
@@ -2141,7 +2142,7 @@
    "weitere_urls": [
     "https://carmen-ev.de/tag/workshop"
    ],
-   "notiz": "neu 12/2026: Pflichtquelle C.A.R.M.E.N. (Straubing)"
+   "notiz": "neu 12/2026: Pflichtquelle C.A.R.M.E.N. (Straubing); erster Abruf ohne Treffer – URL prüfen"
   }
  ]
 }

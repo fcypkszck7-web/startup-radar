@@ -132,7 +132,7 @@
   "gesamt": 3.2,
   "prioritaet": "B",
   "kategorie": "Sonstiges",
-  "archiv": false
+  "archiv": true
  },
  {
   "id": "ecomondo-2026",
@@ -10794,8 +10794,8 @@
   "geprueft": "2026-11-16",
   "herkunft": "abruf:oth-aw",
   "geo": [
-   49.3,
-   12.1
+   49.8705,
+   11.8879
   ],
   "gesamt": 2.7,
   "prioritaet": "C",
@@ -10973,7 +10973,7 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Sonstiges",
-  "archiv": false
+  "archiv": true
  },
  {
   "id": "espc-2026-microsoft-365-and-ai-conference-2026",
@@ -11057,7 +11057,7 @@
   "gesamt": 3.7,
   "prioritaet": "B",
   "kategorie": "Pitch & Demo Day",
-  "archiv": false,
+  "archiv": true,
   "branchen": [
    "Gründung & Innovation",
    "Bau & Immobilien"
@@ -11106,7 +11106,7 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Sonstiges",
-  "archiv": false
+  "archiv": true
  },
  {
   "id": "ki-roundtable-2026",
@@ -11150,7 +11150,7 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Netzwerk",
-  "archiv": false
+  "archiv": true
  },
  {
   "id": "online-infoveranstaltung-unseres-foerdermitgliedes-wienerber-2026",
@@ -11193,7 +11193,7 @@
   "gesamt": 3.8,
   "prioritaet": "B",
   "kategorie": "Vortrag & Webinar",
-  "archiv": false
+  "archiv": true
  },
  {
   "id": "onlinestammtisch-2026",
@@ -11236,7 +11236,7 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Netzwerk",
-  "archiv": false
+  "archiv": true
  },
  {
   "id": "paradigmenwechsel-im-heizsystem-hohe-schuettleistung-trifft-2026",
@@ -11279,7 +11279,7 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Vortrag & Webinar",
-  "archiv": false
+  "archiv": true
  },
  {
   "id": "tiefengeothermie-technologie-und-anwendung-in-der-praxis-2026",
@@ -11322,7 +11322,7 @@
   "gesamt": 2.8,
   "prioritaet": "C",
   "kategorie": "Vortrag & Webinar",
-  "archiv": false
+  "archiv": true
  },
  {
   "id": "trinationaler-erfahrungsaustausch-die-zukunft-des-einfamilie-2026",
@@ -11410,7 +11410,7 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Netzwerk",
-  "archiv": false
+  "archiv": true
  },
  {
   "id": "e4s-the-innovation-ecosystem-of-tu-wien-2026",
@@ -11899,6 +11899,49 @@
   "archiv": false
  },
  {
+  "id": "infoabend-zum-thema-gih-ausbildung-gebaeudeenergieberatende-2026",
+  "name": "Infoabend zum Thema GIH-Ausbildung – Gebäudeenergieberatende für Wohngebäude",
+  "format": "Infoveranstaltung",
+  "veranstalter": "GIH Bundesverband Gebäudeenergieberater Ingenieure Handwerker",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2026-12-01",
+  "ende": "2026-12-01",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Informationsabend zur Weiterbildung als Energieberater für Wohngebäude",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Gebäudetechnik"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.gih.de/veranstaltung/infoabend-zum-thema-gih-ausbildung-gebaeudeenergieberatende-fuer-wohngebaeude-4/",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:geb-energieberater",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "informationsveranstaltungen-zum-gmodg-2026",
   "name": "Informationsveranstaltungen zum GModG",
   "format": "Webinar",
@@ -11933,6 +11976,50 @@
   },
   "quelle": "https://www.gih.de/veranstaltung/informationsveranstaltungen-zum-gmodg-4/",
   "geprueft": "2026-11-30",
+  "herkunft": "abruf:geb-energieberater",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
+  "id": "infoveranstaltung-waermepumpen-precheck-2026",
+  "name": "Infoveranstaltung Wärmepumpen-Precheck",
+  "format": "Infoveranstaltung",
+  "veranstalter": "GIH Bundesverband Gebäudeenergieberater Ingenieure Handwerker",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2026-12-01",
+  "ende": "2026-12-01",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Qualifizierung zum Berater für den Wärmepumpen-Vorab-Check in Bestandsgebäuden",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Gebäudetechnik",
+   "Handwerk"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.gih.de/veranstaltung/infoveranstaltung-waermepumpen-precheck/",
+  "geprueft": "2026-12-01",
   "herkunft": "abruf:geb-energieberater",
   "geo": null,
   "online": true,
@@ -14891,6 +14978,52 @@
   "archiv": false
  },
  {
+  "id": "wind-turbine-blade-manufacture-2026",
+  "name": "Wind Turbine Blade Manufacture 2026",
+  "format": "Fachkonferenz",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "InterContinental Düsseldorf, Düsseldorf",
+  "land": "DE",
+  "region": "Nordrhein-Westfalen",
+  "rubrik": "de",
+  "start": "2026-12-08",
+  "ende": "2026-12-10",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Konstruktion, Verbundwerkstoffe und Fertigung von Rotorblättern",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Material & Kreislauf",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_advanced-materials.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   51.2601,
+   6.734
+  ],
+  "gesamt": 1.8,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
   "id": "informationen-zur-existenzgruendung-esslingen-2026",
   "name": "Informationen zur Existenzgründung (Esslingen)",
   "format": "Infoveranstaltung",
@@ -15501,6 +15634,50 @@
   "archiv": false
  },
  {
+  "id": "hybrid-veranstaltung-null-haftung-bei-werbung-und-wettbewerb-2026",
+  "name": "Hybrid-Veranstaltung: \"Null Haftung bei Werbung und Wettbewerb?\"",
+  "format": "Vortrag (hybrid)",
+  "veranstalter": "Handwerkskammer für München und Oberbayern",
+  "ort": "Handwerkskammer für München und Oberbayern, München",
+  "land": "DE",
+  "region": "Bayern (Oberbayern)",
+  "rubrik": "de",
+  "start": "2026-12-10",
+  "ende": "2026-12-10",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "zu prüfen",
+  "zielgruppe": "",
+  "fokus": "Rechtliche Fallstricke bei Werbung und Wettbewerb für Handwerksbetriebe",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Handwerk"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.hwk-muenchen.de/termine/hybrid-veranstaltung-null-haftung-bei-werbung-und-wettbewerb-74,0,evedetail.html?eve=5162",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:hwk-muenchen",
+  "geo": [
+   48.1374,
+   11.5755
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "ideenpitch-region-nuernberg-x-mas-edition-2026",
   "name": "IdeenPitch Region Nürnberg: X-Mas Edition!",
   "format": "Pitch-Abend",
@@ -16024,6 +16201,49 @@
   "archiv": false
  },
  {
+  "id": "webinar-quantum-computing-and-smart-energy-systems-2026",
+  "name": "WEBINAR: Quantum Computing and Smart Energy Systems",
+  "format": "Webinar",
+  "veranstalter": "Technische Hochschule Deggendorf",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2026-12-15",
+  "ende": "2026-12-15",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Quantencomputing als Werkzeug für intelligente Energiesysteme",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Software, KI & Daten"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.th-deg.de/de/veranstaltung?id=44289634",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:thd-events",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "businessplan-fuer-bank-und-gruendung-2026-1216",
   "name": "Businessplan für Bank und Gründung",
   "format": "Webinar",
@@ -16146,6 +16366,51 @@
   "herkunft": "abruf:hwk-muenchen",
   "geo": null,
   "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Workshop & Seminar",
+  "archiv": false
+ },
+ {
+  "id": "ki-workshop-fuer-den-mittelstand-2026",
+  "name": "KI-Workshop für den Mittelstand",
+  "format": "Workshop",
+  "veranstalter": "Technische Hochschule Deggendorf",
+  "ort": "Campus Kemnath der TH Deggendorf, Kemnath",
+  "land": "DE",
+  "region": "Bayern (Oberpfalz)",
+  "rubrik": "region",
+  "start": "2026-12-17",
+  "ende": "2026-12-17",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Praxisnaher Einstieg in KI-Anwendungen für mittelständische Unternehmen",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Software, KI & Daten",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.th-deg.de/de/veranstaltung?id=44289919",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:thd-events",
+  "geo": [
+   48.84,
+   12.9606
+  ],
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Workshop & Seminar",
@@ -17126,6 +17391,51 @@
   "archiv": false
  },
  {
+  "id": "empack-zuerich-2027",
+  "name": "Empack Zürich 2027",
+  "format": "Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Ferienmesse Zürich, Zürich",
+  "land": "CH",
+  "region": "Schweiz (Zürich)",
+  "rubrik": "noneu",
+  "start": "2027-01-27",
+  "ende": "2027-01-28",
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Verpackungslösungen und -materialien",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Logistik & Handel",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-han.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   47.3769,
+   8.5417
+  ],
+  "gesamt": 2.0,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
   "rubrik": "eu",
   "id": "klimahouse-2027",
   "name": "Klimahouse 2027 inkl. Future Hub",
@@ -17211,6 +17521,51 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
+  "id": "all-about-automation-berlin-2027",
+  "name": "all about automation Berlin 2027",
+  "format": "Regionale Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "The Station Berlin, Berlin",
+  "land": "DE",
+  "region": "Berlin",
+  "rubrik": "de",
+  "start": "2027-01-27",
+  "ende": "2027-01-28",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Regionale Fachmesse für Industrieautomation",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   52.52,
+   13.405
+  ],
+  "gesamt": 1.8,
+  "prioritaet": "C",
+  "kategorie": "Messe",
   "archiv": false
  },
  {
@@ -17347,6 +17702,97 @@
   "gesamt": 2.6,
   "prioritaet": "C",
   "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "urban-tec-congress-2027",
+  "name": "Urban Tec Congress 2027",
+  "format": "Fachmesse mit Kongress",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe Offenburg, Offenburg",
+  "land": "DE",
+  "region": "Baden-Württemberg",
+  "rubrik": "de",
+  "start": "2027-02-02",
+  "ende": "2027-02-03",
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Kommunaltechnik, Straßenbau und kommunale Infrastruktur",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Bau & Immobilien",
+   "Material & Kreislauf"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_waste-management-recycling.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   48.4734,
+   7.9442
+  ],
+  "gesamt": 2.0,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "turnus": "jährlich",
+  "zeitraum": "Februar 2027 (genaues Datum zu prüfen)",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin zu prüfen",
+  "kosten": "",
+  "zielgruppe": "Betonfertigteil- und Bauindustrie",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "herkunft": "recherche:monat",
+  "geprueft": "2026-12-01",
+  "id": "betontage-2027",
+  "name": "71. BetonTage 2027",
+  "format": "Fachkongress mit Ausstellung",
+  "veranstalter": "FBF Betondienst",
+  "ort": "Edwin-Scharff-Haus, Neu-Ulm",
+  "land": "DE",
+  "region": "Bayern (Schwaben)",
+  "rubrik": "de",
+  "start": "2027-02-09",
+  "ende": "2027-02-11",
+  "status": "geschätzt",
+  "fokus": "Branchentreff der Beton- und Fertigteilindustrie mit Vorträgen zu Technik, Nachhaltigkeit und Digitalisierung",
+  "branchen": [
+   "Bau & Immobilien",
+   "Material & Kreislauf",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.bft-international.com/en/termine/71st-betontage-4380628.html",
+  "geo": [
+   48.4011,
+   9.9876
+  ],
+  "gesamt": 2.6,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
   "archiv": false
  },
  {
@@ -17715,6 +18161,51 @@
   "archiv": false
  },
  {
+  "id": "ihk-energie-und-ressourcen-scouts-qualifizierung-fuer-auszub-2027",
+  "name": "IHK-Energie- und Ressourcen-Scouts - Qualifizierung für Auszubildende",
+  "format": "Qualifizierung",
+  "veranstalter": "IHK Nürnberg für Mittelfranken",
+  "ort": "IHK Nürnberg für Mittelfranken, Nürnberg",
+  "land": "DE",
+  "region": "Bayern (Mittelfranken)",
+  "rubrik": "de",
+  "start": "2027-02-18",
+  "ende": "2027-07-15",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Auszubildende als Energie- und Ressourcen-Scouts für Effizienzprojekte im Betrieb qualifizieren",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Material & Kreislauf"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.ihk-nuernberg.de/veranstaltungen/detail/ihk-energie-und-ressourcen-scouts-2731",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:ihk-nuernberg",
+  "geo": [
+   49.4521,
+   11.0767
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Sonstiges",
+  "archiv": false
+ },
+ {
   "id": "angel-akademie-2027",
   "name": "Angel-Akademie 2027",
   "format": "Seminar",
@@ -17891,6 +18382,96 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
+  "id": "energiemanager-training-ihk-european-energymanager-2027",
+  "name": "EnergieManager Training (IHK) | European EnergyManager",
+  "format": "Lehrgang",
+  "veranstalter": "IHK-Akademie Mittelfranken",
+  "ort": "IHK-Akademie Mittelfranken, Nürnberg",
+  "land": "DE",
+  "region": "Bayern (Mittelfranken)",
+  "rubrik": "de",
+  "start": "2027-02-23",
+  "ende": "2027-12-16",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "kostenpflichtig (zu prüfen)",
+  "zielgruppe": "",
+  "fokus": "Weiterbildung zum betrieblichen Energiemanager nach europäischem Standard",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.ihk-nuernberg.de/veranstaltungen/detail/energiemanager-training-ihk-european-energymanager-3277",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:ihk-nuernberg",
+  "geo": [
+   49.4521,
+   11.0767
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Sonstiges",
+  "archiv": false
+ },
+ {
+  "id": "empack-dortmund-2027",
+  "name": "Empack Dortmund 2027",
+  "format": "Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe Dortmund, Dortmund",
+  "land": "DE",
+  "region": "Nordrhein-Westfalen",
+  "rubrik": "de",
+  "start": "2027-02-24",
+  "ende": "2027-02-25",
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Verpackungslösungen entlang der Wertschöpfungskette",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Logistik & Handel",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-han.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   51.5136,
+   7.4653
+  ],
+  "gesamt": 1.8,
+  "prioritaet": "C",
+  "kategorie": "Messe",
   "archiv": false
  },
  {
@@ -18650,6 +19231,51 @@
    12.404
   ],
   "gesamt": 2.6,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "all-about-automation-friedrichshafen-2027",
+  "name": "all about automation Friedrichshafen 2027",
+  "format": "Regionale Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe Friedrichshafen, Friedrichshafen",
+  "land": "DE",
+  "region": "Baden-Württemberg",
+  "rubrik": "de",
+  "start": "2027-03-02",
+  "ende": "2027-03-03",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Regionale Fachmesse für Industrieautomation",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   47.672,
+   9.511
+  ],
+  "gesamt": 2.0,
   "prioritaet": "C",
   "kategorie": "Messe",
   "archiv": false
@@ -19733,6 +20359,51 @@
   "archiv": false
  },
  {
+  "id": "automotive-logistics-europe-2027",
+  "name": "Automotive Logistics Europe 2027",
+  "format": "Konferenz",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Kameha Grand, Bonn",
+  "land": "DE",
+  "region": "Nordrhein-Westfalen",
+  "rubrik": "de",
+  "start": "2027-03-16",
+  "ende": "2027-03-18",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Lieferketten und Logistik in der Fahrzeugindustrie",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Logistik & Handel",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-han.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   50.7374,
+   7.0982
+  ],
+  "gesamt": 1.8,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
   "id": "logimat-2027",
   "name": "LogiMAT 2027",
   "format": "Fachmesse Intralogistik",
@@ -20267,6 +20938,50 @@
   "gesamt": 2.6,
   "prioritaet": "C",
   "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "anmeldung": "",
+  "kosten": "kostenfrei",
+  "zielgruppe": "Architektur und Planung",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "herkunft": "abruf:heinze-events",
+  "geprueft": "2026-12-01",
+  "id": "inside-sound-and-space-2027",
+  "name": "INSIDE SOUND & SPACE",
+  "format": "Fachveranstaltung",
+  "veranstalter": "Heinze",
+  "ort": "Showroom PAN+ARMBRUSTER, Oberkirch",
+  "land": "DE",
+  "region": "Baden-Württemberg",
+  "rubrik": "de",
+  "start": "2027-03-18",
+  "ende": "2027-03-18",
+  "status": "bestätigt",
+  "fokus": "Raumakustik im Innenausbau mit Einblick in die Fertigung",
+  "branchen": [
+   "Bau & Immobilien"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.heinze.de/events/",
+  "geo": [
+   48.5313,
+   8.0786
+  ],
+  "gesamt": 2.1,
+  "prioritaet": "C",
+  "kategorie": "Sonstiges",
   "archiv": false
  },
  {
@@ -20898,6 +21613,51 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
+  "id": "dst-dreh-und-spantage-suedwest-2027",
+  "name": "DST Dreh- und Spantage Südwest 2027",
+  "format": "Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Südwest Messe, Villingen-Schwenningen",
+  "land": "DE",
+  "region": "Baden-Württemberg",
+  "rubrik": "de",
+  "start": "2027-04-07",
+  "ende": "2027-04-09",
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Dreh- und Zerspanungstechnik, Maschinen und Werkzeuge",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Metall & Oberflächen",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   48.062,
+   8.4932
+  ],
+  "gesamt": 2.4,
+  "prioritaet": "C",
+  "kategorie": "Messe",
   "archiv": false
  },
  {
@@ -22333,6 +23093,51 @@
   "archiv": false
  },
  {
+  "id": "battery-recycling-world-2027",
+  "name": "Battery Recycling World Conference & Expo 2027",
+  "format": "Konferenz und Fachausstellung",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe Frankfurt, Frankfurt",
+  "land": "DE",
+  "region": "Hessen",
+  "rubrik": "de",
+  "start": "2027-05-12",
+  "ende": "2027-05-13",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Recycling von Batterien und Rückgewinnung von Rohstoffen",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Material & Kreislauf",
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_subcontracting-suppliers-partners.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   50.1109,
+   8.6821
+  ],
+  "gesamt": 2.0,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
   "id": "e-waste-world-2027",
   "name": "E-Waste World Conference & Expo 2027",
   "format": "Fachmesse mit Konferenz",
@@ -22377,6 +23182,51 @@
   "archiv": false
  },
  {
+  "id": "metal-recycling-conference-2027",
+  "name": "Metal Recycling Conference & Expo 2027",
+  "format": "Konferenz und Fachausstellung",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe Frankfurt, Frankfurt",
+  "land": "DE",
+  "region": "Hessen",
+  "rubrik": "de",
+  "start": "2027-05-12",
+  "ende": "2027-05-13",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Metallrecycling, Sekundärrohstoffe und kritische Rohstoffe",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Metall & Oberflächen",
+   "Material & Kreislauf"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_metal-working-industries.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   50.1109,
+   8.6821
+  ],
+  "gesamt": 2.4,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
   "id": "solar-storage-live-spain-2027",
   "name": "Solar & Storage Live Spain 2027",
   "format": "Fachmesse Solar und Speicher",
@@ -22417,6 +23267,51 @@
    -0.3763
   ],
   "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "all-about-automation-heilbronn-2027",
+  "name": "all about automation Heilbronn 2027",
+  "format": "Regionale Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Redblue Messehalle, Heilbronn",
+  "land": "DE",
+  "region": "Baden-Württemberg",
+  "rubrik": "de",
+  "start": "2027-05-12",
+  "ende": "2027-05-13",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Regionale Fachmesse für Industrieautomation",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   49.1427,
+   9.2109
+  ],
+  "gesamt": 2.0,
   "prioritaet": "C",
   "kategorie": "Messe",
   "archiv": false
@@ -22739,6 +23634,95 @@
   "archiv": false
  },
  {
+  "id": "toc-europe-2027",
+  "name": "TOC Europe 2027",
+  "format": "Fachmesse mit Konferenz",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Hamburg Messe und Congress, Hamburg",
+  "land": "DE",
+  "region": "Hamburg",
+  "rubrik": "de",
+  "start": "2027-05-25",
+  "ende": "2027-05-27",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Hafen-, Terminal- und Container-Logistik",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Logistik & Handel"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-han.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   53.5511,
+   9.9937
+  ],
+  "gesamt": 1.8,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "kuteno-2027",
+  "name": "KUTENO 2027",
+  "format": "Zuliefermesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe Zentrum Bad Salzuflen, Bad Salzuflen",
+  "land": "DE",
+  "region": "Nordrhein-Westfalen",
+  "rubrik": "de",
+  "start": "2027-06-01",
+  "ende": "2027-06-03",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Zuliefermesse für die Kunststoffverarbeitung",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Industrie & Fertigung",
+   "Material & Kreislauf"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_subcontracting-suppliers-partners.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   52.0866,
+   8.7475
+  ],
+  "gesamt": 1.8,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
   "id": "demo-night-muenchen-2027-06",
   "name": "Startup Demo Night München 2027 (Prämierung Phase 2 Münchener BPW)",
   "format": "Demo Night / Pitch",
@@ -22780,6 +23764,51 @@
   "branchen": [
    "Gründung & Innovation"
   ]
+ },
+ {
+  "id": "all-about-automation-hamburg-2027",
+  "name": "all about automation Hamburg 2027",
+  "format": "Regionale Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "MesseHalle Hamburg-Schnelsen, Hamburg",
+  "land": "DE",
+  "region": "Hamburg",
+  "rubrik": "de",
+  "start": "2027-06-01",
+  "ende": "2027-06-02",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Regionale Fachmesse für Industrieautomation",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   53.5511,
+   9.9937
+  ],
+  "gesamt": 1.8,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
  },
  {
   "id": "london-tech-week-2027",
@@ -22966,6 +23995,50 @@
   "archiv": false
  },
  {
+  "id": "ivt-expo-2027",
+  "name": "IVT Expo 2027",
+  "format": "Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Koelnmesse, Köln",
+  "land": "DE",
+  "region": "Nordrhein-Westfalen",
+  "rubrik": "de",
+  "start": "2027-06-09",
+  "ende": "2027-06-10",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Technik für Industrie- und Nutzfahrzeuge",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-han.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   50.947,
+   6.983
+  ],
+  "gesamt": 1.8,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
   "id": "sil-barcelona-2027",
   "name": "SIL Barcelona 2027",
   "format": "Fachmesse Logistik",
@@ -23138,6 +24211,51 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Workshop & Seminar",
+  "archiv": false
+ },
+ {
+  "id": "achema-2027",
+  "name": "ACHEMA 2027",
+  "format": "Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe Frankfurt, Frankfurt",
+  "land": "DE",
+  "region": "Hessen",
+  "rubrik": "de",
+  "start": "2027-06-14",
+  "ende": "2027-06-18",
+  "turnus": "alle drei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Prozess- und Verfahrenstechnik, Chemietechnik und Anlagenbau",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Industrie & Fertigung",
+   "Material & Kreislauf"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_subcontracting-suppliers-partners.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   50.1109,
+   8.6821
+  ],
+  "gesamt": 2.0,
+  "prioritaet": "C",
+  "kategorie": "Messe",
   "archiv": false
  },
  {
@@ -24393,6 +25511,51 @@
   "archiv": false
  },
  {
+  "id": "all-about-automation-chemnitz-2027",
+  "name": "all about automation Chemnitz 2027",
+  "format": "Regionale Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe Chemnitz, Chemnitz",
+  "land": "DE",
+  "region": "Sachsen",
+  "rubrik": "de",
+  "start": "2027-09-15",
+  "ende": "2027-09-16",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Regionale Fachmesse für Industrieautomation",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   50.8278,
+   12.9214
+  ],
+  "gesamt": 2.0,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
   "id": "b2b-matchday-2027",
   "name": "B2B Matchday 2027 (Mittelstand & Start-ups)",
   "format": "Matchmaking",
@@ -24478,6 +25641,185 @@
   "gesamt": 2.6,
   "prioritaet": "C",
   "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
+  "id": "eu-pvsec-2027",
+  "name": "EU PVSEC 2027",
+  "format": "Konferenz und Ausstellung",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe Freiburg, Freiburg",
+  "land": "DE",
+  "region": "Baden-Württemberg",
+  "rubrik": "de",
+  "start": "2027-09-20",
+  "ende": "2027-09-24",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Europäische Fachkonferenz zu Photovoltaik-Forschung, -Technik und -Anwendung",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 3,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-renewable-energies.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   47.999,
+   7.8421
+  ],
+  "gesamt": 2.8,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
+  "id": "fachpack-2027",
+  "name": "FACHPACK 2027",
+  "format": "Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "NürnbergMesse, Nürnberg",
+  "land": "DE",
+  "region": "Bayern (Mittelfranken)",
+  "rubrik": "de",
+  "start": "2027-09-21",
+  "ende": "2027-09-23",
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Verpackungstechnik, Verpackungsmaterial und Intralogistik",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Logistik & Handel",
+   "Industrie & Fertigung",
+   "Material & Kreislauf"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 4,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-han.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   49.413,
+   11.117
+  ],
+  "gesamt": 2.8,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "anmeldung": "",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "herkunft": "abruf:messe-zuerich",
+  "geprueft": "2026-12-01",
+  "id": "ilmac-2027",
+  "name": "Ilmac 2027",
+  "format": "Fachmesse",
+  "veranstalter": "MCH Group",
+  "ort": "Messe Basel, Basel",
+  "land": "CH",
+  "region": "Schweiz (Basel)",
+  "rubrik": "noneu",
+  "start": "2027-09-21",
+  "ende": "2027-09-23",
+  "status": "bestätigt",
+  "fokus": "Prozess- und Labortechnik für die Industrie",
+  "branchen": [
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.messe-basel.com/de/events?categories=messe",
+  "geo": [
+   47.563,
+   7.6
+  ],
+  "gesamt": 2.1,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "all-about-automation-wetzlar-2027",
+  "name": "all about automation Wetzlar 2027",
+  "format": "Regionale Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Buderus Arena, Wetzlar",
+  "land": "DE",
+  "region": "Hessen",
+  "rubrik": "de",
+  "start": "2027-09-21",
+  "ende": "2027-09-22",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Regionale Fachmesse für Industrieautomation",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   50.5558,
+   8.5045
+  ],
+  "gesamt": 2.0,
+  "prioritaet": "C",
+  "kategorie": "Messe",
   "archiv": false
  },
  {
@@ -25246,6 +26588,51 @@
   ]
  },
  {
+  "id": "all-about-automation-duesseldorf-2027",
+  "name": "all about automation Düsseldorf 2027",
+  "format": "Regionale Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Areal Böhler, Düsseldorf",
+  "land": "DE",
+  "region": "Nordrhein-Westfalen",
+  "rubrik": "de",
+  "start": "2027-10-13",
+  "ende": "2027-10-14",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Regionale Fachmesse für Industrieautomation",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   51.2601,
+   6.734
+  ],
+  "gesamt": 1.8,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
   "id": "a-a-2027",
   "name": "A+A",
   "format": "Fachmesse",
@@ -25286,6 +26673,97 @@
    6.734
   ],
   "gesamt": 2.9,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "carbon-capture-technology-expo-2027",
+  "name": "Carbon Capture Technology Expo Europe 2027",
+  "format": "Fachmesse mit Konferenz",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Hamburg Messe und Congress, Hamburg",
+  "land": "DE",
+  "region": "Hamburg",
+  "rubrik": "de",
+  "start": "2027-10-19",
+  "ende": "2027-10-21",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Abscheidung, Nutzung und Speicherung von CO2 in der Industrie",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Material & Kreislauf",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-renewable-energies.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   53.5511,
+   9.9937
+  ],
+  "gesamt": 1.8,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "hydrogen-technology-expo-europe-2027",
+  "name": "Hydrogen Technology Expo Europe 2027",
+  "format": "Fachmesse mit Konferenz",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Hamburg Messe und Congress, Hamburg",
+  "land": "DE",
+  "region": "Hamburg",
+  "rubrik": "de",
+  "start": "2027-10-19",
+  "ende": "2027-10-21",
+  "turnus": "jährlich",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Wasserstofftechnik, Elektrolyse und Brennstoffzellen für Industrie und Energie",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_biofuels-hydrogen.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   53.5511,
+   9.9937
+  ],
+  "gesamt": 1.8,
   "prioritaet": "C",
   "kategorie": "Messe",
   "archiv": false
@@ -26460,6 +27938,51 @@
   "archiv": false
  },
  {
+  "id": "nortec-2028",
+  "name": "NORTEC 2028",
+  "format": "Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Hamburg Messe und Congress, Hamburg",
+  "land": "DE",
+  "region": "Hamburg",
+  "rubrik": "de",
+  "start": "2028-02-08",
+  "ende": "2028-02-10",
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Produktionstechnik und Metallbearbeitung in Norddeutschland",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Metall & Oberflächen",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   53.5511,
+   9.9937
+  ],
+  "gesamt": 2.2,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
   "id": "aqua-therm-praha-2028",
   "name": "Aqua-Therm Praha 2028",
   "format": "Fachmesse Heizung, Klima, Sanitär",
@@ -27142,6 +28665,51 @@
   ]
  },
  {
+  "id": "wire-2028",
+  "name": "wire 2028",
+  "format": "Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe Düsseldorf, Düsseldorf",
+  "land": "DE",
+  "region": "Nordrhein-Westfalen",
+  "rubrik": "de",
+  "start": "2028-04-03",
+  "ende": "2028-04-07",
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Draht- und Kabelherstellung, Verarbeitungsmaschinen",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Metall & Oberflächen",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 1,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_metal-working-industries.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   51.2601,
+   6.734
+  ],
+  "gesamt": 2.2,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
   "id": "digitalbau-2028",
   "name": "digitalBAU 2028",
   "format": "Fachmesse",
@@ -27370,6 +28938,51 @@
   ]
  },
  {
+  "id": "ceramitec-2028",
+  "name": "ceramitec 2028",
+  "format": "Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe München, München",
+  "land": "DE",
+  "region": "Bayern (Oberbayern)",
+  "rubrik": "de",
+  "start": "2028-04-25",
+  "ende": "2028-04-27",
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Maschinen, Verfahren und Rohstoffe für Keramik und Pulvermetallurgie",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Material & Kreislauf",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 4,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_advanced-materials.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   48.135,
+   11.69
+  ],
+  "gesamt": 2.4,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
   "id": "optatec-2028",
   "name": "Optatec 2028",
   "format": "Fachmesse",
@@ -27409,6 +29022,95 @@
    8.6821
   ],
   "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "grindinghub-2028",
+  "name": "GrindingHub 2028",
+  "format": "Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe Stuttgart, Stuttgart",
+  "land": "DE",
+  "region": "Baden-Württemberg",
+  "rubrik": "de",
+  "start": "2028-05-16",
+  "ende": "2028-05-19",
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Schleiftechnik, Automatisierung und Oberflächenbearbeitung",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Metall & Oberflächen",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   48.6936,
+   9.1925
+  ],
+  "gesamt": 2.4,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "powertage-2028",
+  "name": "Powertage 2028",
+  "format": "Fachmesse und Fachforum",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Ferienmesse Zürich, Zürich",
+  "land": "CH",
+  "region": "Schweiz (Zürich)",
+  "rubrik": "noneu",
+  "start": "2028-05-16",
+  "ende": "2028-05-18",
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Treffpunkt der Schweizer Strombranche",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 1,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-renewable-energies.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   47.3769,
+   8.5417
+  ],
+  "gesamt": 2.0,
   "prioritaet": "C",
   "kategorie": "Messe",
   "archiv": false
@@ -27454,6 +29156,51 @@
   ],
   "gesamt": 2.7,
   "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "ifat-2028",
+  "name": "IFAT 2028",
+  "format": "Fachmesse",
+  "veranstalter": "laut Messeverzeichnis",
+  "ort": "Messe München, München",
+  "land": "DE",
+  "region": "Bayern (Oberbayern)",
+  "rubrik": "de",
+  "start": "2028-05-29",
+  "ende": "2028-06-01",
+  "turnus": "alle zwei Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
+  "kosten": "",
+  "zielgruppe": "Fachbesucher",
+  "fokus": "Umwelttechnik: Wasser, Abwasser, Abfall- und Rohstoffwirtschaft",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Material & Kreislauf",
+   "Bau & Immobilien"
+  ],
+  "scores": {
+   "relevanz": 3,
+   "zugang": 3,
+   "aufwand": 4,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_waste-management-recycling.html",
+  "geprueft": "2026-12-01",
+  "herkunft": "abruf:eventseye",
+  "geo": [
+   48.135,
+   11.69
+  ],
+  "gesamt": 3.2,
+  "prioritaet": "B",
   "kategorie": "Messe",
   "archiv": false
  }

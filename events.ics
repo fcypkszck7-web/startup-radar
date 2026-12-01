@@ -8,70 +8,8 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:bim-weeks-bayern-2026@startup-radar
-DTSTAMP:20261130T060513Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261201
-SUMMARY:[B] BIM Weeks Bayern 2026
-LOCATION:Online\, Online
-DESCRIPTION:Veranstaltungsreihe · bayika\nPriorität B (Gesamtscore 3\,2)\
- nTerminstatus: bestätigt\nBranchen: Bau & Immobilien\, Software\, KI & Da
- ten\nWarum relevant: BIM\, Digitalisierung und neue Prozesse im Planen und
-  Bauen\nEmpfohlene Rolle: Besuch\nAnmeldung: Anmeldung über die Veranstal
- terseite\nQuelle: https://www.bayika.de/de/veranstaltungen/\nRadar: https:
- //fcypkszck7-web.github.io/startup-radar/
-URL:https://www.bayika.de/de/veranstaltungen/
-CATEGORIES:Sonstiges
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BIM Weeks Bayern 2026 in 30 Tagen
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BIM Weeks Bayern 2026 in 7 Tagen
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:erfa-softwarequalitaet-termin-4-ki-getriebene-dokumentation-2026@startu
- p-radar
-DTSTAMP:20261130T060513Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[C] ERFA Softwarequalität\, Termin 4: KI-getriebene Dokumentation
-LOCATION:Traun\, Österreich (Oberösterreich)
-DESCRIPTION:Erfahrungsaustausch · Business Upper Austria – Veranstaltung
- en\nPriorität C (Gesamtscore 2\,7)\nTerminstatus: bestätigt\nBranchen: S
- oftware\, KI & Daten\, Industrie & Fertigung\nWarum relevant: Erfahrungsau
- stausch zur KI-gestützten Software-Dokumentation in Unternehmen.\nEmpfohl
- ene Rolle: Besuch\nAnmeldung: Anmeldung über die Veranstalterseite\nQuell
- e: https://www.biz-up.at/veranstaltung/erfa-softwarequalitaet-termin-4-ki-
- getriebene-dokumentation-30-11-2026\nRadar: https://fcypkszck7-web.github.
- io/startup-radar/
-URL:https://www.biz-up.at/veranstaltung/erfa-softwarequalitaet-termin-4-ki-
- getriebene-dokumentation-30-11-2026
-CATEGORIES:Sonstiges
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ERFA Softwarequalität\, Termin 4: KI-getriebene Dokumentation 
- in 30 Tagen
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ERFA Softwarequalität\, Termin 4: KI-getriebene Dokumentation 
- in 7 Tagen
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:espc-2026-microsoft-365-and-ai-conference-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] ESPC 2026 – Microsoft 365 and AI Conference
@@ -99,251 +37,9 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:hi-tech-match-2026-11@startup-radar
-DTSTAMP:20261130T060513Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[B] Hi Tech! Match – internationale ConTech-Start-ups
-LOCATION:Das Gutbrod\, Friedrichstraße 10\, Stuttgart\, Baden-Württemberg
-  (Stuttgart)
-DESCRIPTION:Pitch-Abend · Wirtschaftsförderung Region Stuttgart und GROUN
- DBREAKERS\nPriorität B (Gesamtscore 3\,7)\nTerminstatus: bestätigt\nBran
- chen: Gründung & Innovation\, Bau & Immobilien\nWarum relevant: Kompakter
-  Abend mit kuratierten Bau-Start-ups aus dem Ausland – schneller Überbl
- ick über neue Lösungen für Planung\, Bau und Material.\nEmpfohlene Roll
- e: Besuch\nAnmeldung: über die Terminseite der Wirtschaftsförderung Regi
- on Stuttgart (zu prüfen)\nQuelle: https://it.region-stuttgart.de/termine/
- hi-tech-match-3-2-2/\nRadar: https://fcypkszck7-web.github.io/startup-rada
- r/
-URL:https://it.region-stuttgart.de/termine/hi-tech-match-3-2-2/
-CATEGORIES:Pitch & Demo Day
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hi Tech! Match – internationale ConTech-Start-ups in 30 Tagen
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hi Tech! Match – internationale ConTech-Start-ups in 7 Tagen
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:hi-tech-match-2026-11-frist@startup-radar
-DTSTAMP:20261130T060513Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Frist: Hi Tech! Match – internationale ConTech-Start-ups – Anme
- ldeschluss (bereits abgelaufen)
-DESCRIPTION:Anmeldeschluss (bereits abgelaufen) für Hi Tech! Match – int
- ernationale ConTech-Start-ups. Quelle: https://it.region-stuttgart.de/term
- ine/hi-tech-match-3-2-2/
-URL:https://it.region-stuttgart.de/termine/hi-tech-match-3-2-2/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Frist in 7 Tagen: Hi Tech! Match – internationale ConTech-Sta
- rt-ups
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:hochschul-und-transfertag-main-spessart-2026@startup-radar
-DTSTAMP:20261130T060513Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[C] Hochschul- und Transfertag Main-Spessart
-LOCATION:Stadthalle Lohr a. Main\, Bayern (Unterfranken)
-DESCRIPTION:Transfertag · Gründerland Bayern – Veranstaltungen\nPriorit
- ät C (Gesamtscore 2\,7)\nTerminstatus: bestätigt\nBranchen: Gründung & 
- Innovation\nWarum relevant: Wirtschaft trifft Forschung: Hochschul- und Te
- chnologietransfer\nEmpfohlene Rolle: Besuch\nAnmeldung: Anmeldung über di
- e Veranstalterseite\nQuelle: https://www.gruenderland.bayern/veranstaltung
- en/event/hochschul-und-transfertag/\nRadar: https://fcypkszck7-web.github.
- io/startup-radar/
-URL:https://www.gruenderland.bayern/veranstaltungen/event/hochschul-und-tra
- nsfertag/
-CATEGORIES:Sonstiges
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hochschul- und Transfertag Main-Spessart in 30 Tagen
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hochschul- und Transfertag Main-Spessart in 7 Tagen
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ki-roundtable-2026@startup-radar
-DTSTAMP:20261130T060513Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[C] KI Roundtable
-LOCATION:Böblingen\, Baden-Württemberg
-DESCRIPTION:Netzwerktreffen · IT Region Stuttgart\nPriorität C (Gesamtsco
- re 2\,7)\nTerminstatus: bestätigt\nBranchen: Software\, KI & Daten\nWarum
-  relevant: KI-Austausch für Führungskräfte\nEmpfohlene Rolle: Besuch\nA
- nmeldung: Anmeldung über die Veranstalterseite\nQuelle: https://it.region
- -stuttgart.de/termine/ki-roundtable-dialog-und-austausch-fuer-fuehrungskra
- efte-und-geschaeftsfuehrer-in-der-region-boeblingen-11_26/\nRadar: https:/
- /fcypkszck7-web.github.io/startup-radar/
-URL:https://it.region-stuttgart.de/termine/ki-roundtable-dialog-und-austaus
- ch-fuer-fuehrungskraefte-und-geschaeftsfuehrer-in-der-region-boeblingen-11
- _26/
-CATEGORIES:Netzwerk
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:KI Roundtable in 30 Tagen
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:KI Roundtable in 7 Tagen
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:online-infoveranstaltung-unseres-foerdermitgliedes-wienerber-2026@start
- up-radar
-DTSTAMP:20261130T060513Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[B] Online-Infoveranstaltung des GIH: Photovoltaik eines Fördermit
- glieds
-LOCATION:Online\, Online
-DESCRIPTION:Webinar · GIH Energieberater – Veranstaltungen\nPriorität B
-  (Gesamtscore 3\,8)\nTerminstatus: bestätigt\nBranchen: Energie & Solar\,
-  Dach & Gebäudehülle\nWarum relevant: Ein Baustoffhersteller stellt Phot
- ovoltaik-Lösungen für Energieberatende vor.\nEmpfohlene Rolle: Besuch\nA
- nmeldung: Anmeldung über die Veranstalterseite\nQuelle: https://www.gih.d
- e/veranstaltung/57556/\nRadar: https://fcypkszck7-web.github.io/startup-ra
- dar/
-URL:https://www.gih.de/veranstaltung/57556/
-CATEGORIES:Vortrag & Webinar
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Online-Infoveranstaltung des GIH: Photovoltaik eines Fördermit
- glieds in 30 Tagen
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Online-Infoveranstaltung des GIH: Photovoltaik eines Fördermit
- glieds in 7 Tagen
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:onlinestammtisch-2026@startup-radar
-DTSTAMP:20261130T060513Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[C] Onlinestammtisch
-LOCATION:Online\, Online
-DESCRIPTION:Stammtisch · GIH Energieberater – Veranstaltungen\nPrioritä
- t C (Gesamtscore 2\,7)\nTerminstatus: bestätigt\nBranchen: Energie & Sola
- r\, Gebäudetechnik\nWarum relevant: Digitaler Austausch unter Energiebera
- tenden.\nEmpfohlene Rolle: Besuch\nAnmeldung: Anmeldung über die Veransta
- lterseite\nQuelle: https://www.gih.de/veranstaltung/gih-sachsen-e-v-online
- stammtisch-8/\nRadar: https://fcypkszck7-web.github.io/startup-radar/
-URL:https://www.gih.de/veranstaltung/gih-sachsen-e-v-onlinestammtisch-8/
-CATEGORIES:Netzwerk
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Onlinestammtisch in 30 Tagen
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Onlinestammtisch in 7 Tagen
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:paradigmenwechsel-im-heizsystem-hohe-schuettleistung-trifft-2026@startu
- p-radar
-DTSTAMP:20261130T060513Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[C] Paradigmenwechsel im Heizsystem  Hohe Schüttleistung trifft 
- auf effizientes Heizen\, Kühlen und Warmwasser mit LINK3
-LOCATION:Online\, Online
-DESCRIPTION:Webinar · GIH Energieberater – Veranstaltungen\nPriorität C
-  (Gesamtscore 2\,7)\nTerminstatus: bestätigt\nBranchen: Gebäudetechnik\,
-  Energie & Solar\nWarum relevant: Speichertechnik und Sektorenkopplung fü
- r Heizen\, Kühlen und Warmwasser.\nEmpfohlene Rolle: Besuch\nAnmeldung: A
- nmeldung über die Veranstalterseite\nQuelle: https://www.gih.de/veranstal
- tung/paradigmenwechsel-im-heizsystem-%c2%96-hohe-schuettleistung-trifft-au
- f-effizientes-heizen-kuehlen-und-warmwasser-mit-link3-2/\nRadar: https://f
- cypkszck7-web.github.io/startup-radar/
-URL:https://www.gih.de/veranstaltung/paradigmenwechsel-im-heizsystem-%c2%96
- -hohe-schuettleistung-trifft-auf-effizientes-heizen-kuehlen-und-warmwasser
- -mit-link3-2/
-CATEGORIES:Vortrag & Webinar
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Paradigmenwechsel im Heizsystem  Hohe Schüttleistung trifft 
- auf effizientes Heizen\, Kühlen und Warmwasser mit LINK3 in 30 Tagen
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Paradigmenwechsel im Heizsystem  Hohe Schüttleistung trifft 
- auf effizientes Heizen\, Kühlen und Warmwasser mit LINK3 in 7 Tagen
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tiefengeothermie-technologie-und-anwendung-in-der-praxis-2026@startup-r
- adar
-DTSTAMP:20261130T060513Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[C] Tiefengeothermie - Technologie und Anwendung in der Praxis
-LOCATION:Online\, Online
-DESCRIPTION:Webinar · Bayern Innovativ – Veranstaltungen\nPriorität C (
- Gesamtscore 2\,8)\nTerminstatus: bestätigt\nBranchen: Energie & Solar\, G
- ebäudetechnik\nWarum relevant: Tiefengeothermie: Technologie und Anwendun
- g in der Praxis\nEmpfohlene Rolle: Besuch\nAnmeldung: Anmeldung über die 
- Veranstalterseite\nQuelle: https://www.bayern-innovativ.de/events-termine/
- energie-bau/detail/tiefengeothermie-technologie-und-anwendung-in-der-praxi
- s/\nRadar: https://fcypkszck7-web.github.io/startup-radar/
-URL:https://www.bayern-innovativ.de/events-termine/energie-bau/detail/tiefe
- ngeothermie-technologie-und-anwendung-in-der-praxis/
-CATEGORIES:Vortrag & Webinar
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tiefengeothermie - Technologie und Anwendung in der Praxis in 3
- 0 Tagen
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tiefengeothermie - Technologie und Anwendung in der Praxis in 7
-  Tagen
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:trinationaler-erfahrungsaustausch-die-zukunft-des-einfamilie-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Trinationaler Erfahrungsaustausch: Die Zukunft des Einfamilienh
@@ -373,38 +69,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:young-business-network-2026@startup-radar
-DTSTAMP:20261130T060513Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[C] Young Business Network
-LOCATION:IHK Region Stuttgart\, Stuttgart\, Baden-Württemberg
-DESCRIPTION:Netzwerktreffen · Start-up-Region Stuttgart – Termine\nPrior
- ität C (Gesamtscore 2\,7)\nTerminstatus: bestätigt\nBranchen: Gründung 
- & Innovation\nWarum relevant: Netzwerktreffen für junge Unternehmerinnen 
- und Unternehmer.\nEmpfohlene Rolle: Besuch\nAnmeldung: Anmeldung über die
-  Veranstalterseite\nQuelle: https://www.startup-region-stuttgart.de/termin
- e/young-business-network-11-2/\nRadar: https://fcypkszck7-web.github.io/st
- artup-radar/
-URL:https://www.startup-region-stuttgart.de/termine/young-business-network-
- 11-2/
-CATEGORIES:Netzwerk
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Young Business Network in 30 Tagen
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Young Business Network in 7 Tagen
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e4s-the-innovation-ecosystem-of-tu-wien-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] #E4s - The Innovation Ecosystem of TU Wien
@@ -435,7 +101,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bioeconomy-austria-initiative-zum-innovationsbedarf-zur-phos-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] BIOECONOMY AUSTRIA Initiative zum Innovationsbedarf zur Phospho
@@ -469,7 +135,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bwp-schulung-beratung-zum-einsatz-von-waermepumpen-im-bestan-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261212
 SUMMARY:[C] BWP-Schulung: Beratung zum Einsatz von Wärmepumpen im Bestand
@@ -500,7 +166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:co-transportinfrastrukturbedarf-in-bayern-vom-zielbild-zur-u-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] CO₂-Transportinfrastrukturbedarf in Bayern: Vom Zielbild zur 
@@ -533,7 +199,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campus-impuls-marketing-et-communication-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Campus Impuls : Marketing et communication
@@ -562,7 +228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:engineering-days-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261203
 SUMMARY:[B] Engineering Days 2026
@@ -592,7 +258,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fish-founders-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] FISH & FOUNDERS 2026
@@ -620,7 +286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finanzierung-fuer-impact-startups-wien-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Finanzierung für Impact Startups
@@ -650,7 +316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gluehwerk-gluehwein-meets-gruenderaustausch-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] GLÜHWERK –  Glühwein meets Gründeraustausch
@@ -679,7 +345,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hackergarten-stuttgart-2026-12-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Hackergarten Stuttgart 2026.12
@@ -708,7 +374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:heat-pump-forum-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Heat Pump Forum 2026
@@ -735,8 +401,43 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infoabend-zum-thema-gih-ausbildung-gebaeudeenergieberatende-2026@startu
+ p-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:[C] Infoabend zum Thema GIH-Ausbildung – Gebäudeenergieberatende
+  für Wohngebäude
+LOCATION:Online\, Online
+DESCRIPTION:Infoveranstaltung · GIH Bundesverband Gebäudeenergieberater I
+ ngenieure Handwerker\nPriorität C (Gesamtscore 2\,7)\nTerminstatus: best
+ ätigt\nBranchen: Energie & Solar\, Gebäudetechnik\nWarum relevant: Infor
+ mationsabend zur Weiterbildung als Energieberater für Wohngebäude\nEmpfo
+ hlene Rolle: Besuch\nAnmeldung: Anmeldung über die Veranstalterseite\nQue
+ lle: https://www.gih.de/veranstaltung/infoabend-zum-thema-gih-ausbildung-g
+ ebaeudeenergieberatende-fuer-wohngebaeude-4/\nRadar: https://fcypkszck7-we
+ b.github.io/startup-radar/
+URL:https://www.gih.de/veranstaltung/infoabend-zum-thema-gih-ausbildung-geb
+ aeudeenergieberatende-fuer-wohngebaeude-4/
+CATEGORIES:Vortrag & Webinar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Infoabend zum Thema GIH-Ausbildung – Gebäudeenergieberatende
+  für Wohngebäude in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Infoabend zum Thema GIH-Ausbildung – Gebäudeenergieberatende
+  für Wohngebäude in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:informationsveranstaltungen-zum-gmodg-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Informationsveranstaltungen zum GModG
@@ -765,9 +466,40 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infoveranstaltung-waermepumpen-precheck-2026@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:[C] Infoveranstaltung Wärmepumpen-Precheck
+LOCATION:Online\, Online
+DESCRIPTION:Infoveranstaltung · GIH Bundesverband Gebäudeenergieberater I
+ ngenieure Handwerker\nPriorität C (Gesamtscore 2\,7)\nTerminstatus: best
+ ätigt\nBranchen: Energie & Solar\, Gebäudetechnik\, Handwerk\nWarum rele
+ vant: Qualifizierung zum Berater für den Wärmepumpen-Vorab-Check in Best
+ andsgebäuden\nEmpfohlene Rolle: Besuch\nAnmeldung: Anmeldung über die Ve
+ ranstalterseite\nQuelle: https://www.gih.de/veranstaltung/infoveranstaltun
+ g-waermepumpen-precheck/\nRadar: https://fcypkszck7-web.github.io/startup-
+ radar/
+URL:https://www.gih.de/veranstaltung/infoveranstaltung-waermepumpen-prechec
+ k/
+CATEGORIES:Vortrag & Webinar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Infoveranstaltung Wärmepumpen-Precheck in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Infoveranstaltung Wärmepumpen-Precheck in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:kamingespraech-transformation-im-dialog-energie-nachhaltigke-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Kamingespräch Transformation. Im Dialog. Energie & Nachhaltigk
@@ -800,7 +532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:konferenz-artenschutz-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Konferenz Artenschutz 2026
@@ -830,7 +562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:munich-impact-co-founder-matching-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Munich Impact Co-Founder Matching
@@ -858,7 +590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pr-t-partez-pitch-2026-la-finale-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Prêt? Partez\, Pitch ! 2026 La Finale
@@ -888,7 +620,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:start-up-grow-goes-future-ideen-und-loesungen-fuer-die-wirts-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] START-UP & GROW GOES FUTURE – Ideen und Lösungen für die Wi
@@ -923,7 +655,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:startup-xpress-curriculum-advanced-preisbildung-revenue-stre-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] STARTUP xpress CURRICULUM Advanced: Preisbildung\, Revenue Stre
@@ -956,7 +688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:thomas-thomas-in-conversation-on-mixed-mode-comfort-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] THOMAS + THOMAS In Conversation on Mixed-Mode + Comfort
@@ -988,7 +720,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:valve-world-expo-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] VALVE WORLD EXPO
@@ -1017,7 +749,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:verhandeln-der-erfolgsfaktor-fuer-dein-start-up-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Verhandeln – der Erfolgsfaktor für Dein Start-up
@@ -1046,7 +778,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:werksbesuch-bei-der-firma-saint-gobain-in-speyer-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Werksbesuch bei der Firma Saint Gobain in Speyer
@@ -1077,7 +809,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:workshop-zukunft-sichern-rohstoffstrategien-fuer-die-umwelts-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[C] Workshop: Zukunft sichern: Rohstoffstrategien für die Umweltse
@@ -1110,7 +842,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:internationales-holzbau-forum-ihf-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261205
 SUMMARY:[B] 30. Internationales Holzbau-Forum IHF 2026
@@ -1140,7 +872,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:architect-at-work-frankfurt-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] ARCHITECT@WORK Frankfurt 2026
@@ -1170,7 +902,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:baubq-stammtisch-neu-gedacht-von-der-nasa-zur-baustelle-2026@startup-ra
  dar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[B] BauBQ – Stammtisch neu gedacht: Von der NASA zur Baustelle
@@ -1204,7 +936,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cash-frage-geklaert-bootstrappen-oder-venture-capital-2026@startup-rada
  r
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Cash-Frage geklärt: Bootstrappen oder Venture Capital
@@ -1235,7 +967,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:co-innovationsprojekttruck-charging-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Co-InnovationsprojektTruck Charging
@@ -1264,7 +996,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deine-start-up-idee-rechtlich-gut-aufgestellt-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Deine Start-up Idee\, rechtlich gut aufgestellt
@@ -1294,7 +1026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eit-awards-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] EIT Awards 2026
@@ -1326,7 +1058,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:erfa-industrial-data-termin-4-thema-industrielle-ki-projekte-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] ERFA Industrial Data\, Termin 4\, Thema: Industrielle KI-Projek
@@ -1360,7 +1092,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energiesprong-on-tour-heidenheim-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Energiesprong on tour: Heidenheim
@@ -1391,7 +1123,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finale-von-co-vision-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Finale von CO.VISION
@@ -1420,7 +1152,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gemeinsames-forschungskolloquium-der-fakultaeten-emi-und-mb-2026@startu
  p-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Gemeinsames Forschungskolloquium der Fakultäten EMI und MB/UT
@@ -1453,7 +1185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kooperationsforum-bordnetze-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Kooperationsforum Bordnetze 2026
@@ -1483,7 +1215,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nachhaltigkeitsberichterstattung-effizient-gestalten-ki-als-2026@startu
  p-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Nachhaltigkeitsberichterstattung effizient gestalten – KI als
@@ -1518,7 +1250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:online-seminar-ausbildung-wir-beantworten-ihre-fragen-2026@startup-rada
  r
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Online-Seminar: "Ausbildung - Wir beantworten Ihre Fragen"
@@ -1550,7 +1282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:open-link-day-wien-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Open Link Day 2026
@@ -1578,7 +1310,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pitching-night-kapitalbruecke-beider-basel-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Pitching Night Kapitalbrücke beider Basel
@@ -1607,7 +1339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:start-up-basics-geld-foerderung-finanzierung-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Start-Up Basics – Geld\, Förderung\, Finanzierung
@@ -1639,7 +1371,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:start-up-bw-women-lab-huerden-fuer-gruenderinnen-erkennen-un-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Start-up BW Women Lab: Hürden für Gründerinnen erkennen und 
@@ -1672,7 +1404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tutorial-finanzierung-innovativer-unternehmen-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[C] Tutorial: Finanzierung innovativer Unternehmen
@@ -1702,7 +1434,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vds-brandschutztage-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] VdS-BrandSchutzTage 2026
@@ -1732,7 +1464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:materials-next-2-dezember-2026-nuernberg-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[B] materials.next 2. Dezember 2026 Nürnberg
@@ -1762,7 +1494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sustainable-solutions-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] sustainable solutions
@@ -1792,7 +1524,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bim-award-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] BIM AWARD 2026
@@ -1821,7 +1553,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:business-baukasten-baustein-12-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] Business Baukasten Baustein 12
@@ -1850,7 +1582,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cr-er-son-entreprise-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] Créer son entreprise
@@ -1879,7 +1611,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco-webinar-new-data-insights-and-trends-from-europe-s-const-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] ECO Webinar: New Data\, Insights and Trends from Europe's Const
@@ -1911,7 +1643,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:erfa-hse-gesundheit-sicherheit-und-umwelt-integrierte-hse-sy-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] ERFA HSE (Gesundheit\, Sicherheit und Umwelt) - Integrierte HSE
@@ -1946,7 +1678,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energie-update-2027-gesetzliche-neuerungen-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[B] Energie-Update 2027: Ausblick auf gesetzliche Neuerungen für U
@@ -1980,7 +1712,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:from-data-strategy-to-adoption-building-trusted-foundations-2026@startu
  p-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] From Data Strategy to Adoption: Building Trusted Foundations fo
@@ -2013,7 +1745,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:informationen-zur-existenzgruendung-waiblingen-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] Informationen zur Existenzgründung (Waiblingen)
@@ -2044,7 +1776,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:innovation-coffee-sandler-ag-in-kooperation-mit-phoenix-non-2026@startu
  p-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] Innovation Coffee Sandler AG in Kooperation mit Phoenix Non Wov
@@ -2078,7 +1810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:opportunity-hunters-talks-2026-1203@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] Opportunity Hunters Talks
@@ -2106,7 +1838,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pitch-n-bar-economie-de-proximit-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] Pitch'n'Bar Economie de proximité
@@ -2136,7 +1868,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:renewable-hydrogen-summit-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] Renewable Hydrogen Summit 2026
@@ -2164,7 +1896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:schluesseltechnologien-fuer-die-halbleiterfertigung-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] Schlüsseltechnologien für die Halbleiterfertigung
@@ -2196,7 +1928,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tk-praesenz-tutorial-wie-gehe-ich-waehrend-meines-pitches-so-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] TK Präsenz-Tutorial: Wie gehe ich während meines Pitches souv
@@ -2228,7 +1960,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-kommunale-waermeplanung-und-dann-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] Webinar: Kommunale Wärmeplanung … und dann?
@@ -2259,7 +1991,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-vdi-4646-grosswaermepumpen-sicher-planen-und-bewerte-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] Webinar: VDI 4646 - Großwärmepumpen sicher planen und bewerte
@@ -2292,7 +2024,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:weihnachtliches-startup-networking-mtz-baystartup-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[B] Weihnachtliches Startup Networking von MTZ und BayStartUP
@@ -2324,7 +2056,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:xr-in-der-aus-und-weiterbildung-lab-visit-am-vdc-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[C] XR in der Aus- und Weiterbildung – Lab Visit am VDC
@@ -2355,7 +2087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a3f-startup-breakfast-christmas-pitch-edition-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[C] A3F Startup Breakfast - Christmas Pitch Edition
@@ -2384,7 +2116,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bwp-schulung-oberflaechengewaesser-als-waermequelle-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[C] BWP-Schulung: Oberflächengewässer als Wärmequelle
@@ -2414,7 +2146,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:digital-product-passport-under-the-cpr-from-concept-to-reali-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[C] Digital Product Passport under the CPR – from concept to real
@@ -2448,7 +2180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gruenderwettbewerb-nordhessen-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[C] Gründerwettbewerb Nordhessen
@@ -2478,7 +2210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:routine-ad-erstelle-deinen-eigenen-ki-agenten-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[C] Routine Adé – erstelle deinen eigenen KI-Agenten
@@ -2507,7 +2239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:startup-salzburg-factory-alumni-adventfeier-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[C] Startup Salzburg FACTORY & Alumni Adventfeier 2026
@@ -2535,7 +2267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:werksfruehstueck-community-breakfast-2026-1204@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[C] WERKSFRÜHSTÜCK – Community Breakfast
@@ -2563,7 +2295,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:schlussfeier-deutsche-meisterschaft-im-handwerk-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:[C] Schlussfeier Deutsche Meisterschaft im Handwerk
@@ -2592,7 +2324,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:munich-co-founder-matching-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[C] Munich Co-Founder Matching
@@ -2621,7 +2353,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:einstiegsseminar-fuer-existenzgruender-im-handwerk-in-ingols-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[C] Einstiegsseminar für Existenzgründer im Handwerk in Ingolstad
@@ -2656,7 +2388,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:helden-der-transformation-unternehmen-zeigen-wie-wandel-geli-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[C] Helden der Transformation – Unternehmen zeigen\, wie Wandel g
@@ -2690,7 +2422,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kostenfreies-online-einstiegsseminar-fuer-existenzgruender-i-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[C] Kostenfreies Online-Einstiegsseminar für Existenzgründer im N
@@ -2726,7 +2458,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:startup-xpress-curriculum-advanced-geschaeftsmodell-und-busi-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[C] STARTUP xpress CURRICULUM Advanced: Geschäftsmodell und Busine
@@ -2758,7 +2490,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solarplaza-summit-energy-storage-germany-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[C] Solarplaza Summit Energy Storage Germany 2026
@@ -2787,7 +2519,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:think-global-earlier-why-most-startups-expand-too-late-or-to-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[C] Think Global Earlier: Why Most Startups Expand Too Late - or To
@@ -2821,7 +2553,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-effizient-foerdern-richtig-beraten-die-neue-beg-im-u-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[C] Webinar: Effizient fördern\, richtig beraten: Die neue BEG im 
@@ -2853,8 +2585,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:wind-turbine-blade-manufacture-2026@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261211
+SUMMARY:[C] Wind Turbine Blade Manufacture 2026 (Termin geschätzt)
+LOCATION:InterContinental Düsseldorf\, Düsseldorf\, Nordrhein-Westfalen
+DESCRIPTION:Fachkonferenz · laut Messeverzeichnis\nPriorität C (Gesamtsco
+ re 1\,8)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBran
+ chen: Energie & Solar\, Material & Kreislauf\, Industrie & Fertigung\nWaru
+ m relevant: Konstruktion\, Verbundwerkstoffe und Fertigung von Rotorblätt
+ ern\nEmpfohlene Rolle: Besuch\nAnmeldung: Termin laut Messeverzeichnis –
+  vor der Planung beim Veranstalter prüfen\nQuelle: https://www.eventseye.
+ com/fairs/zst1_trade-shows_europe_advanced-materials.html\nRadar: https://
+ fcypkszck7-web.github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_advanced-materi
+ als.html
+CATEGORIES:Konferenz & Kongress
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wind Turbine Blade Manufacture 2026 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wind Turbine Blade Manufacture 2026 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:informationen-zur-existenzgruendung-esslingen-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[C] Informationen zur Existenzgründung (Esslingen)
@@ -2885,7 +2648,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:informationen-zur-existenzgruendung-stuttgart-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[C] Informationen zur Existenzgründung (Stuttgart)
@@ -2916,7 +2679,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ki-meets-kmu-von-der-idee-zur-anwendung-mehrwert-durch-ki-in-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[C] KI meets KMU - Von der Idee zur Anwendung - Mehrwert durch KI i
@@ -2949,7 +2712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:road-to-start-summit-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[C] Road to START Summit
@@ -2978,7 +2741,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sv-on-tour-hannover-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[C] SV on Tour: Hannover
@@ -3006,7 +2769,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:startup-xmas-meets-community-punsch-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[C] Startup Xmas meets Community Punsch
@@ -3033,7 +2796,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:stolperfallen-bei-kauf-und-werkvertraegen-im-ausland-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[C] Stolperfallen bei Kauf- und Werkverträgen im Ausland
@@ -3065,7 +2828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:time-to-scale-wien-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[C] Time to Scale: Für Startups\, die mehr vorhaben
@@ -3094,7 +2857,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tutorial-pitchen-vor-investoren-deine-startup-story-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[C] Tutorial: Pitchen vor Investoren – deine Startup-Story
@@ -3127,7 +2890,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:venture-briefing-zhdk-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[C] Venture Briefing @ ZHdK (Termin geschätzt)
@@ -3157,7 +2920,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-gw-thementag-fenstersanierung-trifft-vakuumglas-2026@startup-ra
  dar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[C] Webinar: GW-Thementag Fenstersanierung trifft Vakuumglas
@@ -3188,7 +2951,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:award-ceremony-boldbrain-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[C] Award Ceremony Boldbrain 2026
@@ -3219,7 +2982,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:expertenrunde-einrohr-heizung-und-waermepumpe-so-geht-s-2026@startup-ra
  dar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[C] Expertenrunde: Einrohr-Heizung und Wärmepumpe – so geht’s
@@ -3250,7 +3013,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:holzfeuerung-im-wandel-was-schornsteinfeger-jetzt-wissen-mue-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[C] Holzfeuerung im Wandel – was Schornsteinfeger jetzt wissen m
@@ -3282,8 +3045,43 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:hybrid-veranstaltung-null-haftung-bei-werbung-und-wettbewerb-2026@start
+ up-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:[C] Hybrid-Veranstaltung: "Null Haftung bei Werbung und Wettbewerb?
+ "
+LOCATION:Handwerkskammer für München und Oberbayern\, München\, Bayern (
+ Oberbayern)
+DESCRIPTION:Vortrag (hybrid) · Handwerkskammer für München und Oberbayer
+ n\nPriorität C (Gesamtscore 2\,7)\nTerminstatus: bestätigt\nBranchen: Ha
+ ndwerk\nWarum relevant: Rechtliche Fallstricke bei Werbung und Wettbewerb 
+ für Handwerksbetriebe\nEmpfohlene Rolle: Besuch\nAnmeldung: Anmeldung üb
+ er die Veranstalterseite\nQuelle: https://www.hwk-muenchen.de/termine/hybr
+ id-veranstaltung-null-haftung-bei-werbung-und-wettbewerb-74\,0\,evedetail.
+ html?eve=5162\nRadar: https://fcypkszck7-web.github.io/startup-radar/
+URL:https://www.hwk-muenchen.de/termine/hybrid-veranstaltung-null-haftung-b
+ ei-werbung-und-wettbewerb-74,0,evedetail.html?eve=5162
+CATEGORIES:Vortrag & Webinar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hybrid-Veranstaltung: "Null Haftung bei Werbung und Wettbewerb?
+ " in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hybrid-Veranstaltung: "Null Haftung bei Werbung und Wettbewerb?
+ " in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ideenpitch-region-nuernberg-x-mas-edition-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[B] IdeenPitch Region Nürnberg: X-Mas Edition!
@@ -3313,7 +3111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sensorik-vor-ort-gefasoft-laserschweissen-und-inline-oberfla-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[B] Inside Sensorik – 1. Station: GEFASOFT (Laserschweißen und I
@@ -3345,7 +3143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ki-com-summit-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[C] KI-Com Summit 2026
@@ -3373,7 +3171,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:opportunity-hunters-talks-2026-1210@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[C] Opportunity Hunters Talks
@@ -3402,7 +3200,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:textalks-forschung-kennenlernen-im-netzwerk-textile-innovati-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[C] TexTalks - Forschung kennenlernen im Netzwerk Textile Innovatio
@@ -3437,7 +3235,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tutorial-startup-valuation-value-creation-bewertung-verstehe-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[C] Tutorial: Startup Valuation & Value Creation: Bewertung versteh
@@ -3471,7 +3269,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ultimate-demo-day-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[A] Ultimate Demo Day 2026
@@ -3500,7 +3298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wohnungsgenossenschaftliche-tagung-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[C] Wohnungsgenossenschaftliche Tagung 2026
@@ -3529,7 +3327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-impuls-spezial-batteriepass-teil-1-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[C] B³ Impuls Spezial – Batteriepass Teil 1
@@ -3559,7 +3357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:businessplan-wettbewerb-2027-q-a-session-phase-1-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[B] Businessplan Wettbewerb 2027 | Phase 1: Q&A-Session
@@ -3590,7 +3388,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:brauchen-unternehmen-noch-berufseinsteiger-einstieg-und-tale-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[C] Brauchen Unternehmen noch Berufseinsteiger? Einstieg und Talent
@@ -3625,7 +3423,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:alumni-bauingenieurwesen-internationale-baupraxis-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[B] Vom schwierigen Berufseinstieg zur internationalen Baupraxis 
@@ -3658,8 +3456,36 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:webinar-quantum-computing-and-smart-energy-systems-2026@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[C] WEBINAR: Quantum Computing and Smart Energy Systems
+LOCATION:Online\, Online
+DESCRIPTION:Webinar · Technische Hochschule Deggendorf\nPriorität C (Gesa
+ mtscore 2\,7)\nTerminstatus: bestätigt\nBranchen: Energie & Solar\, Softw
+ are\, KI & Daten\nWarum relevant: Quantencomputing als Werkzeug für intel
+ ligente Energiesysteme\nEmpfohlene Rolle: Besuch\nAnmeldung: Anmeldung üb
+ er die Veranstalterseite\nQuelle: https://www.th-deg.de/de/veranstaltung?i
+ d=44289634\nRadar: https://fcypkszck7-web.github.io/startup-radar/
+URL:https://www.th-deg.de/de/veranstaltung?id=44289634
+CATEGORIES:Vortrag & Webinar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WEBINAR: Quantum Computing and Smart Energy Systems in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WEBINAR: Quantum Computing and Smart Energy Systems in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:businessplan-fuer-bank-und-gruendung-2026-1216@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[C] Businessplan für Bank und Gründung
@@ -3688,7 +3514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:waermepumpe-praxistipps-verbraucherzentrale-bayern-2026@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[B] Die Wärmepumpe – Praxistipps zu Planung\, Hydraulik und Effi
@@ -3721,7 +3547,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muench-2026@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[C] Einstiegsseminar für Existenzgründer im Handwerk in München
@@ -3753,8 +3579,37 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ki-workshop-fuer-den-mittelstand-2026@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[C] KI-Workshop für den Mittelstand
+LOCATION:Campus Kemnath der TH Deggendorf\, Kemnath\, Bayern (Oberpfalz)
+DESCRIPTION:Workshop · Technische Hochschule Deggendorf\nPriorität C (Ges
+ amtscore 2\,7)\nTerminstatus: bestätigt\nBranchen: Software\, KI & Daten\
+ , Industrie & Fertigung\nWarum relevant: Praxisnaher Einstieg in KI-Anwend
+ ungen für mittelständische Unternehmen\nEmpfohlene Rolle: Besuch\nAnmeld
+ ung: Anmeldung über die Veranstalterseite\nQuelle: https://www.th-deg.de/
+ de/veranstaltung?id=44289919\nRadar: https://fcypkszck7-web.github.io/star
+ tup-radar/
+URL:https://www.th-deg.de/de/veranstaltung?id=44289919
+CATEGORIES:Workshop & Seminar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KI-Workshop für den Mittelstand in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KI-Workshop für den Mittelstand in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:opportunity-hunters-talks-2026-1217@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[C] Opportunity Hunters Talks
@@ -3782,7 +3637,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:businessplan-wettbewerb-2027-q-a-session-phase-1-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:[C] Businessplan Wettbewerb 2027 – Q&A-Session Phase 1
@@ -3812,7 +3667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hardware-luzern-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270113
 SUMMARY:[C] Hardware 2027 (Termin geschätzt)
@@ -3840,7 +3695,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bau-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270116
 SUMMARY:[A] BAU 2027 – inkl. Future Lab & Start-up Area
@@ -3872,7 +3727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infratech-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270116
 SUMMARY:[C] InfraTech 2027
@@ -3901,7 +3756,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ingenieurbau-rund-um-regensburg-und-weltweit-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[C] Ingenieurbau rund um Regensburg und weltweit
@@ -3933,7 +3788,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:veroeffentlichung-next-generation-startup-neugruendungen-202-2027@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[C] Veröffentlichung: Next Generation Startup-Neugründungen 2027
@@ -3965,7 +3820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aeco-hackathon-bau-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270118
 SUMMARY:[C] AECO Hackathon @BAU 2027
@@ -3994,7 +3849,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dld-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270117
 SUMMARY:[C] DLD Munich 2027
@@ -4023,7 +3878,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sensorik-vor-ort-recendt-laser-ultraschall-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:[B] Sensorik vor Ort: RECENDT – Laser-Ultraschall
@@ -4051,7 +3906,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winterfest-der-niederbayerischen-gruenderzentren-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:[B] Winterfest der niederbayerischen Gründerzentren
@@ -4079,7 +3934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gate-network-female-founders-breakfast-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[C] gate-Network: Female Founders Breakfast
@@ -4109,7 +3964,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fuels-of-the-future-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270120
 SUMMARY:[C] Fuels of the Future 2027
@@ -4139,7 +3994,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hyvolution-paris-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270122
 SUMMARY:[C] Hyvolution Paris 2027 (Termin geschätzt)
@@ -4169,7 +4024,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:perimeter-protection-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270122
 SUMMARY:[B] Perimeter Protection 2027 (Termin geschätzt)
@@ -4200,7 +4055,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-sunenergy-xt-neue-powerbox-von-balkonsolar-zur-dreip-2027@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:[C] Webinar: Sunenergy XT neue Powerbox: Von Balkonsolar zur dreiph
@@ -4233,7 +4088,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:baumag-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270125
 SUMMARY:[C] BAUMAG 2027 (Termin geschätzt)
@@ -4265,7 +4120,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:grundlagen-zur-anwendung-der-neuen-maschinenverordnung-eu-20-2027@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:[C] Grundlagen zur Anwendung der neuen Maschinenverordnung (EU) 202
@@ -4299,7 +4154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infoveranstaltung-holzbau-weiterbildung-bfh-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:[B] Infoveranstaltung Weiterbildung Holzbau-Vorarbeiter/in und Holz
@@ -4331,7 +4186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-impuls-spezial-batteriepass-teil-2-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:[C] B³ Impuls Spezial – Batteriepass Teil 2
@@ -4362,7 +4217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wie-fuehre-ich-meine-eigene-markt-und-wettbewerbsanalyse-dur-2027@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:[C] Wie führe ich meine eigene Markt- und Wettbewerbsanalyse durch
@@ -4395,7 +4250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:budma-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270130
 SUMMARY:[C] BUDMA 2027 (Termin geschätzt)
@@ -4424,8 +4279,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:empack-zuerich-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:[C] Empack Zürich 2027 (Termin geschätzt)
+LOCATION:Ferienmesse Zürich\, Zürich\, Schweiz (Zürich)
+DESCRIPTION:Fachmesse · laut Messeverzeichnis\nPriorität C (Gesamtscore 2
+ \,0)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Logistik & Handel\, Industrie & Fertigung\nWarum relevant: Verpackungsl
+ ösungen und -materialien\nEmpfohlene Rolle: Besuch\nAnmeldung: Termin lau
+ t Messeverzeichnis – vor der Planung beim Veranstalter prüfen\nQuelle: 
+ https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transpor
+ tation-engineering-han.html\nRadar: https://fcypkszck7-web.github.io/start
+ up-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-trans
+ portation-engineering-han.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Empack Zürich 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Empack Zürich 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:klimahouse-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270131
 SUMMARY:[B] Klimahouse 2027 inkl. Future Hub
@@ -4455,7 +4341,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-zur-betriebsfuehrung-in-kleinunternehmen-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:[C] Webinar zur Betriebsführung in Kleinunternehmen
@@ -4484,8 +4370,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:all-about-automation-berlin-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:[C] all about automation Berlin 2027 (Termin geschätzt)
+LOCATION:The Station Berlin\, Berlin\, Berlin
+DESCRIPTION:Regionale Fachmesse · laut Messeverzeichnis\nPriorität C (Ges
+ amtscore 1\,8)\nTerminstatus: geschätzt – bitte vor der Planung prüfen
+ \nBranchen: Industrie & Fertigung\, Software\, KI & Daten\nWarum relevant:
+  Regionale Fachmesse für Industrieautomation\nEmpfohlene Rolle: Besuch\nA
+ nmeldung: Termin laut Messeverzeichnis – vor der Planung beim Veranstalt
+ er prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europ
+ e_machines-tools-tools.html\nRadar: https://fcypkszck7-web.github.io/start
+ up-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-
+ tools.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Berlin 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Berlin 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:app-vision-27-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:[C] APP VISION 27
@@ -4515,7 +4432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:35-bayerischer-ingenieuretag-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:[B] 35. Bayerischer Ingenieuretag
@@ -4542,7 +4459,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bouwbeurs-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270206
 SUMMARY:[C] Bouwbeurs 2027 (Termin geschätzt)
@@ -4572,8 +4489,70 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:urban-tec-congress-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270204
+SUMMARY:[C] Urban Tec Congress 2027 (Termin geschätzt)
+LOCATION:Messe Offenburg\, Offenburg\, Baden-Württemberg
+DESCRIPTION:Fachmesse mit Kongress · laut Messeverzeichnis\nPriorität C (
+ Gesamtscore 2\,0)\nTerminstatus: geschätzt – bitte vor der Planung prü
+ fen\nBranchen: Bau & Immobilien\, Material & Kreislauf\nWarum relevant: Ko
+ mmunaltechnik\, Straßenbau und kommunale Infrastruktur\nEmpfohlene Rolle:
+  Besuch\nAnmeldung: Termin laut Messeverzeichnis – vor der Planung beim 
+ Veranstalter prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-s
+ hows_europe_waste-management-recycling.html\nRadar: https://fcypkszck7-web
+ .github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_waste-managemen
+ t-recycling.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Urban Tec Congress 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Urban Tec Congress 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:betontage-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:[C] 71. BetonTage 2027 (Termin geschätzt)
+LOCATION:Edwin-Scharff-Haus\, Neu-Ulm\, Bayern (Schwaben)
+DESCRIPTION:Fachkongress mit Ausstellung · FBF Betondienst\nPriorität C (
+ Gesamtscore 2\,6)\nTerminstatus: geschätzt – bitte vor der Planung prü
+ fen\nBranchen: Bau & Immobilien\, Material & Kreislauf\, Industrie & Ferti
+ gung\nWarum relevant: Branchentreff der Beton- und Fertigteilindustrie mit
+  Vorträgen zu Technik\, Nachhaltigkeit und Digitalisierung\nEmpfohlene Ro
+ lle: Besuch\nAnmeldung: Termin zu prüfen\nQuelle: https://www.bft-interna
+ tional.com/en/termine/71st-betontage-4380628.html\nRadar: https://fcypkszc
+ k7-web.github.io/startup-radar/
+URL:https://www.bft-international.com/en/termine/71st-betontage-4380628.htm
+ l
+CATEGORIES:Konferenz & Kongress
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:71. BetonTage 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:71. BetonTage 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:pipeline-coating-europe-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270211
 SUMMARY:[B] Pipeline Coating Europe 2027 (Termin geschätzt)
@@ -4603,7 +4582,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:for-therm-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270214
 SUMMARY:[C] FOR THERM 2027 (Termin geschätzt)
@@ -4632,7 +4611,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:st-echy-solar-emeslo-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270214
 SUMMARY:[C] STŘECHY – SOLAR – ŘEMESLO 2027 (Termin geschätzt)
@@ -4661,7 +4640,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:batibouw-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270222
 SUMMARY:[C] Batibouw 2027
@@ -4692,7 +4671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:r-t-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270220
 SUMMARY:[B] R+T 2027 (Termin geschätzt)
@@ -4723,7 +4702,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e-world-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270219
 SUMMARY:[B] E-world energy & water 2027
@@ -4755,7 +4734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:elektrotechnik-dortmund-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270219
 SUMMARY:[C] ELEKTROTECHNIK 2027 (Termin geschätzt)
@@ -4786,7 +4765,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eurocis-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270219
 SUMMARY:[C] EuroCIS 2027 (Termin geschätzt)
@@ -4815,8 +4794,43 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ihk-energie-und-ressourcen-scouts-qualifizierung-fuer-auszub-2027@start
+ up-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270716
+SUMMARY:[C] IHK-Energie- und Ressourcen-Scouts - Qualifizierung für Auszub
+ ildende
+LOCATION:IHK Nürnberg für Mittelfranken\, Nürnberg\, Bayern (Mittelfrank
+ en)
+DESCRIPTION:Qualifizierung · IHK Nürnberg für Mittelfranken\nPriorität 
+ C (Gesamtscore 2\,7)\nTerminstatus: bestätigt\nBranchen: Energie & Solar\
+ , Material & Kreislauf\nWarum relevant: Auszubildende als Energie- und Res
+ sourcen-Scouts für Effizienzprojekte im Betrieb qualifizieren\nEmpfohlene
+  Rolle: Besuch\nAnmeldung: Anmeldung über die Veranstalterseite\nQuelle: 
+ https://www.ihk-nuernberg.de/veranstaltungen/detail/ihk-energie-und-ressou
+ rcen-scouts-2731\nRadar: https://fcypkszck7-web.github.io/startup-radar/
+URL:https://www.ihk-nuernberg.de/veranstaltungen/detail/ihk-energie-und-res
+ sourcen-scouts-2731
+CATEGORIES:Sonstiges
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IHK-Energie- und Ressourcen-Scouts - Qualifizierung für Auszub
+ ildende in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IHK-Energie- und Ressourcen-Scouts - Qualifizierung für Auszub
+ ildende in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:angel-akademie-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:[C] Angel-Akademie 2027
@@ -4845,7 +4859,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:industry-subcontratacion-bilbao-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270226
 SUMMARY:[C] +INDUSTRY / Subcontratación 2027 (Termin geschätzt)
@@ -4876,7 +4890,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energiekongress-regensburg-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270225
 SUMMARY:[A] 8. Regensburger Energiekongress (Termin geschätzt)
@@ -4910,7 +4924,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:auslandsgeschaeft-360-das-handwerk-spezial-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:[C] Auslandsgeschäft 360° - Das Handwerk Spezial
@@ -4939,8 +4953,71 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:energiemanager-training-ihk-european-energymanager-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20271217
+SUMMARY:[C] EnergieManager Training (IHK) | European EnergyManager
+LOCATION:IHK-Akademie Mittelfranken\, Nürnberg\, Bayern (Mittelfranken)
+DESCRIPTION:Lehrgang · IHK-Akademie Mittelfranken\nPriorität C (Gesamtsco
+ re 2\,7)\nTerminstatus: bestätigt\nBranchen: Energie & Solar\, Industrie 
+ & Fertigung\nWarum relevant: Weiterbildung zum betrieblichen Energiemanage
+ r nach europäischem Standard\nEmpfohlene Rolle: Besuch\nAnmeldung: Anmeld
+ ung über die Veranstalterseite\nQuelle: https://www.ihk-nuernberg.de/vera
+ nstaltungen/detail/energiemanager-training-ihk-european-energymanager-3277
+ \nRadar: https://fcypkszck7-web.github.io/startup-radar/
+URL:https://www.ihk-nuernberg.de/veranstaltungen/detail/energiemanager-trai
+ ning-ihk-european-energymanager-3277
+CATEGORIES:Sonstiges
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EnergieManager Training (IHK) | European EnergyManager in 30 Ta
+ gen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EnergieManager Training (IHK) | European EnergyManager in 7 Tag
+ en
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:empack-dortmund-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270226
+SUMMARY:[C] Empack Dortmund 2027 (Termin geschätzt)
+LOCATION:Messe Dortmund\, Dortmund\, Nordrhein-Westfalen
+DESCRIPTION:Fachmesse · laut Messeverzeichnis\nPriorität C (Gesamtscore 1
+ \,8)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Logistik & Handel\, Industrie & Fertigung\nWarum relevant: Verpackungsl
+ ösungen entlang der Wertschöpfungskette\nEmpfohlene Rolle: Besuch\nAnmel
+ dung: Termin laut Messeverzeichnis – vor der Planung beim Veranstalter p
+ rüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europe_lo
+ gistics-transportation-engineering-han.html\nRadar: https://fcypkszck7-web
+ .github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-trans
+ portation-engineering-han.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Empack Dortmund 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Empack Dortmund 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fusionx-global-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270227
 SUMMARY:[C] FusionX:Global 2027
@@ -4968,7 +5045,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kpa-ulm-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270226
 SUMMARY:[C] KPA Ulm 2027 (Termin geschätzt)
@@ -4998,7 +5075,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:packaging-innovations-empack-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270226
 SUMMARY:[C] Packaging Innovations & Empack 2027
@@ -5027,7 +5104,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:physical-ai-von-intelligenter-automation-bis-zur-robotik-von-2027@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:[C] Physical AI - von intelligenter Automation bis zur Robotik von 
@@ -5061,7 +5138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiger-winter-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:[B] Tiger der TechBase – Winter-Edition 2027 (Termin geschätzt)
@@ -5093,7 +5170,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tag-der-forschung-thd-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:[B] 14. Tag der Forschung der TH Deggendorf
@@ -5123,7 +5200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:geotherm-expo-congress-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270227
 SUMMARY:[C] GeoTHERM expo & congress 2027
@@ -5151,7 +5228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:getec-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:[C] GETEC 2027
@@ -5180,7 +5257,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:com-bau-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:[C] com:bau 2027 (Termin geschätzt)
@@ -5210,7 +5287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4yfn-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270305
 SUMMARY:[C] 4YFN 2027 (parallel zum MWC)
@@ -5240,7 +5317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:additive-manufacturing-forum-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270304
 SUMMARY:[C] Additive Manufacturing Forum 2027 (Termin geschätzt)
@@ -5270,7 +5347,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cables-europe-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270305
 SUMMARY:[C] Cables Europe 2027 (Termin geschätzt)
@@ -5300,7 +5377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energy-systems-expo-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270305
 SUMMARY:[C] Energy Systems Expo 2027
@@ -5328,7 +5405,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:grindtec-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270306
 SUMMARY:[C] GrindTec 2027 (Termin geschätzt)
@@ -5359,7 +5436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jec-world-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270305
 SUMMARY:[C] JEC World 2027 (Termin geschätzt)
@@ -5390,7 +5467,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wsed-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270306
 SUMMARY:[B] World Sustainable Energy Days & Energiesparmesse Wels 2027
@@ -5424,7 +5501,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:z-zuliefermesse-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270306
 SUMMARY:[C] Z – Die Zuliefermesse 2027 (Termin geschätzt)
@@ -5453,8 +5530,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:all-about-automation-friedrichshafen-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:[C] all about automation Friedrichshafen 2027 (Termin geschätzt)
+LOCATION:Messe Friedrichshafen\, Friedrichshafen\, Baden-Württemberg
+DESCRIPTION:Regionale Fachmesse · laut Messeverzeichnis\nPriorität C (Ges
+ amtscore 2\,0)\nTerminstatus: geschätzt – bitte vor der Planung prüfen
+ \nBranchen: Industrie & Fertigung\, Software\, KI & Daten\nWarum relevant:
+  Regionale Fachmesse für Industrieautomation\nEmpfohlene Rolle: Besuch\nA
+ nmeldung: Termin laut Messeverzeichnis – vor der Planung beim Veranstalt
+ er prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europ
+ e_machines-tools-tools.html\nRadar: https://fcypkszck7-web.github.io/start
+ up-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-
+ tools.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Friedrichshafen 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Friedrichshafen 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:eltefa-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270305
 SUMMARY:[C] eltefa 2027
@@ -5482,7 +5590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:intec-z-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270306
 SUMMARY:[B] intec und Z 2027 (Termin geschätzt)
@@ -5514,7 +5622,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dynamo-forum-fuer-fahrdynamik-antriebsstrang-und-motortechni-2027@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:[C] DYNAMO – Forum für FahrDYNamik\, Antriebsstrang und MOtortec
@@ -5549,7 +5657,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energiesparmesse-wels-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270308
 SUMMARY:[B] Energiesparmesse Wels 2027
@@ -5578,7 +5686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mecspe-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270306
 SUMMARY:[C] MECSPE 2027 (Termin geschätzt)
@@ -5609,7 +5717,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f-cell-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270305
 SUMMARY:[C] f-cell 2027 (Termin geschätzt)
@@ -5639,7 +5747,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hy-fcell-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270305
 SUMMARY:[C] hy-fcell 2027
@@ -5667,7 +5775,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:32-leipziger-fachseminar-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:[C] 32. Leipziger Fachseminar
@@ -5696,7 +5804,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bauindustrie-meets-startups-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:[B] Bauindustrie meets Startups 2027 (Termin geschätzt)
@@ -5727,7 +5835,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-real-estate-summit-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:[C] Digital Real Estate Summit 2027
@@ -5755,7 +5863,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pv-symposium-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270312
 SUMMARY:[B] 42. PV-Symposium
@@ -5783,7 +5891,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ideenreich-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:[B] Prämierung Businessplan-Wettbewerb Ideenreich 2027
@@ -5812,7 +5920,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:h2-forum-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270312
 SUMMARY:[C] H2 Forum 2027 (Termin geschätzt)
@@ -5842,7 +5950,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:internationale-handwerksmesse-ihm-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270315
 SUMMARY:[B] Internationale Handwerksmesse (IHM) 2027
@@ -5870,7 +5978,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:key-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270313
 SUMMARY:[B] KEY – The Energy Transition Expo 2027
@@ -5899,7 +6007,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:salz-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270312
 SUMMARY:[B] SALZ – Festival für Innovation und Technologie 2027 (Termin 
@@ -5933,7 +6041,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solarplaza-summit-sweden-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:[C] Solarplaza Summit Sweden 2027
@@ -5960,7 +6068,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zukunft-handwerk-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270312
 SUMMARY:[A] ZUKUNFT HANDWERK 2027 (parallel zur IHM)
@@ -5990,7 +6098,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:salon-bois-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270314
 SUMMARY:[C] Salon Bois 2027 (Termin geschätzt)
@@ -6020,7 +6128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bauz-kongress-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270318
 SUMMARY:[C] BauZ! Kongress 2027
@@ -6049,7 +6157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:global-industrie-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:[C] Global Industrie 2027 (Termin geschätzt)
@@ -6079,7 +6187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ish-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270320
 SUMMARY:[B] ISH 2027 mit Startup@ISH
@@ -6111,7 +6219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mipim-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270320
 SUMMARY:[C] MIPIM 2027
@@ -6142,7 +6250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:unternehmerreise-zum-thema-handwerk-denkmalpflege-in-kroatie-2027@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:[C] Unternehmerreise zum Thema Handwerk & Denkmalpflege in Kroatien
@@ -6174,8 +6282,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:automotive-logistics-europe-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:[C] Automotive Logistics Europe 2027 (Termin geschätzt)
+LOCATION:Kameha Grand\, Bonn\, Nordrhein-Westfalen
+DESCRIPTION:Konferenz · laut Messeverzeichnis\nPriorität C (Gesamtscore 1
+ \,8)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Logistik & Handel\, Industrie & Fertigung\nWarum relevant: Lieferketten 
+ und Logistik in der Fahrzeugindustrie\nEmpfohlene Rolle: Besuch\nAnmeldung
+ : Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüf
+ en\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europe_logist
+ ics-transportation-engineering-han.html\nRadar: https://fcypkszck7-web.git
+ hub.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-trans
+ portation-engineering-han.html
+CATEGORIES:Konferenz & Kongress
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Automotive Logistics Europe 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Automotive Logistics Europe 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:logimat-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
 SUMMARY:[C] LogiMAT 2027 (Termin geschätzt)
@@ -6206,7 +6345,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:demo-night-nuernberg-2027-03@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:[B] Nürnberger Startup Demo Night 2027 (Prämierung Phase 1 BPW No
@@ -6237,7 +6376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rebuild-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
 SUMMARY:[C] REBUILD 2027
@@ -6267,7 +6406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seminar-von-der-idee-zum-produkt-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:[C] Seminar: Von der Idee zum Produkt
@@ -6297,7 +6436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solar-solutions-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
 SUMMARY:[B] Solar Solutions International 2027 (Termin geschätzt)
@@ -6327,7 +6466,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:xponential-europe-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
 SUMMARY:[C] XPONENTIAL Europe
@@ -6357,7 +6496,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coiltech-deutschland-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:[C] Coiltech Deutschland 2027
@@ -6385,7 +6524,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:intralogistex-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270319
 SUMMARY:[C] IntraLogisteX 2027
@@ -6414,7 +6553,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:produkt-fmea-als-werkzeug-fuer-robuste-batteriesysteme-proak-2027@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:[C] Produkt-FMEA als Werkzeug für robuste Batteriesysteme – proa
@@ -6447,7 +6586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:renexpo-interhydro-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270319
 SUMMARY:[C] RENEXPO INTERHYDRO 2027 (Termin geschätzt)
@@ -6477,7 +6616,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solarplaza-summit-energy-storage-spain-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:[C] Solarplaza Summit Energy Storage Spain 2027
@@ -6504,7 +6643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transform-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270319
 SUMMARY:[C] TRANSFORM 2027
@@ -6531,8 +6670,35 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:inside-sound-and-space-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:[C] INSIDE SOUND & SPACE
+LOCATION:Showroom PAN+ARMBRUSTER\, Oberkirch\, Baden-Württemberg
+DESCRIPTION:Fachveranstaltung · Heinze\nPriorität C (Gesamtscore 2\,1)\nT
+ erminstatus: bestätigt\nBranchen: Bau & Immobilien\nWarum relevant: Rauma
+ kustik im Innenausbau mit Einblick in die Fertigung\nEmpfohlene Rolle: Bes
+ uch\nAnmeldung: k. A.\nQuelle: https://www.heinze.de/events/\nRadar: https
+ ://fcypkszck7-web.github.io/startup-radar/
+URL:https://www.heinze.de/events/
+CATEGORIES:Sonstiges
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:INSIDE SOUND & SPACE in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:INSIDE SOUND & SPACE in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:start-summit-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270320
 SUMMARY:[B] START Summit 2027
@@ -6561,7 +6727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:start-summit-2027-frist@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Frist: START Summit 2027 – Frühbucherpreis für Tickets (First R
@@ -6578,7 +6744,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bausymposium-thd-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:[B] Deggendorfer Bau- und Umweltsymposium 2027 (Termin geschätzt)
@@ -6609,7 +6775,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bepositive-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270326
 SUMMARY:[C] BePOSITIVE 2027 (Termin geschätzt)
@@ -6640,7 +6806,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sitl-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270326
 SUMMARY:[C] SITL Europe 2027 (Termin geschätzt)
@@ -6671,7 +6837,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solarplaza-summit-baltics-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:[C] Solarplaza Summit Baltics 2027
@@ -6698,7 +6864,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:advanced-factories-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270403
 SUMMARY:[C] Advanced Factories 2027 (Termin geschätzt)
@@ -6728,7 +6894,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:internationale-passivhaustagung-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270404
 SUMMARY:[C] Internationale Passivhaustagung 2027
@@ -6757,7 +6923,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hannover-messe-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270409
 SUMMARY:[B] Hannover Messe 2027
@@ -6789,7 +6955,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:siliconpv-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270410
 SUMMARY:[C] SiliconPV 2027 (Termin geschätzt)
@@ -6819,7 +6985,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:buildtech-week-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270408
 SUMMARY:[C] BuildTech Week 2027
@@ -6848,7 +7014,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fastener-fair-stuttgart-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270409
 SUMMARY:[B] Fastener Fair Stuttgart 2027 (Termin geschätzt)
@@ -6879,7 +7045,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:stom-kielce-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270410
 SUMMARY:[C] STOM 2027 – Blech\, Laser\, Schweißen\, Oberflächen (Termin
@@ -6914,7 +7080,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seminar-vom-produkt-zum-markt-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:[C] Seminar: Vom Produkt zum Markt
@@ -6944,7 +7110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:battery-business-development-forum-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:[C] Battery Business & Development Forum 2027
@@ -6973,8 +7139,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:dst-dreh-und-spantage-suedwest-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:[C] DST Dreh- und Spantage Südwest 2027 (Termin geschätzt)
+LOCATION:Südwest Messe\, Villingen-Schwenningen\, Baden-Württemberg
+DESCRIPTION:Fachmesse · laut Messeverzeichnis\nPriorität C (Gesamtscore 2
+ \,4)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Metall & Oberflächen\, Industrie & Fertigung\nWarum relevant: Dreh- und
+  Zerspanungstechnik\, Maschinen und Werkzeuge\nEmpfohlene Rolle: Besuch\nA
+ nmeldung: Termin laut Messeverzeichnis – vor der Planung beim Veranstalt
+ er prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europ
+ e_machines-tools-tools.html\nRadar: https://fcypkszck7-web.github.io/start
+ up-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-
+ tools.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DST Dreh- und Spantage Südwest 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DST Dreh- und Spantage Südwest 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:seminar-vom-markt-zum-firmenaufbau-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:[C] Seminar: Vom Markt zum Firmenaufbau
@@ -7004,7 +7201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solarplaza-summit-energy-storage-the-netherlands-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:[C] Solarplaza Summit Energy Storage The Netherlands 2027
@@ -7034,7 +7231,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:texterstellung-mit-ki-marketingtexte-im-handwerk-effizient-u-2027@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:[C] Texterstellung mit KI: Marketingtexte im Handwerk effizient ums
@@ -7068,7 +7265,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zvo-seminar-grundlagen-der-galvano-und-oberflaechentechnik-2027@startup
  -radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270416
 SUMMARY:[C] ZVO-Seminar: Grundlagen der Galvano- und Oberflächentechnik
@@ -7100,7 +7297,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:construction-summit-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270416
 SUMMARY:[B] Construction Summit & Proptech Summit 2027
@@ -7130,7 +7327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:startup-factory-ndb-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270418
 SUMMARY:[C] StartUP Factory Niederbayern 2027 (Termin geschätzt)
@@ -7162,7 +7359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:verleihung-goldene-meisterbriefe-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:[C] Verleihung Goldene Meisterbriefe
@@ -7191,7 +7388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bayerischer-batteriekongress-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:[C] Bayerischer Batteriekongress 2027 (Termin geschätzt)
@@ -7222,7 +7419,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:commercial-vehicle-show-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270423
 SUMMARY:[C] Commercial Vehicle Show 2027
@@ -7250,7 +7447,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:online-seminar-zur-vdi-4645-pe-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270423
 SUMMARY:[C] Online-Seminar zur VDI 4645 PE
@@ -7278,7 +7475,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urban-steel-expo-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270424
 SUMMARY:[B] Urban Steel Expo
@@ -7308,7 +7505,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fachforum-handwerk-beratung-und-planung-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270423
 SUMMARY:[C] Fachforum Handwerk\, Beratung und Planung
@@ -7336,7 +7533,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tektonica-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270425
 SUMMARY:[C] Tektónica 2027 (Termin geschätzt)
@@ -7368,7 +7565,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:von-der-projektidee-zur-umsetzung-crashkurs-agiles-arbeiten-2027@startu
  p-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:[C] Von der Projektidee zur Umsetzung - Crashkurs agiles Arbeiten
@@ -7400,7 +7597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:changenow-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270429
 SUMMARY:[C] ChangeNOW 2027 (Termin geschätzt)
@@ -7430,7 +7627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transport-logistic-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270430
 SUMMARY:[C] transport logistic 2027
@@ -7459,7 +7656,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cwieme-berlin-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:[C] CWIEME Berlin 2027
@@ -7489,7 +7686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:european-coatings-show-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:[B] European Coatings Show 2027 (Termin geschätzt)
@@ -7521,7 +7718,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-2027@start
  up-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270501
 SUMMARY:[C] Unternehmerreise nach Norditalien mit Staatssekretär Tobias Go
@@ -7555,7 +7752,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:24-norddeutscher-galvanotag-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:[C] 24. Norddeutscher Galvanotag
@@ -7585,7 +7782,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ligna-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270515
 SUMMARY:[C] LIGNA 2027 (Termin geschätzt)
@@ -7616,7 +7813,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:viennaup-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270515
 SUMMARY:[B] ViennaUP 2027 inkl. Connect Day
@@ -7648,7 +7845,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:38-control-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270515
 SUMMARY:[B] 38. Control
@@ -7676,7 +7873,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecosummit-berlin-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:[B] Ecosummit.AI Berlin 2027
@@ -7706,7 +7903,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:elfack-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270515
 SUMMARY:[C] Elfack 2027 (Termin geschätzt)
@@ -7737,7 +7934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:futurebuild-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270514
 SUMMARY:[B] Futurebuild 2027
@@ -7766,7 +7963,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lamiera-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270515
 SUMMARY:[B] LAMIERA 2027
@@ -7796,7 +7993,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sensor-test-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270514
 SUMMARY:[B] SENSOR+TEST 2027
@@ -7825,7 +8022,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:smart-automation-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270514
 SUMMARY:[C] SMART Automation Austria 2027
@@ -7854,7 +8051,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solarplaza-summit-romania-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:[C] Solarplaza Summit Romania 2027
@@ -7882,7 +8079,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:interzum-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270515
 SUMMARY:[C] interzum 2027
@@ -7910,7 +8107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:48-ulmer-gespraech-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270514
 SUMMARY:[C] 48. Ulmer Gespräch
@@ -7939,8 +8136,40 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:battery-recycling-world-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:[C] Battery Recycling World Conference & Expo 2027 (Termin geschät
+ zt)
+LOCATION:Messe Frankfurt\, Frankfurt\, Hessen
+DESCRIPTION:Konferenz und Fachausstellung · laut Messeverzeichnis\nPriorit
+ ät C (Gesamtscore 2\,0)\nTerminstatus: geschätzt – bitte vor der Planu
+ ng prüfen\nBranchen: Material & Kreislauf\, Energie & Solar\nWarum releva
+ nt: Recycling von Batterien und Rückgewinnung von Rohstoffen\nEmpfohlene 
+ Rolle: Besuch\nAnmeldung: Termin laut Messeverzeichnis – vor der Planung
+  beim Veranstalter prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_t
+ rade-shows_europe_subcontracting-suppliers-partners.html\nRadar: https://f
+ cypkszck7-web.github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_subcontracting-
+ suppliers-partners.html
+CATEGORIES:Konferenz & Kongress
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battery Recycling World Conference & Expo 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Battery Recycling World Conference & Expo 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:e-waste-world-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270514
 SUMMARY:[C] E-Waste World Conference & Expo 2027 (Termin geschätzt)
@@ -7969,8 +8198,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:metal-recycling-conference-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:[C] Metal Recycling Conference & Expo 2027 (Termin geschätzt)
+LOCATION:Messe Frankfurt\, Frankfurt\, Hessen
+DESCRIPTION:Konferenz und Fachausstellung · laut Messeverzeichnis\nPriorit
+ ät C (Gesamtscore 2\,4)\nTerminstatus: geschätzt – bitte vor der Planu
+ ng prüfen\nBranchen: Metall & Oberflächen\, Material & Kreislauf\nWarum 
+ relevant: Metallrecycling\, Sekundärrohstoffe und kritische Rohstoffe\nEm
+ pfohlene Rolle: Besuch\nAnmeldung: Termin laut Messeverzeichnis – vor de
+ r Planung beim Veranstalter prüfen\nQuelle: https://www.eventseye.com/fai
+ rs/zst1_trade-shows_europe_metal-working-industries.html\nRadar: https://f
+ cypkszck7-web.github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_metal-working-i
+ ndustries.html
+CATEGORIES:Konferenz & Kongress
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Metal Recycling Conference & Expo 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Metal Recycling Conference & Expo 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:solar-storage-live-spain-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270514
 SUMMARY:[C] Solar & Storage Live Spain 2027 (Termin geschätzt)
@@ -8000,8 +8260,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:all-about-automation-heilbronn-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:[C] all about automation Heilbronn 2027 (Termin geschätzt)
+LOCATION:Redblue Messehalle\, Heilbronn\, Baden-Württemberg
+DESCRIPTION:Regionale Fachmesse · laut Messeverzeichnis\nPriorität C (Ges
+ amtscore 2\,0)\nTerminstatus: geschätzt – bitte vor der Planung prüfen
+ \nBranchen: Industrie & Fertigung\, Software\, KI & Daten\nWarum relevant:
+  Regionale Fachmesse für Industrieautomation\nEmpfohlene Rolle: Besuch\nA
+ nmeldung: Termin laut Messeverzeichnis – vor der Planung beim Veranstalt
+ er prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europ
+ e_machines-tools-tools.html\nRadar: https://fcypkszck7-web.github.io/start
+ up-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-
+ tools.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Heilbronn 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Heilbronn 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:construmat-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270521
 SUMMARY:[C] Construmat 2027 (Termin geschätzt)
@@ -8034,7 +8325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:world-hydrogen-summit-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270521
 SUMMARY:[C] World Hydrogen Summit & Exhibition 2027 (Termin geschätzt)
@@ -8065,7 +8356,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:startup-days-bern-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:[C] Swiss Startup Days 2027 (Termin geschätzt)
@@ -8095,7 +8386,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eltec-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270525
 SUMMARY:[B] ELTEC 2027 (Termin geschätzt)
@@ -8125,7 +8416,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:berliner-energietage-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270528
 SUMMARY:[C] Berliner ENERGIETAGE 2027 (Termin geschätzt)
@@ -8155,7 +8446,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sps-italia-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270528
 SUMMARY:[C] SPS Italia 2027 (Termin geschätzt)
@@ -8186,7 +8477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solarplaza-summit-poland-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:[C] Solarplaza Summit Poland 2027
@@ -8212,8 +8503,70 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:toc-europe-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:[C] TOC Europe 2027 (Termin geschätzt)
+LOCATION:Hamburg Messe und Congress\, Hamburg\, Hamburg
+DESCRIPTION:Fachmesse mit Konferenz · laut Messeverzeichnis\nPriorität C 
+ (Gesamtscore 1\,8)\nTerminstatus: geschätzt – bitte vor der Planung pr
+ üfen\nBranchen: Logistik & Handel\nWarum relevant: Hafen-\, Terminal- und
+  Container-Logistik\nEmpfohlene Rolle: Besuch\nAnmeldung: Termin laut Mess
+ everzeichnis – vor der Planung beim Veranstalter prüfen\nQuelle: https:
+ //www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation
+ -engineering-han.html\nRadar: https://fcypkszck7-web.github.io/startup-rad
+ ar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-trans
+ portation-engineering-han.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TOC Europe 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TOC Europe 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kuteno-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:[C] KUTENO 2027 (Termin geschätzt)
+LOCATION:Messe Zentrum Bad Salzuflen\, Bad Salzuflen\, Nordrhein-Westfalen
+DESCRIPTION:Zuliefermesse · laut Messeverzeichnis\nPriorität C (Gesamtsco
+ re 1\,8)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBran
+ chen: Industrie & Fertigung\, Material & Kreislauf\nWarum relevant: Zulief
+ ermesse für die Kunststoffverarbeitung\nEmpfohlene Rolle: Besuch\nAnmeldu
+ ng: Termin laut Messeverzeichnis – vor der Planung beim Veranstalter pr
+ üfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europe_sub
+ contracting-suppliers-partners.html\nRadar: https://fcypkszck7-web.github.
+ io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_subcontracting-
+ suppliers-partners.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KUTENO 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KUTENO 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:demo-night-muenchen-2027-06@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:[B] Startup Demo Night München 2027 (Prämierung Phase 2 Münchene
@@ -8243,8 +8596,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:all-about-automation-hamburg-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270603
+SUMMARY:[C] all about automation Hamburg 2027 (Termin geschätzt)
+LOCATION:MesseHalle Hamburg-Schnelsen\, Hamburg\, Hamburg
+DESCRIPTION:Regionale Fachmesse · laut Messeverzeichnis\nPriorität C (Ges
+ amtscore 1\,8)\nTerminstatus: geschätzt – bitte vor der Planung prüfen
+ \nBranchen: Industrie & Fertigung\, Software\, KI & Daten\nWarum relevant:
+  Regionale Fachmesse für Industrieautomation\nEmpfohlene Rolle: Besuch\nA
+ nmeldung: Termin laut Messeverzeichnis – vor der Planung beim Veranstalt
+ er prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europ
+ e_machines-tools-tools.html\nRadar: https://fcypkszck7-web.github.io/start
+ up-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-
+ tools.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Hamburg 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Hamburg 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:london-tech-week-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270612
 SUMMARY:[C] London Tech Week 2027 (Termin geschätzt)
@@ -8273,7 +8657,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eusew-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270611
 SUMMARY:[C] EU Sustainable Energy Week 2027 (Termin geschätzt)
@@ -8305,7 +8689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:intersolar-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270611
 SUMMARY:[A] Intersolar Europe / The smarter E Europe 2027
@@ -8336,7 +8720,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:intersolar-2027-frist@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Frist: Intersolar Europe / The smarter E Europe 2027 – Vortragsei
@@ -8354,7 +8738,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:circular-republic-festival-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:[C] CIRCULAR REPUBLIC FESTIVAL 2027
@@ -8382,8 +8766,38 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ivt-expo-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:[C] IVT Expo 2027 (Termin geschätzt)
+LOCATION:Koelnmesse\, Köln\, Nordrhein-Westfalen
+DESCRIPTION:Fachmesse · laut Messeverzeichnis\nPriorität C (Gesamtscore 1
+ \,8)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Industrie & Fertigung\nWarum relevant: Technik für Industrie- und Nutzf
+ ahrzeuge\nEmpfohlene Rolle: Besuch\nAnmeldung: Termin laut Messeverzeichni
+ s – vor der Planung beim Veranstalter prüfen\nQuelle: https://www.event
+ seye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineerin
+ g-han.html\nRadar: https://fcypkszck7-web.github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-trans
+ portation-engineering-han.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IVT Expo 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IVT Expo 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sil-barcelona-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270612
 SUMMARY:[C] SIL Barcelona 2027 (Termin geschätzt)
@@ -8414,7 +8828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:entrepreneurship-day-passau-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:[C] Entrepreneurship Day (E'Day) 2027 der Universität Passau (Term
@@ -8449,7 +8863,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:forum-unternehmertum-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:[C] Forum UnternehmerTUM 2027
@@ -8477,7 +8891,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:the-founder-bootcamp-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270613
 SUMMARY:[C] The Founder Bootcamp
@@ -8505,8 +8919,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:achema-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270619
+SUMMARY:[C] ACHEMA 2027 (Termin geschätzt)
+LOCATION:Messe Frankfurt\, Frankfurt\, Hessen
+DESCRIPTION:Fachmesse · laut Messeverzeichnis\nPriorität C (Gesamtscore 2
+ \,0)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Industrie & Fertigung\, Material & Kreislauf\nWarum relevant: Prozess- u
+ nd Verfahrenstechnik\, Chemietechnik und Anlagenbau\nEmpfohlene Rolle: Bes
+ uch\nAnmeldung: Termin laut Messeverzeichnis – vor der Planung beim Vera
+ nstalter prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows
+ _europe_subcontracting-suppliers-partners.html\nRadar: https://fcypkszck7-
+ web.github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_subcontracting-
+ suppliers-partners.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACHEMA 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACHEMA 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:intergalva-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270619
 SUMMARY:[B] Intergalva 2027
@@ -8535,7 +8980,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vivatech-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270620
 SUMMARY:[B] VivaTech 2027
@@ -8564,7 +9009,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hinterland-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:[B] Hinterland of Things 2027 (Termin geschätzt)
@@ -8594,7 +9039,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gifa-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270626
 SUMMARY:[C] GIFA
@@ -8623,7 +9068,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:metec-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270626
 SUMMARY:[C] METEC 2027 (Termin geschätzt)
@@ -8653,7 +9098,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:thermprocess-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270626
 SUMMARY:[C] THERMPROCESS 2027 (Termin geschätzt)
@@ -8683,7 +9128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:installer-show-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270625
 SUMMARY:[C] InstallerSHOW 2027 (Termin geschätzt)
@@ -8714,7 +9159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tech-in-construction-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270625
 SUMMARY:[B] Tech in Construction 2027 (Termin geschätzt)
@@ -8745,7 +9190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:automatica-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270626
 SUMMARY:[B] automatica 2027 (Termin geschätzt)
@@ -8775,7 +9220,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bdew-kongress-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270625
 SUMMARY:[C] BDEW Kongress 2027
@@ -8802,7 +9247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:denk-summit-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:[B] DENK.summit 2027 (Termin geschätzt)
@@ -8833,7 +9278,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dcw-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270625
 SUMMARY:[C] Digital Construction Week 2027
@@ -8862,7 +9307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fiec-conference-general-assembly-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:[C] FIEC Conference & General Assembly 2027
@@ -8892,7 +9337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:groundbreakers-demo-day-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:[A] GROUNDBREAKERS Demo Day 2027 (Termin geschätzt)
@@ -8921,7 +9366,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solarplaza-summit-france-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:[C] Solarplaza Summit France 2027
@@ -8948,7 +9393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isarc-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270702
 SUMMARY:[C] ISARC 2027 – Symposium Automation and Robotics in Constructio
@@ -8982,7 +9427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deutscher-grosswaermepumpen-kongress-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270701
 SUMMARY:[C] Deutscher Großwärmepumpen-Kongress 2027
@@ -9010,7 +9455,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:innovationskongress-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:[A] 4. Regensburger Innovationskongress
@@ -9043,7 +9488,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solarplaza-summit-italy-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:[C] Solarplaza Summit Italy 2027
@@ -9070,7 +9515,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wearedevelopers-world-congress-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270717
 SUMMARY:[C] WeAreDevelopers World Congress 2027 (Termin geschätzt)
@@ -9100,7 +9545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiger-sommer-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:[B] Tiger der TechBase – Sommer-Edition 2027 (Termin geschätzt)
@@ -9132,7 +9577,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wie-nutze-ich-ki-um-schneller-auf-bessere-ideen-zu-kommen-2027@startup-
  radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:[C] Wie nutze ich KI\, um schneller auf bessere Ideen zu kommen?
@@ -9164,7 +9609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sindex-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270903
 SUMMARY:[C] SINDEX 2027 (Termin geschätzt)
@@ -9196,7 +9641,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itm-industry-europe-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270910
 SUMMARY:[C] ITM Industry Europe 2027 (Termin geschätzt)
@@ -9227,7 +9672,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:husum-wind-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270918
 SUMMARY:[C] HUSUM WIND 2027 (Termin geschätzt)
@@ -9257,7 +9702,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:imhx-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270917
 SUMMARY:[C] IMHX 2027 (Termin geschätzt)
@@ -9288,7 +9733,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:chemical-recycling-europe-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270917
 SUMMARY:[C] Chemical Recycling Europe 2027 (Termin geschätzt)
@@ -9318,7 +9763,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:for-arch-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270919
 SUMMARY:[B] FOR ARCH 2027 (Termin geschätzt)
@@ -9348,8 +9793,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:all-about-automation-chemnitz-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270917
+SUMMARY:[C] all about automation Chemnitz 2027 (Termin geschätzt)
+LOCATION:Messe Chemnitz\, Chemnitz\, Sachsen
+DESCRIPTION:Regionale Fachmesse · laut Messeverzeichnis\nPriorität C (Ges
+ amtscore 2\,0)\nTerminstatus: geschätzt – bitte vor der Planung prüfen
+ \nBranchen: Industrie & Fertigung\, Software\, KI & Daten\nWarum relevant:
+  Regionale Fachmesse für Industrieautomation\nEmpfohlene Rolle: Besuch\nA
+ nmeldung: Termin laut Messeverzeichnis – vor der Planung beim Veranstalt
+ er prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europ
+ e_machines-tools-tools.html\nRadar: https://fcypkszck7-web.github.io/start
+ up-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-
+ tools.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Chemnitz 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Chemnitz 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b2b-matchday-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:[A] B2B Matchday 2027 (Mittelstand & Start-ups) (Termin geschätzt)
@@ -9381,7 +9857,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zvo-oberflaechentage-2027-berlin-hotel-moa-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:[C] ZVO-Oberflächentage 2027\, Berlin (Hotel MOA) (Termin geschät
@@ -9412,8 +9888,128 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:eu-pvsec-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270925
+SUMMARY:[C] EU PVSEC 2027 (Termin geschätzt)
+LOCATION:Messe Freiburg\, Freiburg\, Baden-Württemberg
+DESCRIPTION:Konferenz und Ausstellung · laut Messeverzeichnis\nPriorität 
+ C (Gesamtscore 2\,8)\nTerminstatus: geschätzt – bitte vor der Planung p
+ rüfen\nBranchen: Energie & Solar\nWarum relevant: Europäische Fachkonfer
+ enz zu Photovoltaik-Forschung\, -Technik und -Anwendung\nEmpfohlene Rolle:
+  Besuch\nAnmeldung: Termin laut Messeverzeichnis – vor der Planung beim 
+ Veranstalter prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-s
+ hows_europe_clean-energies-renewable-energies.html\nRadar: https://fcypksz
+ ck7-web.github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-
+ renewable-energies.html
+CATEGORIES:Konferenz & Kongress
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EU PVSEC 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EU PVSEC 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fachpack-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:[C] FACHPACK 2027 (Termin geschätzt)
+LOCATION:NürnbergMesse\, Nürnberg\, Bayern (Mittelfranken)
+DESCRIPTION:Fachmesse · laut Messeverzeichnis\nPriorität C (Gesamtscore 2
+ \,8)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Logistik & Handel\, Industrie & Fertigung\, Material & Kreislauf\nWarum 
+ relevant: Verpackungstechnik\, Verpackungsmaterial und Intralogistik\nEmpf
+ ohlene Rolle: Besuch\nAnmeldung: Termin laut Messeverzeichnis – vor der 
+ Planung beim Veranstalter prüfen\nQuelle: https://www.eventseye.com/fairs
+ /zst1_trade-shows_europe_logistics-transportation-engineering-han.html\nRa
+ dar: https://fcypkszck7-web.github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-trans
+ portation-engineering-han.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FACHPACK 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FACHPACK 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ilmac-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:[C] Ilmac 2027
+LOCATION:Messe Basel\, Basel\, Schweiz (Basel)
+DESCRIPTION:Fachmesse · MCH Group\nPriorität C (Gesamtscore 2\,1)\nTermin
+ status: bestätigt\nBranchen: Industrie & Fertigung\nWarum relevant: Proze
+ ss- und Labortechnik für die Industrie\nEmpfohlene Rolle: Besuch\nAnmeldu
+ ng: k. A.\nQuelle: https://www.messe-basel.com/de/events?categories=messe\
+ nRadar: https://fcypkszck7-web.github.io/startup-radar/
+URL:https://www.messe-basel.com/de/events?categories=messe
+CATEGORIES:Messe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ilmac 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ilmac 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:all-about-automation-wetzlar-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270923
+SUMMARY:[C] all about automation Wetzlar 2027 (Termin geschätzt)
+LOCATION:Buderus Arena\, Wetzlar\, Hessen
+DESCRIPTION:Regionale Fachmesse · laut Messeverzeichnis\nPriorität C (Ges
+ amtscore 2\,0)\nTerminstatus: geschätzt – bitte vor der Planung prüfen
+ \nBranchen: Industrie & Fertigung\, Software\, KI & Daten\nWarum relevant:
+  Regionale Fachmesse für Industrieautomation\nEmpfohlene Rolle: Besuch\nA
+ nmeldung: Termin laut Messeverzeichnis – vor der Planung beim Veranstalt
+ er prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europ
+ e_machines-tools-tools.html\nRadar: https://fcypkszck7-web.github.io/start
+ up-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-
+ tools.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Wetzlar 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Wetzlar 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:efa-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:[C] efa 2027
@@ -9441,7 +10037,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nufam-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270926
 SUMMARY:[C] NUFAM 2027 (Termin geschätzt)
@@ -9471,7 +10067,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aluminium-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270929
 SUMMARY:[B] ALUMINIUM 2027 (Termin geschätzt)
@@ -9502,7 +10098,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bits-pretzels-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270930
 SUMMARY:[B] Bits & Pretzels 2027
@@ -9531,7 +10127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:metal-expo-paris-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20271002
 SUMMARY:[C] Metal Expo 2027 (Termin geschätzt)
@@ -9562,7 +10158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:by-cz-innovationstag-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:[B] Bayerisch-Tschechischer Innovationstag 2027 (Termin geschätzt)
@@ -9594,7 +10190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emo-milano-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271009
 SUMMARY:[C] EMO Milano 2027
@@ -9625,7 +10221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:expo-real-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271007
 SUMMARY:[B] EXPO REAL 2027 mit Bereich Transform & Beyond
@@ -9657,7 +10253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solid-konferenz-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 SUMMARY:[B] 12. Internationale SOLID Konferenz 2027
@@ -9686,7 +10282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:msv-brno-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271009
 SUMMARY:[C] MSV Brno 2027 – Internationale Maschinenbaumesse (Termin gesc
@@ -9717,7 +10313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parts2clean-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271008
 SUMMARY:[B] parts2clean 2027 (Termin geschätzt)
@@ -9747,7 +10343,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:smart-country-convention-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
 SUMMARY:[C] Smart Country Convention
@@ -9777,7 +10373,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:31-fakuma-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271016
 SUMMARY:[C] 31. Fakuma
@@ -9805,7 +10401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pollutec-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271016
 SUMMARY:[C] Pollutec 2027
@@ -9838,7 +10434,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:startup-trifft-handwerk-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:[A] Startup trifft Handwerk 2027 (Termin geschätzt)
@@ -9870,7 +10466,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:austrian-innovation-forum-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271015
 SUMMARY:[C] 17. Austrian Innovation Forum
@@ -9898,7 +10494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aircon-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271014
 SUMMARY:[B] AIR.CON 2027 (Termin geschätzt)
@@ -9931,8 +10527,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:all-about-automation-duesseldorf-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271015
+SUMMARY:[C] all about automation Düsseldorf 2027 (Termin geschätzt)
+LOCATION:Areal Böhler\, Düsseldorf\, Nordrhein-Westfalen
+DESCRIPTION:Regionale Fachmesse · laut Messeverzeichnis\nPriorität C (Ges
+ amtscore 1\,8)\nTerminstatus: geschätzt – bitte vor der Planung prüfen
+ \nBranchen: Industrie & Fertigung\, Software\, KI & Daten\nWarum relevant:
+  Regionale Fachmesse für Industrieautomation\nEmpfohlene Rolle: Besuch\nA
+ nmeldung: Termin laut Messeverzeichnis – vor der Planung beim Veranstalt
+ er prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europ
+ e_machines-tools-tools.html\nRadar: https://fcypkszck7-web.github.io/start
+ up-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-
+ tools.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Düsseldorf 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:all about automation Düsseldorf 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a-a-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271023
 SUMMARY:[C] A+A
@@ -9961,8 +10588,70 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:carbon-capture-technology-expo-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:[C] Carbon Capture Technology Expo Europe 2027 (Termin geschätzt)
+LOCATION:Hamburg Messe und Congress\, Hamburg\, Hamburg
+DESCRIPTION:Fachmesse mit Konferenz · laut Messeverzeichnis\nPriorität C 
+ (Gesamtscore 1\,8)\nTerminstatus: geschätzt – bitte vor der Planung pr
+ üfen\nBranchen: Energie & Solar\, Material & Kreislauf\, Industrie & Fert
+ igung\nWarum relevant: Abscheidung\, Nutzung und Speicherung von CO2 in de
+ r Industrie\nEmpfohlene Rolle: Besuch\nAnmeldung: Termin laut Messeverzeic
+ hnis – vor der Planung beim Veranstalter prüfen\nQuelle: https://www.ev
+ entseye.com/fairs/zst1_trade-shows_europe_clean-energies-renewable-energie
+ s.html\nRadar: https://fcypkszck7-web.github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-
+ renewable-energies.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carbon Capture Technology Expo Europe 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carbon Capture Technology Expo Europe 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hydrogen-technology-expo-europe-2027@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:[C] Hydrogen Technology Expo Europe 2027 (Termin geschätzt)
+LOCATION:Hamburg Messe und Congress\, Hamburg\, Hamburg
+DESCRIPTION:Fachmesse mit Konferenz · laut Messeverzeichnis\nPriorität C 
+ (Gesamtscore 1\,8)\nTerminstatus: geschätzt – bitte vor der Planung pr
+ üfen\nBranchen: Energie & Solar\, Industrie & Fertigung\nWarum relevant: 
+ Wasserstofftechnik\, Elektrolyse und Brennstoffzellen für Industrie und E
+ nergie\nEmpfohlene Rolle: Besuch\nAnmeldung: Termin laut Messeverzeichnis 
+ – vor der Planung beim Veranstalter prüfen\nQuelle: https://www.eventse
+ ye.com/fairs/zst1_trade-shows_europe_biofuels-hydrogen.html\nRadar: https:
+ //fcypkszck7-web.github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_biofuels-hydrog
+ en.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hydrogen Technology Expo Europe 2027 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hydrogen Technology Expo Europe 2027 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:artibat-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271023
 SUMMARY:[C] ArtiBat 2027 (Termin geschätzt)
@@ -9993,7 +10682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:demo-night-nuernberg-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
 SUMMARY:[B] Startup Demo Night Nürnberg 2027 (Termin geschätzt)
@@ -10022,7 +10711,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saie-bari-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271024
 SUMMARY:[C] SAIE Bari 2027 (Termin geschätzt)
@@ -10053,7 +10742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oiw-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271029
 SUMMARY:[C] Oslo Innovation Week 2027 (Termin geschätzt)
@@ -10082,7 +10771,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:blechexpo-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271030
 SUMMARY:[B] Blechexpo / Schweisstec 2027
@@ -10111,7 +10800,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:off-grid-expo-conference-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:[C] OFF-GRID Expo + Conference 2027
@@ -10139,7 +10828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:groundbreakers-summit-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:[A] GROUNDBREAKERS Summit 2027
@@ -10169,7 +10858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gruendernacht-landshut-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:[B] Landshuter Gründernacht 2027 mit Landshuter Gründerpreis (Ter
@@ -10204,7 +10893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2b-demoday-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:[A] Startup meets Mittelstand: B2B-DemoDay 2027 (Termin geschätzt)
@@ -10237,7 +10926,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecomondo-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271106
 SUMMARY:[C] Ecomondo 2027 (Termin geschätzt)
@@ -10267,7 +10956,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:smart-city-expo-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271105
 SUMMARY:[C] Smart City Expo World Congress 2027 (Termin geschätzt)
@@ -10299,7 +10988,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:modular-build-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:[C] Modular Build
@@ -10328,7 +11017,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271112
 SUMMARY:[C] Web Summit 2027 (Termin geschätzt)
@@ -10357,7 +11046,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ssw-europe-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271119
 SUMMARY:[C] Stainless Steel World Europe 2027 (Termin geschätzt)
@@ -10388,7 +11077,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gruendungstag-deggendorf-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:[B] Deggendorfer Gründungstag mit Gründungspreis 2027 (Termin ges
@@ -10418,7 +11107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hochschulgruendertag-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:[B] Hochschulgründertag 2027 (Termin geschätzt)
@@ -10450,7 +11139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:made-expo-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271121
 SUMMARY:[C] MADE expo 2027 (Termin geschätzt)
@@ -10480,7 +11169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:slush-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271119
 SUMMARY:[B] Slush 2027 (Termin geschätzt)
@@ -10509,7 +11198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bim-world-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271125
 SUMMARY:[A] BIM World MUNICH 2027 (Termin geschätzt)
@@ -10539,7 +11228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sps-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271126
 SUMMARY:[B] SPS – Smart Production Solutions 2027
@@ -10571,7 +11260,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:startup-factory-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271128
 SUMMARY:[B] StartUP Factory Regensburg 2027 (Termin geschätzt)
@@ -10603,7 +11292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ultimate-demo-day-2027@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271210
 SUMMARY:[A] Ultimate Demo Day 2027 (Termin geschätzt)
@@ -10632,7 +11321,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:euroguss-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280118
 DTEND;VALUE=DATE:20280121
 SUMMARY:[B] EUROGUSS 2028 (Termin geschätzt)
@@ -10663,7 +11352,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:swissbau-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280118
 DTEND;VALUE=DATE:20280122
 SUMMARY:[B] Swissbau 2028
@@ -10695,7 +11384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:klimahouse-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280130
 SUMMARY:[B] Klimahouse 2028 (Termin geschätzt)
@@ -10724,7 +11413,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vsk-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280201
 DTEND;VALUE=DATE:20280205
 SUMMARY:[C] VSK 2028 (Termin geschätzt)
@@ -10754,8 +11443,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:nortec-2028@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20280208
+DTEND;VALUE=DATE:20280211
+SUMMARY:[C] NORTEC 2028 (Termin geschätzt)
+LOCATION:Hamburg Messe und Congress\, Hamburg\, Hamburg
+DESCRIPTION:Fachmesse · laut Messeverzeichnis\nPriorität C (Gesamtscore 2
+ \,2)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Metall & Oberflächen\, Industrie & Fertigung\nWarum relevant: Produktio
+ nstechnik und Metallbearbeitung in Norddeutschland\nEmpfohlene Rolle: Besu
+ ch\nAnmeldung: Termin laut Messeverzeichnis – vor der Planung beim Veran
+ stalter prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_
+ europe_machines-tools-tools.html\nRadar: https://fcypkszck7-web.github.io/
+ startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-
+ tools.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NORTEC 2028 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NORTEC 2028 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:aqua-therm-praha-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280229
 DTEND;VALUE=DATE:20280304
 SUMMARY:[B] Aqua-Therm Praha 2028 (Termin geschätzt)
@@ -10786,7 +11506,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wsed-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280301
 DTEND;VALUE=DATE:20280304
 SUMMARY:[B] World Sustainable Energy Days & Energiesparmesse Wels 2028 (Ter
@@ -10820,7 +11540,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:light-building-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280305
 DTEND;VALUE=DATE:20280311
 SUMMARY:[B] Light + Building 2028
@@ -10852,7 +11572,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dach-holz-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280307
 DTEND;VALUE=DATE:20280311
 SUMMARY:[A] DACH+HOLZ International 2028
@@ -10884,7 +11604,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:faf-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280307
 DTEND;VALUE=DATE:20280311
 SUMMARY:[B] FAF – Farbe\, Ausbau & Fassade 2028 (Termin geschätzt)
@@ -10915,7 +11635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:internationale-eisenwarenmesse-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280307
 DTEND;VALUE=DATE:20280311
 SUMMARY:[C] Internationale Eisenwarenmesse 2028
@@ -10943,7 +11663,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mce-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280307
 DTEND;VALUE=DATE:20280311
 SUMMARY:[C] MCE – Mostra Convegno Expocomfort 2028
@@ -10973,7 +11693,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zukunft-handwerk-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280308
 DTEND;VALUE=DATE:20280310
 SUMMARY:[A] ZUKUNFT HANDWERK 2028 (Termin geschätzt)
@@ -11003,7 +11723,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:esef-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280314
 DTEND;VALUE=DATE:20280318
 SUMMARY:[C] ESEF Maakindustrie 2028 (Termin geschätzt)
@@ -11034,7 +11754,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eurocoat-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280321
 DTEND;VALUE=DATE:20280324
 SUMMARY:[C] EUROCOAT 2028 (Termin geschätzt)
@@ -11065,7 +11785,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shk-essen-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280321
 DTEND;VALUE=DATE:20280325
 SUMMARY:[C] SHK Essen 2028
@@ -11093,7 +11813,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:holz-handwerk-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280328
 DTEND;VALUE=DATE:20280401
 SUMMARY:[C] HOLZ-HANDWERK 2028 (Termin geschätzt)
@@ -11123,7 +11843,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mach-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280403
 DTEND;VALUE=DATE:20280408
 SUMMARY:[C] MACH 2028 (Termin geschätzt)
@@ -11154,7 +11874,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tube-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280403
 DTEND;VALUE=DATE:20280408
 SUMMARY:[C] Tube
@@ -11184,7 +11904,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bauma-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280403
 DTEND;VALUE=DATE:20280410
 SUMMARY:[B] bauma 2028 mit Start-up Area
@@ -11213,8 +11933,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:wire-2028@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20280403
+DTEND;VALUE=DATE:20280408
+SUMMARY:[C] wire 2028 (Termin geschätzt)
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Nordrhein-Westfalen
+DESCRIPTION:Fachmesse · laut Messeverzeichnis\nPriorität C (Gesamtscore 2
+ \,2)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Metall & Oberflächen\, Industrie & Fertigung\nWarum relevant: Draht- un
+ d Kabelherstellung\, Verarbeitungsmaschinen\nEmpfohlene Rolle: Besuch\nAnm
+ eldung: Termin laut Messeverzeichnis – vor der Planung beim Veranstalter
+  prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_europe_
+ metal-working-industries.html\nRadar: https://fcypkszck7-web.github.io/sta
+ rtup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_metal-working-i
+ ndustries.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:wire 2028 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:wire 2028 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:digitalbau-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280424
 DTEND;VALUE=DATE:20280427
 SUMMARY:[B] digitalBAU 2028
@@ -11244,7 +11995,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ifh-intherm-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280425
 DTEND;VALUE=DATE:20280429
 SUMMARY:[B] IFH/Intherm 2028
@@ -11272,7 +12023,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:intertool-schweissen-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280425
 DTEND;VALUE=DATE:20280429
 SUMMARY:[B] Intertool und Schweissen 2028 (Termin geschätzt)
@@ -11303,7 +12054,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nordbygg-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280425
 DTEND;VALUE=DATE:20280429
 SUMMARY:[C] Nordbygg 2028 (Termin geschätzt)
@@ -11334,7 +12085,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:paintexpo-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280425
 DTEND;VALUE=DATE:20280429
 SUMMARY:[C] PaintExpo 2028
@@ -11362,8 +12113,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ceramitec-2028@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20280425
+DTEND;VALUE=DATE:20280428
+SUMMARY:[C] ceramitec 2028 (Termin geschätzt)
+LOCATION:Messe München\, München\, Bayern (Oberbayern)
+DESCRIPTION:Fachmesse · laut Messeverzeichnis\nPriorität C (Gesamtscore 2
+ \,4)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Material & Kreislauf\, Industrie & Fertigung\nWarum relevant: Maschinen\
+ , Verfahren und Rohstoffe für Keramik und Pulvermetallurgie\nEmpfohlene R
+ olle: Besuch\nAnmeldung: Termin laut Messeverzeichnis – vor der Planung 
+ beim Veranstalter prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_tr
+ ade-shows_europe_advanced-materials.html\nRadar: https://fcypkszck7-web.gi
+ thub.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_advanced-materi
+ als.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ceramitec 2028 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ceramitec 2028 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:optatec-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280509
 DTEND;VALUE=DATE:20280512
 SUMMARY:[C] Optatec 2028
@@ -11390,8 +12172,69 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:grindinghub-2028@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20280516
+DTEND;VALUE=DATE:20280520
+SUMMARY:[C] GrindingHub 2028 (Termin geschätzt)
+LOCATION:Messe Stuttgart\, Stuttgart\, Baden-Württemberg
+DESCRIPTION:Fachmesse · laut Messeverzeichnis\nPriorität C (Gesamtscore 2
+ \,4)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Metall & Oberflächen\, Industrie & Fertigung\nWarum relevant: Schleifte
+ chnik\, Automatisierung und Oberflächenbearbeitung\nEmpfohlene Rolle: Bes
+ uch\nAnmeldung: Termin laut Messeverzeichnis – vor der Planung beim Vera
+ nstalter prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows
+ _europe_machines-tools-tools.html\nRadar: https://fcypkszck7-web.github.io
+ /startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-
+ tools.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GrindingHub 2028 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GrindingHub 2028 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:powertage-2028@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20280516
+DTEND;VALUE=DATE:20280519
+SUMMARY:[C] Powertage 2028 (Termin geschätzt)
+LOCATION:Ferienmesse Zürich\, Zürich\, Schweiz (Zürich)
+DESCRIPTION:Fachmesse und Fachforum · laut Messeverzeichnis\nPriorität C 
+ (Gesamtscore 2\,0)\nTerminstatus: geschätzt – bitte vor der Planung pr
+ üfen\nBranchen: Energie & Solar\nWarum relevant: Treffpunkt der Schweizer
+  Strombranche\nEmpfohlene Rolle: Besuch\nAnmeldung: Termin laut Messeverze
+ ichnis – vor der Planung beim Veranstalter prüfen\nQuelle: https://www.
+ eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-renewable-energ
+ ies.html\nRadar: https://fcypkszck7-web.github.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-
+ renewable-energies.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Powertage 2028 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Powertage 2028 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ila-berlin-2028@startup-radar
-DTSTAMP:20261130T060513Z
+DTSTAMP:20261201T055323Z
 DTSTART;VALUE=DATE:20280517
 DTEND;VALUE=DATE:20280522
 SUMMARY:[C] ILA Berlin 2028
@@ -11416,6 +12259,37 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:ILA Berlin 2028 in 7 Tagen
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ifat-2028@startup-radar
+DTSTAMP:20261201T055323Z
+DTSTART;VALUE=DATE:20280529
+DTEND;VALUE=DATE:20280602
+SUMMARY:[B] IFAT 2028 (Termin geschätzt)
+LOCATION:Messe München\, München\, Bayern (Oberbayern)
+DESCRIPTION:Fachmesse · laut Messeverzeichnis\nPriorität B (Gesamtscore 3
+ \,2)\nTerminstatus: geschätzt – bitte vor der Planung prüfen\nBranchen
+ : Material & Kreislauf\, Bau & Immobilien\nWarum relevant: Umwelttechnik: 
+ Wasser\, Abwasser\, Abfall- und Rohstoffwirtschaft\nEmpfohlene Rolle: Besu
+ ch\nAnmeldung: Termin laut Messeverzeichnis – vor der Planung beim Veran
+ stalter prüfen\nQuelle: https://www.eventseye.com/fairs/zst1_trade-shows_
+ europe_waste-management-recycling.html\nRadar: https://fcypkszck7-web.gith
+ ub.io/startup-radar/
+URL:https://www.eventseye.com/fairs/zst1_trade-shows_europe_waste-managemen
+ t-recycling.html
+CATEGORIES:Messe
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IFAT 2028 in 30 Tagen
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IFAT 2028 in 7 Tagen
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

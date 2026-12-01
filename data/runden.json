@@ -771,6 +771,29 @@
   "geprueft": "2026-10-28"
  },
  {
+  "id": "vrey-seed-2026",
+  "datum": "2026-04-23",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "VREY",
+  "startup_id": "vrey",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "Mieterstrom / Photovoltaik auf Mehrfamilienhäusern",
+  "betrag": "3,3 Mio. €",
+  "betrag_mio_eur": 3.3,
+  "lead": [
+   "Rubio Impact Ventures"
+  ],
+  "investoren": [
+   "Rubio Impact Ventures",
+   "High-Tech Gründerfonds"
+  ],
+  "kurz": "Seed-Runde zum Ausbau von Solarstrom-Lösungen für Mehrfamilienhäuser.",
+  "quelle": "https://tech.eu/2026/04/23/berlin-based-vrey-raises-eur33m-to-unlock-shared-roof-solar/",
+  "geprueft": "2026-12-01"
+ },
+ {
   "id": "conxai-2026",
   "datum": "2026-04-14",
   "art": "Finanzierungsrunde",
@@ -826,6 +849,24 @@
   "geprueft": "2026-11-02"
  },
  {
+  "id": "photoncycle-series-a-2026",
+  "datum": "2026-03-04",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Photoncycle",
+  "startup_id": null,
+  "sitz": "Norwegen",
+  "land": "NO",
+  "thema": "Saisonale Energiespeicherung",
+  "betrag": "15 Mio. €",
+  "betrag_mio_eur": 15.0,
+  "lead": [],
+  "investoren": [],
+  "kurz": "Series A für ein Speichersystem, das Solarstrom saisonal in festem Wasserstoff speichert.",
+  "quelle": "https://tech.eu/2026/03/04/photoncycle-raises-eur15m-to-scale-seasonal-energy-storage-in-europe/",
+  "geprueft": "2026-12-01"
+ },
+ {
   "id": "nuuenergy-seed-2026",
   "datum": "2026-02-17",
   "art": "Finanzierungsrunde",
@@ -879,6 +920,24 @@
   "geprueft": "2026-11-09"
  },
  {
+  "id": "carbonaide-2026",
+  "datum": "2026-01-28",
+  "art": "Finanzierungsrunde",
+  "runde": "Finanzierungsrunde",
+  "unternehmen": "Carbonaide",
+  "startup_id": null,
+  "sitz": "Finnland",
+  "land": "FI",
+  "thema": "CO2-Härtung von Beton",
+  "betrag": "3,7 Mio. €",
+  "betrag_mio_eur": 3.7,
+  "lead": [],
+  "investoren": [],
+  "kurz": "Kapital zur Vermarktung eines Verfahrens, das CO2 dauerhaft in Betonfertigteilen bindet.",
+  "quelle": "https://tech.eu/2026/01/28/carbonaide-raises-eur37m-to-commercialise-co2-curing-and-permanent-carbon-storage-in-concrete/",
+  "geprueft": "2026-12-01"
+ },
+ {
   "id": "robco-c-2026",
   "datum": "2026-01",
   "art": "Finanzierungsrunde",
@@ -899,6 +958,26 @@
   "quelle": "https://www.startbase.de/news/robco-sammelt-100-millionen-us-dollar-fuer-den-ausbau-autonomer-industrierobotik-ein/",
   "lead": [],
   "geprueft": "2026-10-28"
+ },
+ {
+  "id": "zentio-pre-seed-2025",
+  "datum": "2025-12-11",
+  "art": "Finanzierungsrunde",
+  "runde": "Pre-Seed",
+  "unternehmen": "Zentio",
+  "startup_id": "zentio",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "KI-Produktionsplanung",
+  "betrag": "1,4 Mio. €",
+  "betrag_mio_eur": 1.4,
+  "lead": [],
+  "investoren": [
+   "High-Tech Gründerfonds"
+  ],
+  "kurz": "Startkapital für KI-gestützte Produktionsplanung in der Fertigung.",
+  "quelle": "https://tech.eu/2025/12/11/zentio-raises-eur14m-for-ai-native-production-planning/",
+  "geprueft": "2026-12-01"
  },
  {
   "id": "digicust-2025",

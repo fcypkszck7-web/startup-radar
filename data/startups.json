@@ -1233,6 +1233,52 @@
   ]
  },
  {
+  "id": "vrey",
+  "name": "VREY",
+  "sitz": "Berlin",
+  "region": "Deutschland",
+  "land": "DE",
+  "gruendung": "",
+  "loesung": "Messtechnik und Abrechnungssoftware, die Mieterstrom aus Photovoltaik auf Mehrfamilienhäusern einfach umsetzbar macht.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "Seed 3,3 Mio. € (2026)",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 3,
+  "aufwand": 2,
+  "website": "",
+  "investoren_weitere": [],
+  "quelle": "https://tech.eu/2026/04/23/berlin-based-vrey-raises-eur33m-to-unlock-shared-roof-solar/",
+  "geprueft": "2026-12-01",
+  "branchen": [
+   "Energie & Solar",
+   "Gebäudetechnik",
+   "Software, KI & Daten"
+  ],
+  "herkunft": "recherche:monat",
+  "geo": [
+   52.52,
+   13.405
+  ],
+  "prioritaet": "B",
+  "quickwin": false,
+  "fokus": true,
+  "investoren_alle": [
+   "Rubio Impact Ventures",
+   "High-Tech Gründerfonds"
+  ],
+  "runden_ids": [
+   "vrey-seed-2026"
+  ],
+  "letzte_runde": {
+   "datum": "2026-04-23",
+   "runde": "Seed",
+   "betrag": "3,3 Mio. €"
+  }
+ },
+ {
   "id": "mycistern",
   "name": "myCistern",
   "sitz": "Landshut",
@@ -2587,6 +2633,43 @@
   "letzte_runde": null
  },
  {
+  "id": "heizma",
+  "name": "HEIZMA",
+  "sitz": "Wien",
+  "region": "Europa",
+  "land": "AT",
+  "gruendung": "",
+  "loesung": "Komplettanbieter für Wärmepumpen im Eigenheim – von Planung über Förderung bis Installation.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 2,
+  "aufwand": 3,
+  "website": "",
+  "investoren_weitere": [],
+  "quelle": "https://www.trendingtopics.eu/wiener-energytech-heizma-peilt-23-mio-euro-umsatz-fuer-2026-an/",
+  "geprueft": "2026-12-01",
+  "branchen": [
+   "Gebäudetechnik",
+   "Energie & Solar",
+   "Handwerk"
+  ],
+  "herkunft": "recherche:monat",
+  "geo": [
+   48.2082,
+   16.3738
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
   "id": "kalz",
   "name": "Kalz",
   "sitz": "Berlin",
@@ -3202,6 +3285,42 @@
   ]
  },
  {
+  "id": "hivemq",
+  "name": "HiveMQ",
+  "sitz": "Landshut",
+  "region": "Ostbayern",
+  "land": "DE",
+  "gruendung": "",
+  "loesung": "Plattform für industrielle Datenkommunikation per MQTT, die Maschinen, Anlagen und IT-Systeme in Echtzeit verbindet.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 2,
+  "aufwand": 4,
+  "website": "https://www.hivemq.com/",
+  "investoren_weitere": [],
+  "quelle": "https://implisense.com/en/companies/hivemq-gmbh-landshut-DECOUP067P60",
+  "geprueft": "2026-12-01",
+  "branchen": [
+   "Software, KI & Daten",
+   "Industrie & Fertigung"
+  ],
+  "herkunft": "recherche:monat",
+  "geo": [
+   48.537,
+   12.1522
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
   "id": "ark-capture-solutions",
   "name": "ARK Capture Solutions",
   "sitz": "Louvain-la-Neuve",
@@ -3406,6 +3525,42 @@
   "letzte_runde": null
  },
  {
+  "id": "greenlyte",
+  "name": "Greenlyte Carbon Technologies",
+  "sitz": "Essen",
+  "region": "Deutschland",
+  "land": "DE",
+  "gruendung": "",
+  "loesung": "Verfahren, das CO2 aus der Luft bindet und daraus zusammen mit Wasserstoff Grundstoffe für synthetische Kraftstoffe gewinnt.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "Pre-Series A über 10,5 Mio. € (laut Startbase)",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 2,
+  "website": "https://www.greenlyte.tech/",
+  "investoren_weitere": [],
+  "quelle": "https://www.nrwglobalbusiness.com/press/detail/essen-based-startup-greenlyte-sucks-co2-out-of-the-air",
+  "geprueft": "2026-12-01",
+  "branchen": [
+   "Energie & Solar",
+   "Material & Kreislauf"
+  ],
+  "herkunft": "recherche:monat",
+  "geo": [
+   51.4308,
+   7.0055
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
   "id": "monco-ai",
   "name": "Monco.ai",
   "sitz": "München",
@@ -3441,6 +3596,86 @@
   "investoren_alle": [],
   "runden_ids": [],
   "letzte_runde": null
+ },
+ {
+  "id": "sonocrete",
+  "name": "Sonocrete",
+  "sitz": "Cottbus",
+  "region": "Deutschland",
+  "land": "DE",
+  "gruendung": "",
+  "loesung": "Ultraschalltechnik für die Betonherstellung, die Frühfestigkeit erhöht und Zement einspart.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 2,
+  "website": "https://www.sonocrete.com/",
+  "investoren_weitere": [],
+  "quelle": "https://www.tagesspiegel.de/berlin/berliner-wirtschaft/innovationspreis-gewinner-sonocrete-nachhaltigerer-beton-aus-cottbus-10755703.html",
+  "geprueft": "2026-12-01",
+  "branchen": [
+   "Bau & Immobilien",
+   "Material & Kreislauf"
+  ],
+  "herkunft": "recherche:monat",
+  "geo": [
+   51.7563,
+   14.3329
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
+  "id": "zentio",
+  "name": "Zentio",
+  "sitz": "Berlin",
+  "region": "Deutschland",
+  "land": "DE",
+  "gruendung": "",
+  "loesung": "KI-native Software für die Produktionsplanung in Fertigungsbetrieben.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "Pre-Seed 1,4 Mio. € (2025)",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 2,
+  "website": "",
+  "investoren_weitere": [],
+  "quelle": "https://www.startbase.de/organization/zentio/",
+  "geprueft": "2026-12-01",
+  "branchen": [
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "herkunft": "recherche:monat",
+  "geo": [
+   52.52,
+   13.405
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [
+   "High-Tech Gründerfonds"
+  ],
+  "runden_ids": [
+   "zentio-pre-seed-2025"
+  ],
+  "letzte_runde": {
+   "datum": "2025-12-11",
+   "runde": "Pre-Seed",
+   "betrag": "1,4 Mio. €"
+  }
  },
  {
   "id": "abnoba",
@@ -4761,6 +4996,42 @@
   "geo": [
    47.3769,
    8.5417
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
+  "id": "vernaio",
+  "name": "Vernaio",
+  "sitz": "München",
+  "region": "Bayern",
+  "land": "DE",
+  "gruendung": "",
+  "loesung": "KI-Software zur Echtzeit-Optimierung von Produktionsprozessen in der Prozess- und Fertigungsindustrie.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "https://www.vernaio.com/",
+  "investoren_weitere": [],
+  "quelle": "https://implisense.com/en/companies/vernaio-gmbh-muenchen-DEVQQVKNOM11",
+  "geprueft": "2026-12-01",
+  "branchen": [
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "herkunft": "recherche:monat",
+  "geo": [
+   48.1374,
+   11.5755
   ],
   "prioritaet": "C",
   "quickwin": false,
