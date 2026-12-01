@@ -77,8 +77,12 @@
    "art": "events",
    "region": "Ostbayern",
    "typ": "Hochschule",
-   "url": "https://www.th-deg.de/veranstaltungen",
-   "folge": "/veranstaltungen/[a-z0-9-]{8,}"
+   "url": "https://www.th-deg.de/de/unternehmen/veranstaltungen",
+   "folge": "/de/veranstaltung\\?id=\\d+",
+   "weitere_urls": [
+    "https://www.th-deg.de/de/forschung/veranstaltungen"
+   ],
+   "notiz": "URL 12/2026 auf Unternehmens-/Forschungsveranstaltungen umgestellt (bisher 0 Treffer)"
   },
   {
    "id": "oth-aw",
@@ -112,8 +116,9 @@
    "art": "events",
    "region": "Ostbayern",
    "typ": "Gründerzentrum",
-   "url": "https://www.link-landshut.de/",
-   "rendern": true
+   "url": "https://link-landshut.de/events/",
+   "rendern": true,
+   "notiz": "URL 12/2026 auf Eventseite umgestellt"
   },
   {
    "id": "gzdn",
@@ -158,7 +163,10 @@
    "art": "events",
    "region": "Ostbayern",
    "typ": "Verband",
-   "url": "https://www.energieagentur-regensburg.de/veranstaltungen/"
+   "url": "https://www.energieagentur-regensburg.de/veranstaltungen/",
+   "weitere_urls": [
+    "https://www.energieagentur-regensburg.de/news-veranstaltungen"
+   ]
   },
   {
    "id": "regensburg-wirtschaft",
@@ -254,7 +262,10 @@
    "region": "Bayern",
    "typ": "Kammer",
    "url": "https://www.bayika.de/de/veranstaltungen/",
-   "folge": "/veranstaltungen/[a-z0-9-]{6,}"
+   "folge": "/veranstaltungen/[a-z0-9-]{6,}",
+   "weitere_urls": [
+    "https://www.bayika.de/de/beratung-und-service/veranstaltungen/"
+   ]
   },
   {
    "id": "ihk-muenchen",
@@ -272,7 +283,10 @@
    "region": "Bayern",
    "typ": "Kammer",
    "url": "https://www.ihk-nuernberg.de/ihk-themen/internationale-wirtschaft/veranstaltungen-international",
-   "rendern": true
+   "rendern": true,
+   "weitere_urls": [
+    "https://www.ihk-nuernberg.de/ihk-themen/umwelt-ressourcen-oekologische-nachhaltigkeit/uebersicht-aller-veranstaltungen-innovation-umwelt-digitalisierung"
+   ]
   },
   {
    "id": "ihk-schwaben",
@@ -393,7 +407,11 @@
    "art": "events",
    "region": "Deutschland",
    "typ": "Verband",
-   "url": "https://www.solarwirtschaft.de/veranstaltungen/"
+   "url": "https://www.solarwirtschaft.de/veranstaltungen/",
+   "weitere_urls": [
+    "https://www.solarwirtschaft.de/veranstaltungen/branchentermine/",
+    "https://www.solarwirtschaft.de/veranstaltungen/verbandstermine/"
+   ]
   },
   {
    "id": "zvdh",
@@ -429,7 +447,10 @@
    "art": "events",
    "region": "Deutschland",
    "typ": "Verband",
-   "url": "https://www.bitkom.org/Events"
+   "url": "https://www.bitkom.org/Events",
+   "weitere_urls": [
+    "https://www.bitkom.org/events"
+   ]
   },
   {
    "id": "bauindustrie-de",
@@ -464,7 +485,7 @@
    "region": "Deutschland",
    "typ": "Verband",
    "url": "https://www.buildingsmart.de/bim-knowhow/buildingsmart-veranstaltungen",
-   "folge": "/termine/"
+   "folge": "/termine?/"
   },
   {
    "id": "planen-bauen-40",
@@ -714,7 +735,10 @@
    "region": "Österreich",
    "typ": "Plattform",
    "url": "https://austrianstartups.com/events",
-   "rendern": true
+   "rendern": true,
+   "weitere_urls": [
+    "https://austrianstartups.com/page/startup-agenda"
+   ]
   },
   {
    "id": "wirtschaftsagentur-wien",
@@ -741,7 +765,7 @@
    "art": "events",
    "region": "Österreich",
    "typ": "Gründerzentrum",
-   "url": "https://www.startup-salzburg.at/events/",
+   "url": "https://www.startup-salzburg.at/termine/",
    "rendern": true
   },
   {
@@ -1058,7 +1082,10 @@
    "typ": "Medien",
    "url": "https://www.gruenderkueche.de/news/events/",
    "modus": "zeilen",
-   "folge": "/news/events/termin-highlights"
+   "folge": "/news/events/termin-highlights",
+   "weitere_urls": [
+    "https://www.gruenderkueche.de/startup-und-gruender-events/"
+   ]
   },
   {
    "id": "fuer-gruender-events",
@@ -1080,7 +1107,10 @@
    "branchen": [
     "Energie & Solar"
    ],
-   "folge": "/webinare/[a-z0-9-]{8,}"
+   "folge": "/webinare/[a-z0-9-]{8,}",
+   "weitere_urls": [
+    "https://www.pv-magazine.de/events/"
+   ]
   },
   {
    "id": "gentner-events",
@@ -2084,6 +2114,34 @@
     "https://www.gradyent.ai/"
    ],
    "notiz": "Europa-Erweiterung: Websites aus Ranglisten; Sitz wird aus dem Impressum gelesen, vor Aufnahme prüfen, ob Website und Start-up zusammenpassen"
+  },
+  {
+   "id": "baunetzwissen-veranstaltungen",
+   "name": "BauNetz Wissen – Veranstaltungen (Holz, Dach, Solar, Fassade)",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Medien",
+   "url": "https://www.baunetzwissen.de/holz/tipps/veranstaltungen",
+   "weitere_urls": [
+    "https://www.baunetzwissen.de/dach/tipps/veranstaltungen",
+    "https://www.baunetzwissen.de/solar/tipps/veranstaltungen",
+    "https://www.baunetzwissen.de/fassade/tipps/veranstaltungen",
+    "https://www.baunetzwissen.de/nachhaltig-bauen/tipps/veranstaltungen"
+   ],
+   "folge": "/tipps/veranstaltungen/[a-z0-9-]+-\\d{6,}",
+   "notiz": "neu 12/2026: Fachveranstaltungen Bau/Holz/Dach/Solar"
+  },
+  {
+   "id": "carmen-ev",
+   "name": "C.A.R.M.E.N. e.V. – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Energieagentur",
+   "url": "https://www.carmen-ev.de/veranstaltungen/",
+   "weitere_urls": [
+    "https://carmen-ev.de/tag/workshop"
+   ],
+   "notiz": "neu 12/2026: Pflichtquelle C.A.R.M.E.N. (Straubing)"
   }
  ]
 }
