@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-01",
+ "abgerufen": "2026-12-03",
  "koepfe": [
   "Top Beiträge",
-  "Der erste Computer der Welt entstand 1941 in Kreuzberg, 1943 lag er in Trümmern",
-  "Alte Liebe: Warum Cuxhavens Wahrzeichen 1,10 m in die Höhe wächst",
-  "Millionen statt Tausende Bauteile: Europas Quantenindustrie will in Serie",
-  "Schlechte Führung: So treiben Chefs Firmen in Skandale wie Dieselgate",
-  "Ford stoppt Autobau in Deutschland – trotz 2 Mrd. $ Investition in Köln",
+  "Warum ausgerechnet Deutschlands innovativste Regionen Ingenieurjobs verlieren",
+  "Zurück durch den Suezkanal: Was das Ende des 6000-km-Umwegs für Europa bedeutet",
+  "7 Mrd. € Gewinn und 9000 Stellen weniger: Wie viel Porsche bleibt übrig?",
+  "Patentstreit: Münchner Forscher schleifen Mikrochips ab, um Plagiate aufzuspüren",
+  "Energydrink-Zutat macht Solarzellen fünfmal langlebiger",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
-  "Der erste Computer der Welt entstand 1941 in Kreuzberg, 1943 lag er in Trümmern",
-  "Alte Liebe: Warum Cuxhavens Wahrzeichen 1,10 m in die Höhe wächst",
-  "Millionen statt Tausende Bauteile: Europas Quantenindustrie will in Serie",
-  "Schlechte Führung: So treiben Chefs Firmen in Skandale wie Dieselgate",
+  "Warum ausgerechnet Deutschlands innovativste Regionen Ingenieurjobs verlieren",
+  "Zurück durch den Suezkanal: Was das Ende des 6000-km-Umwegs für Europa bedeutet",
+  "7 Mrd. € Gewinn und 9000 Stellen weniger: Wie viel Porsche bleibt übrig?",
+  "Patentstreit: Münchner Forscher schleifen Mikrochips ab, um Plagiate aufzuspüren",
   "Firmenprofile",
   "Inhalte merken"
  ],
@@ -54,43 +54,23 @@
    "extern": false
   },
   {
-   "text": "IT und Telekommunikation",
-   "url": "https://www.ingenieur.de/it-und-telekommunikation/",
+   "text": "Arbeitsalltag",
+   "url": "https://www.ingenieur.de/karriere/arbeitsalltag/",
    "extern": false
   },
   {
-   "text": "Der erste Computer der Welt entstand 1941 in Kreuzberg, 1943 lag er in Trümmern",
-   "url": "https://www.ingenieur.de/der-erste-computer-der-welt-entstand-1941-in-kreuzberg-1943-lag-er-in-trummern-3c281bcf-a0d8-4c83-91cd-76b9267217d2/",
+   "text": "Warum ausgerechnet Deutschlands innovativste Regionen Ingenieurjobs verlieren",
+   "url": "https://www.ingenieur.de/warum-ausgerechnet-deutschlands-innovativste-regionen-ingenieurjobs-verlieren-70407fcc-1cb7-484c-8876-592581e17573/",
    "extern": false
   },
   {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
+   "text": "Transportlogistik",
+   "url": "https://www.ingenieur.de/transportlogistik/",
    "extern": false
   },
   {
-   "text": "Alte Liebe: Warum Cuxhavens Wahrzeichen 1,10 m in die Höhe wächst",
-   "url": "https://www.ingenieur.de/alte-liebe-warum-cuxhavens-wahrzeichen-110-m-in-die-hohe-wachst-dee553c6-f05a-4b7c-9e1c-4e7a2a53f958/",
-   "extern": false
-  },
-  {
-   "text": "Elektronik",
-   "url": "https://www.ingenieur.de/elektronik/",
-   "extern": false
-  },
-  {
-   "text": "Millionen statt Tausende Bauteile: Europas Quantenindustrie will in Serie",
-   "url": "https://www.ingenieur.de/1-mio-komponenten-pro-jahr-europas-quantenindustrie-will-in-serie-gehen-fce0b0a5-6655-4ba0-a386-eb5c4439fc97/",
-   "extern": false
-  },
-  {
-   "text": "Führung",
-   "url": "https://www.ingenieur.de/karriere/fuehrung/",
-   "extern": false
-  },
-  {
-   "text": "Schlechte Führung: So treiben Chefs Firmen in Skandale wie Dieselgate",
-   "url": "https://www.ingenieur.de/schlechte-fuhrung-so-treiben-chefs-firmen-in-skandale-wie-dieselgate-49a494d1-7786-40a1-94c1-5383765864f7/",
+   "text": "Zurück durch den Suezkanal: Was das Ende des 6000-km-Umwegs für Europa bedeutet",
+   "url": "https://www.ingenieur.de/zuruck-durch-den-suezkanal-was-das-ende-des-6000-km-umwegs-fur-europa-bedeutet-ac4fe417-116d-4a1d-9ce4-983086f500f0/",
    "extern": false
   },
   {
@@ -99,8 +79,28 @@
    "extern": false
   },
   {
-   "text": "Ford stoppt Autobau in Deutschland – trotz 2 Mrd. $ Investition in Köln",
-   "url": "https://www.ingenieur.de/ford-stoppt-autobau-in-deutschland-aus-fur-standort-koln-trotz-2-mrd-investition-7ba5cc95-4c21-4525-9224-99cd0c5bdace/",
+   "text": "7 Mrd. € Gewinn und 9000 Stellen weniger: Wie viel Porsche bleibt übrig?",
+   "url": "https://www.ingenieur.de/7-mrd-gewinn-und-9000-stellen-weniger-wie-viel-porsche-bleibt-ubrig-a1ecf1ab-fca6-48ae-acbf-7ad3c93cbf4e/",
+   "extern": false
+  },
+  {
+   "text": "Elektronik",
+   "url": "https://www.ingenieur.de/elektronik/",
+   "extern": false
+  },
+  {
+   "text": "Patentstreit: Münchner Forscher schleifen Mikrochips ab, um Plagiate aufzuspüren",
+   "url": "https://www.ingenieur.de/patentstreit-munchner-forscher-schleifen-mikrochips-ab-um-plagiate-aufzuspuren-ab1aef74-4a21-46c8-99fd-d8004c23f92b/",
+   "extern": false
+  },
+  {
+   "text": "Erneuerbare Energien",
+   "url": "https://www.ingenieur.de/erneuerbare-energien/",
+   "extern": false
+  },
+  {
+   "text": "Energydrink-Zutat macht Solarzellen fünfmal langlebiger",
+   "url": "https://www.ingenieur.de/energydrink-zutat-lasst-solarzellen-funfmal-langer-durchhalten-562706c4-b054-4c82-af93-ac9ffb5ca35c/",
    "extern": false
   },
   {
@@ -189,86 +189,6 @@
    "extern": true
   },
   {
-   "text": "mehr zu Qualitätsingenieur Fertigungs- und Prozessqualität (m/w/d) bei Menlo Systems GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/qualitaetsingenieur-fertigungs-und-prozessqualitaet-m-w-d-064520163?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Entwicklungsingenieur Kunststoff (m/w/d) bei ULTRA REFLEX GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/entwicklungsingenieur-kunststoff-m-w-d-064520391?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Elektroingenieurin elektrische Energietechnik und Infrastruktur als Projektleiterin (m/w/d) bei HAMBURG WASSER (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/elektroingenieurin-elektrische-energietechnik-und-infrastruktur-als-projektleiterin-m-w-d-064521611?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Ingenieurin oder Ingenieur konstruktiver Ingenieurbau (w/m/d) bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/ingenieurin-oder-ingenieur-konstruktiver-ingenieurbau-w-m-d-064585064?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Entwickler Mechanik / Konstruktion (m/w/d) bei ai6 SOLUTIONS GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/entwickler-mechanik-konstruktion-m-w-d-064585115?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Entwicklungsingenieur (m/w/d) Kältetechnik bei LAUDA DR. R. WOBSER GMBH & CO. KG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/entwicklungsingenieur-m-w-d-kaeltetechnik-064597688?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Projektingenieur Steuerungstechnik (m/w/d) bei Dr. Otto Suwelack Nachf. GmbH & Co. KG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektingenieur-steuerungstechnik-m-w-d-064601796?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Service Projektingenieur Inhouse (m/w/d) bei Schleifring GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/service-projektingenieur-inhouse-m-w-d-064601942?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Innovation Manager Produktentwicklung (m/w/d) &#8211; Maschinenbau / Werkstofftechnik bei Poppe + Potthoff Präzisionsstahlrohre GmbH (öffnet in neuem Fe",
-   "url": "https://jobs.ingenieur.de/job/innovation-manager-produktentwicklung-m-w-d-maschinenbau-werkstofftechnik-064601941?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Cost Engineer (w/m/d) bei WITTENSTEIN cyber motor GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/cost-engineer-w-m-d-064685998?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Professorin | Professor oder Nachwuchsprofessorin | Nachwuchsprofessor (m/w/d) für das Lehrgebiet &#8222;Hochfrequenztechnik und elektronische Schaltung",
-   "url": "https://jobs.ingenieur.de/job/professorin-professor-oder-nachwuchsprofessorin-nachwuchsprofessor-m-w-d-fuer-das-lehrgebiet-hochfrequenztechnik-und-elektronische-schaltungen-064278693?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Projektingenieur EMSR / Energietechnik (m/w/d) bei Stadtwerke Esslingen am Neckar GmbH & Co. KG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektingenieur-emsr-energietechnik-m-w-d-064438125?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Technischer Leiter (m/w/d) Kunststofftechnik bei MEWA Textil-Service SE & CO. Management OHG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/technischer-leiter-m-w-d-kunststofftechnik-064450462?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Bauingenieur (w/m/d) Planfeststellung bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/bauingenieur-w-m-d-planfeststellung-064451355?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Bauingenieur (w/m/d) für die Planung von Ingenieurbauwerken bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/bauingenieur-w-m-d-fuer-die-planung-von-ingenieurbauwerken-064451356?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Teamleitung Technisches Immobilienmanagement / Betreiberverantwortung (m/w/d) bei STADT UND LAND Wohnbauten-Gesellschaft mbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/teamleitung-technisches-immobilienmanagement-betreiberverantwortung-m-w-d-064451408?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
    "text": "mehr zu Projektingenieur Netzanschluss und Energieinfrastruktur (m/w/d) bei nvb (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/projektingenieur-netzanschluss-und-energieinfrastruktur-m-w-d-064535070?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
@@ -284,8 +204,88 @@
    "extern": true
   },
   {
+   "text": "mehr zu Servicetechniker / Inbetriebnehmer (m/w/d) bei Kreyenborg GmbH & Co. KG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/servicetechniker-inbetriebnehmer-m-w-d-064539619?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
    "text": "mehr zu Bauingenieurin / Bauingenieur (w/m/d) für den Bereich Straßenbau bei Landesbetrieb Straßenbau und Verkehr Schleswig-Holstein (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/bauingenieurin-bauingenieur-w-m-d-fuer-den-bereich-strassenbau-064601882?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Leitung für das Amt Städte- und Hochbau (m/w/d) bei Gemeinde Heddesheim (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/leitung-fuer-das-amt-staedte-und-hochbau-m-w-d-064614362?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Verstärkung für technische Projekte im Bereich Engineering und IT (m/w/d) bei RHEINMETALL AG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/verstaerkung-fuer-technische-projekte-im-bereich-engineering-und-it-m-w-d-064616049?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Bauprojektleiter (m/w/d) bei Allbau Managementgesellschaft mbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/bauprojektleiter-m-w-d-064614389?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Forschungsingenieur im Vessel LAB (m/w/d) bei TKMS GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/forschungsingenieur-im-vessel-lab-m-w-d-064584433?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Senior Systems Engineer &#8211; Aesthetic Filler &#038; Combination Products (all genders) bei AbbVie Deutschland GmbH & Co. KG (öffnet in neuem Fenster",
+   "url": "https://jobs.ingenieur.de/job/senior-systems-engineer-aesthetic-filler-combination-products-all-genders-064620111?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Elektrotechniker im Bereich Leittechnik (m/w/d) bei TenneT (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/elektrotechniker-im-bereich-leittechnik-m-w-d-064805093?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektingenieur intelligente Energiemanagementsysteme und Smart Home (m/w/d) bei Honda (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektingenieur-intelligente-energiemanagementsysteme-und-smart-home-m-w-d-064556657?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Ingenieur/-in für den Ausbau des Hildesheimer Binnenwasserhafens (m/w/d) bei Stadt Hildesheim Der Oberbürgermeister (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/ingenieur-in-fuer-den-ausbau-des-hildesheimer-binnenwasserhafens-m-w-d-064556806?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Abteilungsleiter Planung (m/w/d) Reihenhäuser bei weisenburger bau GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/abteilungsleiter-planung-m-w-d-reihenhaeuser-064621286?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Leitung Anwendungstechnik Flammschutz / Textil (m/w/d) bei THOR GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/leitung-anwendungstechnik-flammschutz-textil-m-w-d-064724290?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Sachverständiger (m/w/d) Elektrotechnik bei TÜV Technische Überwachung Hessen GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/sachverstaendiger-m-w-d-elektrotechnik-064632059?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Fachleitung Städtische Grünflächen und Friedhöfe (w/m/d) bei Wirtschaftsbetrieb Hagen AöR (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/fachleitung-staedtische-gruenflaechen-und-friedhoefe-w-m-d-064725836?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleitung Strategische Bauprojekte/Großprojekte (m/w/d) bei Hamburg Wasser (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleitung-strategische-bauprojekte-grossprojekte-m-w-d-064726275?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu HSE Business Partner 2GW (m/w/d) bei TenneT (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/hse-business-partner-2gw-m-w-d-064816298?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Ingenieur (m/w/d) Betrieb, Schwerpunkt Betreuung der Autobahnmeistereien bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/ingenieur-m-w-d-betrieb-schwerpunkt-betreuung-der-autobahnmeistereien-064731797?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -309,23 +309,33 @@
    "extern": false
   },
   {
-   "text": "IT und Telekommunikation",
-   "url": "https://www.ingenieur.de/it-und-telekommunikation/",
+   "text": "Arbeitsalltag",
+   "url": "https://www.ingenieur.de/karriere/arbeitsalltag/",
    "extern": false
   },
   {
-   "text": "Der erste Computer der Welt entstand 1941 in Kreuzberg, 1943 lag er in Trümmern",
-   "url": "https://www.ingenieur.de/der-erste-computer-der-welt-entstand-1941-in-kreuzberg-1943-lag-er-in-trummern-3c281bcf-a0d8-4c83-91cd-76b9267217d2/",
+   "text": "Warum ausgerechnet Deutschlands innovativste Regionen Ingenieurjobs verlieren",
+   "url": "https://www.ingenieur.de/warum-ausgerechnet-deutschlands-innovativste-regionen-ingenieurjobs-verlieren-70407fcc-1cb7-484c-8876-592581e17573/",
    "extern": false
   },
   {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
+   "text": "Transportlogistik",
+   "url": "https://www.ingenieur.de/transportlogistik/",
    "extern": false
   },
   {
-   "text": "Alte Liebe: Warum Cuxhavens Wahrzeichen 1,10 m in die Höhe wächst",
-   "url": "https://www.ingenieur.de/alte-liebe-warum-cuxhavens-wahrzeichen-110-m-in-die-hohe-wachst-dee553c6-f05a-4b7c-9e1c-4e7a2a53f958/",
+   "text": "Zurück durch den Suezkanal: Was das Ende des 6000-km-Umwegs für Europa bedeutet",
+   "url": "https://www.ingenieur.de/zuruck-durch-den-suezkanal-was-das-ende-des-6000-km-umwegs-fur-europa-bedeutet-ac4fe417-116d-4a1d-9ce4-983086f500f0/",
+   "extern": false
+  },
+  {
+   "text": "Automotive",
+   "url": "https://www.ingenieur.de/automotive/",
+   "extern": false
+  },
+  {
+   "text": "7 Mrd. € Gewinn und 9000 Stellen weniger: Wie viel Porsche bleibt übrig?",
+   "url": "https://www.ingenieur.de/7-mrd-gewinn-und-9000-stellen-weniger-wie-viel-porsche-bleibt-ubrig-a1ecf1ab-fca6-48ae-acbf-7ad3c93cbf4e/",
    "extern": false
   },
   {
@@ -334,18 +344,8 @@
    "extern": false
   },
   {
-   "text": "Millionen statt Tausende Bauteile: Europas Quantenindustrie will in Serie",
-   "url": "https://www.ingenieur.de/1-mio-komponenten-pro-jahr-europas-quantenindustrie-will-in-serie-gehen-fce0b0a5-6655-4ba0-a386-eb5c4439fc97/",
-   "extern": false
-  },
-  {
-   "text": "Führung",
-   "url": "https://www.ingenieur.de/karriere/fuehrung/",
-   "extern": false
-  },
-  {
-   "text": "Schlechte Führung: So treiben Chefs Firmen in Skandale wie Dieselgate",
-   "url": "https://www.ingenieur.de/schlechte-fuhrung-so-treiben-chefs-firmen-in-skandale-wie-dieselgate-49a494d1-7786-40a1-94c1-5383765864f7/",
+   "text": "Patentstreit: Münchner Forscher schleifen Mikrochips ab, um Plagiate aufzuspüren",
+   "url": "https://www.ingenieur.de/patentstreit-munchner-forscher-schleifen-mikrochips-ab-um-plagiate-aufzuspuren-ab1aef74-4a21-46c8-99fd-d8004c23f92b/",
    "extern": false
   },
   {
@@ -354,23 +354,23 @@
    "extern": false
   },
   {
-   "text": "AutoVision – Der Personaldienstleister GmbH & Co. OHG",
-   "url": "https://www.ingenieur.de/firmenprofile/autovision-der-personaldienstleister-gmbh-co-ohg/",
+   "text": "Festo AG & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/festo-ag-co-kg/",
    "extern": false
   },
   {
-   "text": "Deutsches Zentrum für Luft- und Raumfahrt e.V.",
-   "url": "https://www.ingenieur.de/firmenprofile/deutsches-zentrum-fuer-luft-und-raumfahrt-e-v/",
+   "text": "Linde AG Engineering Division",
+   "url": "https://www.ingenieur.de/firmenprofile/linde-ag-engineering-division/",
    "extern": false
   },
   {
-   "text": "WOLFF & MÜLLER Holding GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/wolff-mueller-holding-gmbh-co-kg/",
+   "text": "AUGUST STORCK KG",
+   "url": "https://www.ingenieur.de/firmenprofile/august-storck-kg/",
    "extern": false
   },
   {
-   "text": "FERCHAU GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/ferchau-gmbh/",
+   "text": "Hengst SE",
+   "url": "https://www.ingenieur.de/firmenprofile/hengst-se/",
    "extern": false
   },
   {
@@ -379,38 +379,38 @@
    "extern": false
   },
   {
-   "text": "ALTANA AG",
-   "url": "https://www.ingenieur.de/firmenprofile/altana-ag/",
+   "text": "STILL GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/still-gmbh/",
    "extern": false
   },
   {
-   "text": "FAULHABER Antriebssysteme",
-   "url": "https://www.ingenieur.de/firmenprofile/faulhaber-gmbh-co-kg/",
+   "text": "ACONEXT Stuttgart GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/aconext-stuttgart-gmbh/",
    "extern": false
   },
   {
-   "text": "WIEGEL Verwaltung GmbH & Co KG",
-   "url": "https://www.ingenieur.de/firmenprofile/wiegel-verwaltung-gmbh-co-kg/",
+   "text": "REMBE® GmbH Safety + Control",
+   "url": "https://www.ingenieur.de/firmenprofile/rember-gmbh-safety-control/",
    "extern": false
   },
   {
-   "text": "Bundesagentur für Arbeit",
-   "url": "https://www.ingenieur.de/firmenprofile/bundesagentur-fuer-arbeit/",
+   "text": "WACKER Chemie AG",
+   "url": "https://www.ingenieur.de/firmenprofile/wacker-chemie-ag/",
    "extern": false
   },
   {
-   "text": "Diehl Stiftung & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/diehl-stiftung-co-kg/",
+   "text": "Rhein-Neckar-Verkehr GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/rhein-neckar-verkehr-gmbh/",
    "extern": false
   },
   {
-   "text": "Deutsche Bahn AG",
-   "url": "https://www.ingenieur.de/firmenprofile/deutsche-bahn-ag/",
+   "text": "Rheinmetall",
+   "url": "https://www.ingenieur.de/firmenprofile/rheinmetall/",
    "extern": false
   },
   {
-   "text": "Deutsche Energie-Agentur GmbH (dena)",
-   "url": "https://www.ingenieur.de/firmenprofile/deutsche-energie-agentur-gmbh-dena/",
+   "text": "Bundesamt für Bauwesen und Raumordnung",
+   "url": "https://www.ingenieur.de/firmenprofile/bundesamt-fuer-bauwesen-und-raumordnung/",
    "extern": false
   }
  ],
