@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-03 03:07 UTC",
+ "abgerufen": "2026-12-04 04:50 UTC",
  "quellen_gesamt": 163,
- "quellen_ok": 161,
- "kandidaten": 836,
- "neu": 87,
+ "quellen_ok": 162,
+ "kandidaten": 804,
+ "neu": 105,
  "quellen": [
   {
    "id": "auma-bau",
@@ -14,10 +14,10 @@
    "methoden": [
     "detailseiten:25"
    ],
-   "anzahl": 22,
+   "anzahl": 20,
    "fehler": "",
-   "sekunden": 4.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 12.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "austrianstartups",
@@ -28,8 +28,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 40.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 39.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "bauindustrie-bayern",
@@ -40,8 +40,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 5.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 5.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "bauindustrie-de",
@@ -54,8 +54,8 @@
    ],
    "anzahl": 1,
    "fehler": "",
-   "sekunden": 2.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "bayern-innovativ",
@@ -64,12 +64,12 @@
    "url": "https://www.bayern-innovativ.de/events-termine/",
    "ok": true,
    "methoden": [
-    "detailseiten:75"
+    "detailseiten:71"
    ],
-   "anzahl": 55,
+   "anzahl": 51,
    "fehler": "",
-   "sekunden": 2.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "bayern-international",
@@ -80,8 +80,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 6.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "bayika",
@@ -94,9 +94,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 30,
-   "sekunden": 3.9,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 28,
+   "sekunden": 4.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "baystartup",
@@ -105,12 +105,12 @@
    "url": "https://www.baystartup.de/termine",
    "ok": true,
    "methoden": [
-    "detailseiten:72"
+    "detailseiten:69"
    ],
-   "anzahl": 10,
+   "anzahl": 9,
    "fehler": "",
-   "sekunden": 5.5,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "bdew",
@@ -124,8 +124,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 2,
-   "sekunden": 2.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "bitkom",
@@ -140,8 +140,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 40,
-   "sekunden": 4.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 5.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "bsw-solar",
@@ -154,8 +154,8 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 6.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "build-up-eu",
@@ -166,8 +166,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 6.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "buildingsmart",
@@ -181,7 +181,7 @@
    "anzahl": 0,
    "fehler": "",
    "sekunden": 1.9,
-   "zuletzt_ok": "2026-12-03"
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "business-upper-austria",
@@ -194,8 +194,8 @@
    ],
    "anzahl": 9,
    "fehler": "",
-   "sekunden": 7.5,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 14.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "bwp",
@@ -206,10 +206,10 @@
    "methoden": [
     "json-ld"
    ],
-   "anzahl": 14,
+   "anzahl": 13,
    "fehler": "",
-   "sekunden": 7.8,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 8.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "carmen-ev",
@@ -217,14 +217,11 @@
    "art": "events",
    "url": "https://www.carmen-ev.de/veranstaltungen/",
    "ok": true,
-   "methoden": [
-    "datumszeilen"
-   ],
+   "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 1,
-   "sekunden": 11.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 13.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "climate-kic-events",
@@ -235,8 +232,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 2.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "dena",
@@ -250,8 +247,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 8,
-   "sekunden": 7.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 7.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "dev-events-at",
@@ -264,8 +261,8 @@
    ],
    "anzahl": 3,
    "fehler": "",
-   "sekunden": 1.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "dev-events-de",
@@ -278,8 +275,8 @@
    ],
    "anzahl": 3,
    "fehler": "",
-   "sekunden": 2.8,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 1.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "dgnb",
@@ -292,8 +289,8 @@
    ],
    "anzahl": 1,
    "fehler": "",
-   "sekunden": 2.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "dgo-termine",
@@ -306,8 +303,8 @@
    ],
    "anzahl": 9,
    "fehler": "",
-   "sekunden": 5.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "ecoplus-cluster",
@@ -319,7 +316,7 @@
    "anzahl": 0,
    "fehler": "",
    "sekunden": 6.8,
-   "zuletzt_ok": "2026-12-03"
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "ectp-events",
@@ -330,10 +327,10 @@
    "methoden": [
     "ical"
    ],
-   "anzahl": 9,
+   "anzahl": 7,
    "fehler": "",
-   "sekunden": 3.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 5.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "een-events",
@@ -341,13 +338,11 @@
    "art": "events",
    "url": "https://een.ec.europa.eu/events",
    "ok": true,
-   "methoden": [
-    "detailseiten:10"
-   ],
-   "anzahl": 8,
+   "methoden": [],
+   "anzahl": 0,
    "fehler": "",
-   "sekunden": 6.5,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "egga-events",
@@ -358,8 +353,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 5.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 5.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eit-manufacturing-events",
@@ -370,8 +365,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 1.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "energieagentur-regensburg",
@@ -379,14 +374,11 @@
    "art": "events",
    "url": "https://www.energieagentur-regensburg.de/veranstaltungen/",
    "ok": true,
-   "methoden": [
-    "datumszeilen"
-   ],
+   "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 2,
-   "sekunden": 5.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 5.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-adhesion-paints-coating-technologies",
@@ -399,9 +391,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 23,
-   "sekunden": 60.7,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 24,
+   "sekunden": 60.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-advanced-materials",
@@ -414,9 +406,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 51,
-   "sekunden": 56.3,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 55,
+   "sekunden": 60.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-biofuels-hydrogen",
@@ -430,8 +422,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 33,
-   "sekunden": 53.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 61.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-building-construction",
@@ -444,9 +436,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 135,
-   "sekunden": 41.2,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 194,
+   "sekunden": 54.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-clean-energies-renewable-energies",
@@ -459,9 +451,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 138,
-   "sekunden": 49.9,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 149,
+   "sekunden": 57.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-energy-production-transportation",
@@ -474,9 +466,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 105,
-   "sekunden": 51.7,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 111,
+   "sekunden": 59.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-heating-air-conditioning",
@@ -489,9 +481,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 165,
-   "sekunden": 42.7,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 177,
+   "sekunden": 62.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-industrial-building",
@@ -504,9 +496,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 36,
-   "sekunden": 46.4,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 39,
+   "sekunden": 54.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-logistics-transportation-engineering-han",
@@ -519,9 +511,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 156,
-   "sekunden": 56.7,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 184,
+   "sekunden": 57.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-machines-tools-tools",
@@ -534,9 +526,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 116,
-   "sekunden": 60.7,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 134,
+   "sekunden": 60.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-metal-working-industries",
@@ -549,9 +541,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 115,
-   "sekunden": 59.0,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 125,
+   "sekunden": 62.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-renewal-renovations",
@@ -564,9 +556,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 146,
-   "sekunden": 51.2,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 156,
+   "sekunden": 60.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-robotics",
@@ -579,9 +571,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 56,
-   "sekunden": 60.6,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 60,
+   "sekunden": 60.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-software-tools-for-building",
@@ -594,9 +586,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 3,
-   "sekunden": 48.5,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 4,
+   "sekunden": 55.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-subcontracting-suppliers-partners",
@@ -609,9 +601,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 135,
-   "sekunden": 59.5,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 166,
+   "sekunden": 60.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-surface-treatment-technologies-coatings",
@@ -624,9 +616,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 28,
-   "sekunden": 60.7,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 31,
+   "sekunden": 60.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-waste-management-recycling",
@@ -639,9 +631,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 56,
-   "sekunden": 57.9,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 60,
+   "sekunden": 60.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "eventseye-welding",
@@ -654,9 +646,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 23,
-   "sekunden": 59.3,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 27,
+   "sekunden": 60.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "feuerverzinken",
@@ -667,8 +659,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 9.5,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 8.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "fiec-events",
@@ -679,8 +671,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 2.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "firmen-bayern-listen",
@@ -694,7 +686,7 @@
    "anzahl": 25,
    "fehler": "",
    "sekunden": 0.0,
-   "zuletzt_ok": "2026-12-03"
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "firmen-europa",
@@ -708,7 +700,7 @@
    "anzahl": 33,
    "fehler": "",
    "sekunden": 0.0,
-   "zuletzt_ok": "2026-12-03"
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "firmen-nachrecherche",
@@ -722,7 +714,7 @@
    "anzahl": 28,
    "fehler": "",
    "sekunden": 0.0,
-   "zuletzt_ok": "2026-12-03"
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "fuer-gruender-events",
@@ -735,8 +727,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 2.4,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 2,
+   "sekunden": 5.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "geb-energieberater",
@@ -749,8 +742,8 @@
    ],
    "anzahl": 10,
    "fehler": "",
-   "sekunden": 3.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "gentner-events",
@@ -763,8 +756,8 @@
    ],
    "anzahl": 41,
    "fehler": "",
-   "sekunden": 4.5,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 5.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "groundbreakers",
@@ -777,9 +770,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 6,
-   "sekunden": 2.2,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 10,
+   "sekunden": 2.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "gruenderkueche-termine",
@@ -792,8 +785,8 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 5.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 21.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "gruenderland-bayern",
@@ -806,8 +799,8 @@
    ],
    "anzahl": 10,
    "fehler": "",
-   "sekunden": 8.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 8.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "hannover-messe-deutsche-messe",
@@ -822,8 +815,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 56,
-   "sekunden": 8.1,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 9.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "hm-sce",
@@ -834,8 +827,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 6.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "hs-landshut",
@@ -848,8 +841,8 @@
    ],
    "anzahl": 20,
    "fehler": "",
-   "sekunden": 7.8,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 5.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "hwk-muenchen",
@@ -862,8 +855,8 @@
    ],
    "anzahl": 5,
    "fehler": "",
-   "sekunden": 3.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "hwkno",
@@ -876,8 +869,8 @@
    ],
    "anzahl": 15,
    "fehler": "",
-   "sekunden": 6.8,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 7.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "hydrogen-europe-events",
@@ -890,9 +883,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 30,
-   "sekunden": 7.9,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 28,
+   "sekunden": 9.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "i2c-tuwien",
@@ -905,8 +898,8 @@
    ],
    "anzahl": 1,
    "fehler": "",
-   "sekunden": 2.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "ihk-muenchen",
@@ -917,8 +910,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 8.8,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 9.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "ihk-niederbayern",
@@ -930,7 +923,7 @@
    "anzahl": 0,
    "fehler": "",
    "sekunden": 7.7,
-   "zuletzt_ok": "2026-12-03"
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "ihk-nuernberg",
@@ -940,12 +933,12 @@
    "ok": true,
    "methoden": [
     "json-ld",
-    "detailseiten:7"
+    "detailseiten:6"
    ],
-   "anzahl": 17,
+   "anzahl": 14,
    "fehler": "",
-   "sekunden": 17.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 17.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "ihk-regensburg",
@@ -956,8 +949,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 8.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 11.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "ihk-schwaben",
@@ -970,8 +963,8 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 1.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 1.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "innkubator",
@@ -985,8 +978,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 4,
-   "sekunden": 4.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 4.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "innoenergy-events",
@@ -999,8 +992,8 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 3.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "intersolar-events",
@@ -1013,8 +1006,8 @@
    ],
    "anzahl": 1,
    "fehler": "",
-   "sekunden": 4.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 5.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "it-region-stuttgart",
@@ -1023,12 +1016,12 @@
    "url": "https://it.region-stuttgart.de/termine/",
    "ok": true,
    "methoden": [
-    "detailseiten:15"
+    "detailseiten:14"
    ],
-   "anzahl": 10,
+   "anzahl": 9,
    "fehler": "",
-   "sekunden": 4.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 7.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "itc-deggendorf",
@@ -1040,7 +1033,7 @@
    "anzahl": 0,
    "fehler": "",
    "sekunden": 7.0,
-   "zuletzt_ok": "2026-12-03"
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "koelnmesse",
@@ -1054,8 +1047,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 60,
-   "sekunden": 2.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "link-landshut",
@@ -1068,8 +1061,8 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 17.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 14.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-bau-futurelab",
@@ -1082,8 +1075,8 @@
    ],
    "anzahl": 1,
    "fehler": "",
-   "sekunden": 2.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-bayern-kapital",
@@ -1096,8 +1089,8 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 6.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-climate-kic",
@@ -1110,8 +1103,8 @@
    ],
    "anzahl": 2,
    "fehler": "",
-   "sekunden": 6.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-climate-kic-portfolio",
@@ -1124,8 +1117,8 @@
    ],
    "anzahl": 12,
    "fehler": "",
-   "sekunden": 0.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 0.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-contech-award-ch",
@@ -1138,8 +1131,8 @@
    ],
    "anzahl": 27,
    "fehler": "",
-   "sekunden": 3.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-contech-report",
@@ -1150,10 +1143,10 @@
    "methoden": [
     "liste"
    ],
-   "anzahl": 28,
+   "anzahl": 26,
    "fehler": "",
-   "sekunden": 2.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-energy-launchpad",
@@ -1166,8 +1159,8 @@
    ],
    "anzahl": 1,
    "fehler": "",
-   "sekunden": 0.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 0.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-groundbreakers",
@@ -1180,8 +1173,8 @@
    ],
    "anzahl": 58,
    "fehler": "",
-   "sekunden": 0.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 0.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-gzdn",
@@ -1194,8 +1187,8 @@
    ],
    "anzahl": 5,
    "fehler": "",
-   "sekunden": 4.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 4.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-htgf",
@@ -1208,8 +1201,8 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 19.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 17.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-ingenieur-100-bau",
@@ -1222,8 +1215,8 @@
    ],
    "anzahl": 23,
    "fehler": "",
-   "sekunden": 2.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-innoenergy-portfolio",
@@ -1236,8 +1229,8 @@
    ],
    "anzahl": 9,
    "fehler": "",
-   "sekunden": 10.1,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 9.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-smarter-e-award",
@@ -1250,8 +1243,8 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 6.8,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 7.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-startbase-axel",
@@ -1265,7 +1258,7 @@
    "anzahl": 4,
    "fehler": "",
    "sekunden": 0.5,
-   "zuletzt_ok": "2026-12-03"
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-startbase-bau",
@@ -1278,8 +1271,8 @@
    ],
    "anzahl": 4,
    "fehler": "",
-   "sekunden": 1.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 1.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-tech2b",
@@ -1292,8 +1285,8 @@
    ],
    "anzahl": 1,
    "fehler": "",
-   "sekunden": 14.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 11.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "liste-zollhof",
@@ -1306,8 +1299,8 @@
    ],
    "anzahl": 3,
    "fehler": "",
-   "sekunden": 4.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 4.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-augsburg",
@@ -1320,8 +1313,8 @@
    ],
    "anzahl": 28,
    "fehler": "",
-   "sekunden": 2.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-berlin",
@@ -1334,8 +1327,8 @@
    ],
    "anzahl": 64,
    "fehler": "",
-   "sekunden": 7.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 4.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-bernexpo",
@@ -1349,8 +1342,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 51,
-   "sekunden": 2.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-bolognafiere",
@@ -1364,8 +1357,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 111,
-   "sekunden": 3.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-brussels-expo",
@@ -1378,8 +1371,8 @@
    ],
    "anzahl": 3,
    "fehler": "",
-   "sekunden": 3.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 4.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-bvv-brno",
@@ -1393,8 +1386,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 1,
-   "sekunden": 2.8,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-duesseldorf",
@@ -1405,10 +1398,10 @@
    "methoden": [
     "json-ld"
    ],
-   "anzahl": 27,
+   "anzahl": 26,
    "fehler": "",
    "sekunden": 2.7,
-   "zuletzt_ok": "2026-12-03"
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-essen",
@@ -1422,8 +1415,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 33,
-   "sekunden": 2.5,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-eurexpo-lyon",
@@ -1434,8 +1427,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 6.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-excel-london",
@@ -1448,9 +1441,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 91,
-   "sekunden": 2.2,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 90,
+   "sekunden": 2.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-fiera-milano",
@@ -1461,8 +1454,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 5.5,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 5.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-fira-barcelona",
@@ -1473,8 +1466,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 9.5,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 11.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-ieg-rimini",
@@ -1485,8 +1478,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 7.1,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 5.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-ifema",
@@ -1499,8 +1492,8 @@
    ],
    "anzahl": 27,
    "fehler": "",
-   "sekunden": 1.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-jaarbeurs",
@@ -1513,9 +1506,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 15,
-   "sekunden": 4.6,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 14,
+   "sekunden": 4.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-messukeskus",
@@ -1529,20 +1522,20 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 111,
-   "sekunden": 2.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-mtp-poznan",
    "name": "MTP Poznań – Kalender",
    "art": "events",
    "url": "https://www.mtp.pl/en/calendar/",
-   "ok": false,
+   "ok": true,
    "methoden": [],
    "anzahl": 0,
-   "fehler": "RuntimeError: Browser: navigating to \"https://www.mtp.pl/en/calendar/\", waiting until \"domcontentloaded\"",
-   "sekunden": 47.1,
-   "zuletzt_ok": "2026-11-30"
+   "fehler": "",
+   "sekunden": 8.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-muenchen",
@@ -1555,8 +1548,8 @@
    ],
    "anzahl": 1,
    "fehler": "",
-   "sekunden": 9.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 10.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-nec",
@@ -1567,10 +1560,10 @@
    "methoden": [
     "detailseiten:57"
    ],
-   "anzahl": 189,
+   "anzahl": 188,
    "fehler": "",
-   "sekunden": 8.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-ptak-warsaw",
@@ -1583,8 +1576,8 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 81.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 90.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-pva-prag",
@@ -1595,7 +1588,7 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "HTTP 404",
-   "sekunden": 3.7,
+   "sekunden": 4.7,
    "zuletzt_ok": "2026-11-29"
   },
   {
@@ -1609,8 +1602,8 @@
    ],
    "anzahl": 9,
    "fehler": "",
-   "sekunden": 7.5,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 9.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-stockholmsmassan",
@@ -1622,10 +1615,10 @@
     "json-ld",
     "ical"
    ],
-   "anzahl": 51,
+   "anzahl": 49,
    "fehler": "",
-   "sekunden": 8.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 7.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-viparis",
@@ -1638,8 +1631,8 @@
    ],
    "anzahl": 1,
    "fehler": "",
-   "sekunden": 4.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 4.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-wels",
@@ -1653,8 +1646,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 55,
-   "sekunden": 3.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 4.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-wien",
@@ -1665,8 +1658,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 12.8,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 15.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messe-zuerich",
@@ -1680,8 +1673,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 5,
-   "sekunden": 9.1,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 9.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messen-de-ausbau",
@@ -1695,8 +1688,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 166,
-   "sekunden": 62.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 66.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messen-de-bau-und-heimwerkerbedarf",
@@ -1710,8 +1703,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 131,
-   "sekunden": 63.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 67.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messen-de-energiewirtschaft",
@@ -1725,8 +1718,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 187,
-   "sekunden": 57.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 61.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messen-de-erneuerbare-energien",
@@ -1740,8 +1733,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 199,
-   "sekunden": 61.1,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 65.7,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "messen-de-solarenergie",
@@ -1754,9 +1747,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 164,
-   "sekunden": 59.5,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 163,
+   "sekunden": 66.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "munich-startup",
@@ -1769,9 +1762,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 84,
-   "sekunden": 3.1,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 85,
+   "sekunden": 3.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "munich-urban-colab",
@@ -1782,8 +1775,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 2.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "nuernbergmesse",
@@ -1799,7 +1792,7 @@
    "fehler": "",
    "zeilen": 9,
    "sekunden": 6.6,
-   "zuletzt_ok": "2026-12-03"
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "oth-aw",
@@ -1808,12 +1801,12 @@
    "url": "https://www.oth-aw.de/hochschule/aktuelles/veranstaltungen/veranstaltungsliste/",
    "ok": true,
    "methoden": [
-    "detailseiten:2"
+    "detailseiten:1"
    ],
-   "anzahl": 2,
+   "anzahl": 1,
    "fehler": "",
-   "sekunden": 3.1,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "oth-regensburg",
@@ -1826,8 +1819,8 @@
    ],
    "anzahl": 19,
    "fehler": "",
-   "sekunden": 12.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 11.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "planen-bauen-40",
@@ -1838,8 +1831,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 6.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 7.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "pv-magazine-webinare",
@@ -1853,8 +1846,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 3,
-   "sekunden": 3.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "regensburg-wirtschaft",
@@ -1865,10 +1858,10 @@
    "methoden": [
     "detailseiten:10"
    ],
-   "anzahl": 4,
+   "anzahl": 0,
    "fehler": "",
-   "sekunden": 14.1,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 18.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "schall-messen",
@@ -1881,8 +1874,8 @@
    ],
    "anzahl": 9,
    "fehler": "",
-   "sekunden": 4.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 4.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "sensorik-cluster",
@@ -1896,9 +1889,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 4,
-   "sekunden": 2.2,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 3,
+   "sekunden": 2.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "sfg-steiermark",
@@ -1909,8 +1902,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 12.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 12.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "solarplaza-events",
@@ -1923,8 +1916,8 @@
    ],
    "anzahl": 13,
    "fehler": "",
-   "sekunden": 7.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "solarpower-europe-events",
@@ -1937,8 +1930,8 @@
    ],
    "anzahl": 4,
    "fehler": "",
-   "sekunden": 4.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "startbase-events",
@@ -1951,8 +1944,8 @@
    ],
    "anzahl": 9,
    "fehler": "",
-   "sekunden": 0.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 0.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "startup-europe-events",
@@ -1964,7 +1957,7 @@
    "anzahl": 0,
    "fehler": "",
    "sekunden": 5.1,
-   "zuletzt_ok": "2026-12-03"
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "startup-factory",
@@ -1975,8 +1968,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 6.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "startup-region-stuttgart",
@@ -1985,12 +1978,12 @@
    "url": "https://www.startup-region-stuttgart.de/termine",
    "ok": true,
    "methoden": [
-    "detailseiten:16"
+    "detailseiten:19"
    ],
    "anzahl": 10,
    "fehler": "",
-   "sekunden": 12.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 10.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "startup-salzburg",
@@ -2001,8 +1994,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 9.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 9.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "startupbw",
@@ -2013,8 +2006,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 5.8,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "startupticker",
@@ -2027,8 +2020,8 @@
    ],
    "anzahl": 49,
    "fehler": "",
-   "sekunden": 9.6,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 11.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "startupverband",
@@ -2039,10 +2032,10 @@
    "methoden": [
     "detailseiten:56"
    ],
-   "anzahl": 3,
+   "anzahl": 2,
    "fehler": "",
-   "sekunden": 2.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "tech2b",
@@ -2057,8 +2050,8 @@
    "anzahl": 0,
    "fehler": "",
    "zeilen": 16,
-   "sekunden": 26.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 24.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "techbase-events",
@@ -2071,8 +2064,8 @@
    ],
    "anzahl": 9,
    "fehler": "",
-   "sekunden": 2.4,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 7.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "thd-events",
@@ -2085,8 +2078,8 @@
    ],
    "anzahl": 6,
    "fehler": "",
-   "sekunden": 5.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 4.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "tum-venture-labs",
@@ -2099,8 +2092,8 @@
    ],
    "anzahl": 2,
    "fehler": "",
-   "sekunden": 5.5,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "uni-passau",
@@ -2113,8 +2106,8 @@
    ],
    "anzahl": 6,
    "fehler": "",
-   "sekunden": 10.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 7.0,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "uni-regensburg",
@@ -2125,10 +2118,10 @@
    "methoden": [
     "detailseiten:21"
    ],
-   "anzahl": 10,
+   "anzahl": 9,
    "fehler": "",
-   "sekunden": 14.3,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 19.4,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "unternehmertum",
@@ -2137,12 +2130,12 @@
    "url": "https://www.unternehmertum.de/events",
    "ok": true,
    "methoden": [
-    "detailseiten:17"
+    "detailseiten:16"
    ],
-   "anzahl": 8,
+   "anzahl": 7,
    "fehler": "",
-   "sekunden": 4.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 20.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "vdma",
@@ -2153,8 +2146,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 2.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.9,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "werk1",
@@ -2168,8 +2161,8 @@
    ],
    "anzahl": 3,
    "fehler": "",
-   "sekunden": 5.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 5.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "wirtschaftsagentur-wien",
@@ -2182,9 +2175,9 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 21,
-   "sekunden": 5.4,
-   "zuletzt_ok": "2026-12-03"
+   "zeilen": 19,
+   "sekunden": 5.3,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "wko-veranstaltungen",
@@ -2197,8 +2190,8 @@
    ],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 2.7,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.1,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "wrs-termine",
@@ -2207,12 +2200,12 @@
    "url": "https://wrs.region-stuttgart.de/termine/",
    "ok": true,
    "methoden": [
-    "detailseiten:22"
+    "detailseiten:15"
    ],
-   "anzahl": 10,
+   "anzahl": 9,
    "fehler": "",
-   "sekunden": 9.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 8.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "wvm",
@@ -2223,8 +2216,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 2.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.2,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "zdb",
@@ -2237,8 +2230,8 @@
    ],
    "anzahl": 1,
    "fehler": "",
-   "sekunden": 2.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 2.5,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "zdh",
@@ -2251,8 +2244,8 @@
    ],
    "anzahl": 6,
    "fehler": "",
-   "sekunden": 3.9,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 3.6,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "zollhof",
@@ -2263,8 +2256,8 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "",
-   "sekunden": 6.0,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.8,
+   "zuletzt_ok": "2026-12-04"
   },
   {
    "id": "zvo",
@@ -2277,8 +2270,8 @@
    ],
    "anzahl": 5,
    "fehler": "",
-   "sekunden": 4.2,
-   "zuletzt_ok": "2026-12-03"
+   "sekunden": 6.6,
+   "zuletzt_ok": "2026-12-04"
   }
  ]
 }

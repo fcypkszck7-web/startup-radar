@@ -1,56 +1,5 @@
 [
  {
-  "titel": "Beratungskompetenz für Energieberater: „Gebäudeautomation",
-  "start": "2026-12-02",
-  "ende": "2026-12-03",
-  "ort": "Online-Seminar",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/beratungskompetenz-fuer-energieberater-gebaeudeautomation%c2%93-2/",
-  "veranstalter": "",
-  "kurz": "Anforderungen aufgrund GModG § 56 sowie Förderkriterien des BEG (Bundesförderungen für effiziente Gebäude) Zum 29. Juli 2026 ist in Deutschland […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Energie & Solar",
-   "Gebäudetechnik",
-   "Industrie & Fertigung"
-  ],
-  "schluessel": "2026-12-02|gih.de/veranstaltung/beratungskompetenz-fuer-energieberater-gebaeudeautomation%c2%93-2",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Uni Art Fair",
-  "start": "2026-12-02",
-  "ende": "2026-12-02",
-  "ort": "Universität Regensburg, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/621793",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-02|regensburg.de/veranstaltungen/detail/621793",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Baubiologie in der Praxis: Wohngesund bauen mit der richtigen Baustoffauswahl",
   "start": "2026-12-03",
   "ende": "2026-12-04",
@@ -70,54 +19,6 @@
   "schluessel": "2026-12-03|gih.de/veranstaltung/baubiologie-in-der-praxis-wohngesund-bauen-mit-der-richtigen-baustoffauswahl-2",
   "quellen": [
    "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Controlling Informationsveranstaltung zum Kompetenzmodul",
-  "start": "2026-12-03",
-  "ende": "2026-12-03",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/controlling-informationsveranstaltung-zum-kompetenzmodul",
-  "veranstalter": "",
-  "kurz": "Hybridveranstaltung am Donnerstag, 03.12.2026, 18:00 Uhr in Raum A0 04",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-03|haw-landshut.de/veranstaltungen/termin/controlling-informationsveranstaltung-zum-kompetenzmodul",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Externes Rechnungs- u. Prüfungswesen Informationsveranstaltung zum Kompetenzmodul",
-  "start": "2026-12-03",
-  "ende": "2026-12-03",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/externes-rechnungs-u-pruefungswesen-informationsveranstaltung-zum-kompetenzmodul",
-  "veranstalter": "",
-  "kurz": "Onlineveranstaltung am Donnerstag, 03.12.2026 um 18:30 Uhr (Zoom)",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-03|haw-landshut.de/veranstaltungen/termin/externes-rechnungs-u-pruefungswesen-informationsveranstaltung-zum-kompetenzmodul",
-  "quellen": [
-   "hs-landshut"
   ],
   "zuerst_gesehen": "2026-12-01",
   "erfasst_als": null,
@@ -151,125 +52,50 @@
   "entscheidung": ""
  },
  {
-  "titel": "Förderberatung in Ihrer Region: Bezirk Braunau",
+  "titel": "Veranstaltung: Terrains: Kritische Perspektiven und Methoden in Geographie, Anthropologie und Geschichte",
   "start": "2026-12-03",
   "ende": "2026-12-03",
-  "ort": "Braunau am Inn",
+  "ort": "H8",
   "land": "",
   "online": false,
-  "url": "https://www.biz-up.at/veranstaltung/foerderberatung-in-ihrer-region-bezirk-braunau-03-12-2026",
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/10-12-2026_terrains-kritische-perspektiven-und-methoden-in-geographie-anthropologie-und-geschichte-8",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "business-upper-austria",
-  "quelle_name": "Business Upper Austria – Veranstaltungen",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-03|biz-up.at/veranstaltung/foerderberatung-in-ihrer-region-bezirk-braunau-03-12-2026",
-  "quellen": [
-   "business-upper-austria"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Gründungs-Werkstatt – Marke: Eigenbau",
-  "start": "2026-12-03",
-  "ende": "2026-12-03",
-  "ort": "Tinkertank-Co-Making-Space",
-  "land": "",
-  "online": false,
-  "url": "https://www.startup-region-stuttgart.de/termine/gruendungs-werkstatt-marke-eigenbau/",
-  "veranstalter": "",
-  "kurz": "Wie wird aus einer Geschäftsidee eine Marke zum Anfassen? Bei der Gründungs-Werkstatt „Marke: Eigenbau“ am 3. Dezember 2026 in Ludwigsburg können Gründerinnen und Gründer kreativ werden und ihre ersten eigenen Merchandis",
-  "methode": "json-ld",
-  "quelle_id": "startup-region-stuttgart",
-  "quelle_name": "Start-up-Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-03|startup-region-stuttgart.de/termine/gruendungs-werkstatt-marke-eigenbau",
-  "quellen": [
-   "startup-region-stuttgart"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Wer macht heute die Nachrichten? Newsfluencer und Creator Journalism im Fokus beim M³",
-  "start": "2026-12-03",
-  "ende": "2026-12-03",
-  "ort": "Das Gutbrod",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/wer-macht-heute-die-nachrichten-newsfluencer-und-creator-journalism-im-fokus-beim-m%c2%b3/",
-  "veranstalter": "",
-  "kurz": "Wie werden Journalist*innen zu Newsfluencern und wie bleiben dabei journalistische Qualität und Glaubwürdigkeit gewährleistet?",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-03|wrs.region-stuttgart.de/termine/wer-macht-heute-die-nachrichten-newsfluencer-und-creator-journalism-im-fokus-beim-m%c2%b3",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Wirtschaftsinformatik Informationsveranstaltung zum Kompetenzmodul",
-  "start": "2026-12-03",
-  "ende": "2026-12-03",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/wirtschaftsinformatik-informationsveranstaltung-zum-kompetenzmodul",
-  "veranstalter": "",
-  "kurz": "Onlineveranstaltung am Donnerstag, 03.12.2026, 12:30 – 13:30 Uhr (Zoom)",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "quelle_id": "uni-regensburg",
+  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2026-12-03|haw-landshut.de/veranstaltungen/termin/wirtschaftsinformatik-informationsveranstaltung-zum-kompetenzmodul",
+  "schluessel": "2026-12-03|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/10-12-2026_terrains-kritische-perspektiven-und-methoden-in-geographie-anthropologie-und-geschichte-8",
   "quellen": [
-   "hs-landshut"
+   "uni-regensburg"
   ],
-  "zuerst_gesehen": "2026-12-01",
+  "zuerst_gesehen": "2026-12-04",
   "erfasst_als": null,
   "entscheidung": ""
  },
  {
-  "titel": "Batumi Build 2026 - 15th International Building Materials, Technologies and Real Estate Exhibition",
-  "start": "2026-12-04",
-  "ende": "2026-12-04",
-  "ort": "",
+  "titel": "Veranstaltung: Verfassungsdebatten: Antike Ursprünge, historische Wirkung, aktuelle Relevanz",
+  "start": "2026-12-03",
+  "ende": "2026-12-03",
+  "ort": "H22",
   "land": "",
   "online": false,
-  "url": "https://een.ec.europa.eu/events/batumi-build-2026-15th-international-building-materials-technologies-and-real-estate",
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/09-12-2026_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-7",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "een-events",
-  "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Bau & Immobilien",
-   "Material & Kreislauf"
-  ],
-  "schluessel": "2026-12-04|een.ec.europa.eu/events/batumi-build-2026-15th-international-building-materials-technologies-and-real-estate",
+  "quelle_id": "uni-regensburg",
+  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-03|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/09-12-2026_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-7",
   "quellen": [
-   "een-events"
+   "uni-regensburg"
   ],
-  "zuerst_gesehen": "2026-12-03",
+  "zuerst_gesehen": "2026-12-04",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -419,30 +245,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Maria Vollmer \"Plätzchen, Pillen & Posaunen\" Weihnachts-Comedy",
-  "start": "2026-12-05",
-  "ende": "2026-12-05",
-  "ort": "STATT-THEATER Kleinkunstbühne, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/617700",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-05|regensburg.de/veranstaltungen/detail/617700",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Veranstaltung: Workshop \"Wege zur Inklusion im Sportunterricht - Schwerpunkt Mobilitätsbeeinträchtigung\"",
   "start": "2026-12-05",
   "ende": "2026-12-05",
@@ -463,32 +265,6 @@
    "uni-regensburg"
   ],
   "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Weihnachten im Hinterhof | Handwerk und Weihnachtszauber",
-  "start": "2026-12-05",
-  "ende": "2026-12-05",
-  "ort": "PINA - Die kleine Pinakothek im Münchner Hof, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/620677",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Handwerk"
-  ],
-  "schluessel": "2026-12-05|regensburg.de/veranstaltungen/detail/620677",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-03",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -618,7 +394,7 @@
   "entscheidung": ""
  },
  {
-  "titel": "Baustellenbegehung Geothermiebohrfeld alte Rinderschlachthalle, Neuer Kamp 30 mit den „Erdwärmebohrern“",
+  "titel": "Baustellenbegehung Geothermiebohrfeld alte Rinderschlachthalle, Neuer Kamp 30, Hamburg mit den „Erdwärmebohrern“",
   "start": "2026-12-08",
   "ende": "2026-12-08",
   "ort": "HYPERCON, Neuer Kamp 30, 20357 Hamburg",
@@ -639,6 +415,55 @@
   "schluessel": "2026-12-08|gih.de/veranstaltung/baustellenbegehung-geothermieborhfeld-am-neuen-kamp-30-mit-den-erdwaermebohrern",
   "quellen": [
    "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-03",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Boyond English: Cross-Linguistic Perspectives on Language Processing",
+  "start": "2026-12-08",
+  "ende": "2026-12-08",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/boyond-english-cross-linguistic-perspectives-on-language-processing",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-passau",
+  "quelle_name": "Universität Passau – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-08|uni-passau.de/veranstaltungskalender/detail/event/boyond-english-cross-linguistic-perspectives-on-language-processing",
+  "quellen": [
+   "uni-passau"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Cybersecurity Region Stuttgart Meetup | 2026.12 @ WRS",
+  "start": "2026-12-08",
+  "ende": "2026-12-08",
+  "ort": "Das Gutbrod",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-12/",
+  "veranstalter": "",
+  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2026-12-08|wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-12",
+  "quellen": [
+   "wrs-termine"
   ],
   "zuerst_gesehen": "2026-12-03",
   "erfasst_als": null,
@@ -671,31 +496,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Cybersecurity Region Stuttgart Meetup | 2026.12 @ WRS",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Das Gutbrod",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-12/",
-  "veranstalter": "",
-  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2026-12-08|wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-12",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "EXTERN SAENA ERFA",
   "start": "2026-12-08",
   "ende": "2026-12-08",
@@ -717,6 +517,33 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-01",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "KI-Agenten sicher einsetzen: Schutzmechanismen testen und Schwachstellen erkennen",
+  "start": "2026-12-08",
+  "ende": "2026-12-08",
+  "ort": "online auf Englisch",
+  "land": "",
+  "online": false,
+  "url": "https://www.startup-region-stuttgart.de/termine/ki-agenten-sicher-einsetzen-schutzmechanismen-testen-und-schwachstellen-erkennen/",
+  "veranstalter": "",
+  "kurz": "Wie können Unternehmen KI-Agenten sicher in ihre Geschäftsprozesse integrieren? Das Webinar richtet sich insbesondere an Startups und KMU, die KI-Agenten entwickeln, einkaufen oder in ihre Geschäftsabläufe einbinden möch",
+  "methode": "json-ld",
+  "quelle_id": "startup-region-stuttgart",
+  "quelle_name": "Start-up-Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten",
+   "Logistik & Handel",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-08|startup-region-stuttgart.de/termine/ki-agenten-sicher-einsetzen-schutzmechanismen-testen-und-schwachstellen-erkennen",
+  "quellen": [
+   "startup-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-04",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -822,6 +649,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Ringvorlesung Legal Tech - KI auf beiden Seiten des Richtertischs – der Zivilprozess im Zeitalter generierter Schriftsätze",
+  "start": "2026-12-08",
+  "ende": "2026-12-08",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-passau",
+  "quelle_name": "Universität Passau – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2026-12-08|uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze",
+  "quellen": [
+   "uni-passau"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Stammtisch Karlsruhe",
   "start": "2026-12-08",
   "ende": "2026-12-08",
@@ -896,6 +749,29 @@
   "titel": "Women of Tech im Ländle: XMAS Special",
   "start": "2026-12-08",
   "ende": "2026-12-08",
+  "ort": "men of Tech im Ländle: XMAS Special",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/women-of-tech-im-laendle-2/",
+  "veranstalter": "",
+  "kurz": "Punsch & Prompting: Mit Mut die eigene Zukunft gestalten mit dem Women of Tech im Ländle XMAS Special.",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-08|wrs.region-stuttgart.de/termine/women-of-tech-im-laendle-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-03",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Women of Tech im Ländle: XMAS Special",
+  "start": "2026-12-08",
+  "ende": "2026-12-08",
   "ort": "men of Tech im ...Women ...",
   "land": "",
   "online": false,
@@ -915,29 +791,6 @@
    "it-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Women of Tech im Ländle: XMAS Special",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "men of Tech im Ländle: XMAS Special",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/women-of-tech-im-laendle-2/",
-  "veranstalter": "",
-  "kurz": "Punsch & Prompting: Mit Mut die eigene Zukunft gestalten mit dem Women of Tech im Ländle XMAS Special.",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-08|wrs.region-stuttgart.de/termine/women-of-tech-im-laendle-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-03",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -968,6 +821,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Energieberatung von Wohnungseigentümergemeinschaften",
+  "start": "2026-12-09",
+  "ende": "2026-12-09",
+  "ort": "Online:",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/energieberatung-von-wohnungseigentuemergemeinschaften-4/",
+  "veranstalter": "",
+  "kurz": "Zur Anmeldung bei wohnen im Eigentum Energetische Sanierung in Wohnungseigentümergemeinschaften (kurz: WEGs) ist deutlich komplizierter und langwieriger in der Vorbereitung […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Bau & Immobilien",
+   "Energie & Solar"
+  ],
+  "schluessel": "2026-12-09|gih.de/veranstaltung/energieberatung-von-wohnungseigentuemergemeinschaften-4",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-01",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Fördersprechtag OÖ: Förderinformation im Einzelgespräch",
   "start": "2026-12-09",
   "ende": "2026-12-09",
@@ -988,6 +867,31 @@
    "business-upper-austria"
   ],
   "zuerst_gesehen": "2026-12-01",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Gründerstammtisch Stuttgart – Ein zwangloses Treffen für Gründer und Investoren",
+  "start": "2026-12-09",
+  "ende": "2026-12-09",
+  "ort": "Stuttgarter Ratskeller",
+  "land": "",
+  "online": false,
+  "url": "https://www.startup-region-stuttgart.de/termine/gruenderstammtisch-stuttgart-ein-zwangloses-treffen-fuer-gruender-und-investoren/",
+  "veranstalter": "",
+  "kurz": "Am 09. Dezember 2026 lädt der Wirtschaftsförderverein Stuttgart e. V. zum Gründerstammtisch in den Stuttgarter Ratskeller ein. Das offene Netzwerktreffen richtet sich an Gründer, Mitgründer, Investor und alle, die sich f",
+  "methode": "json-ld",
+  "quelle_id": "startup-region-stuttgart",
+  "quelle_name": "Start-up-Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-09|startup-region-stuttgart.de/termine/gruenderstammtisch-stuttgart-ein-zwangloses-treffen-fuer-gruender-und-investoren",
+  "quellen": [
+   "startup-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-04",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -1042,6 +946,29 @@
   "entscheidung": ""
  },
  {
+  "titel": "Keen to be Green: Was treibt uns an? Mobilität und alternative Kraftstoffe im Praxistest",
+  "start": "2026-12-09",
+  "ende": "2026-12-09",
+  "ort": "sweapevent.com/b?p=keentobegreen…",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/keen-to-be-green-was-treibt-uns-an-mobilitaet-und-alternative-kraftstoffe-im-praxistest/",
+  "veranstalter": "",
+  "kurz": "Keen to be Green: Was treibt uns an? Mobilität und alternative Kraftstoffe im Praxistest",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-09|wrs.region-stuttgart.de/termine/keen-to-be-green-was-treibt-uns-an-mobilitaet-und-alternative-kraftstoffe-im-praxistest",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Ringvorlesung “Entrepreneurship” 2026/2027 – Innovation erleben – Unternehmen & Startups auf dem Campus",
   "start": "2026-12-09",
   "ende": "2026-12-09",
@@ -1063,6 +990,29 @@
    "startup-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-03",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Rostock – Die Kai-Kante von Stuttgart",
+  "start": "2026-12-09",
+  "ende": "2026-12-09",
+  "ort": "Online",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/vernetzung-von-nord-sued-fuer-mehr-regionale-wertschoepfung/",
+  "veranstalter": "",
+  "kurz": "Vernetzung von Nord-Süd für mehr regionale Wertschöpfung",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-09|wrs.region-stuttgart.de/termine/vernetzung-von-nord-sued-fuer-mehr-regionale-wertschoepfung",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-04",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -1090,6 +1040,29 @@
   "entscheidung": ""
  },
  {
+  "titel": "Stammtisch (Regio-Treff) in Düsseldorf",
+  "start": "2026-12-09",
+  "ende": "2026-12-09",
+  "ort": "Restaurant Bella Vista_Niederkasseler Deich 295_40547 Düsseldorf",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/stammtisch-regio-treff-in-duesseldorf-2/",
+  "veranstalter": "",
+  "kurz": "Stammtisch (Regio-Treff) in Düsseldorf am 09.12.2026 von 19:00-21:15 Uhr Netzwerken / Informieren / Austausch mit Kollegen*innen aus der Region -Zusätzliche […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-09|gih.de/veranstaltung/stammtisch-regio-treff-in-duesseldorf-2",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Start-Up Basics – Gewerbesteuer, Umsatzsteuer und Co.",
   "start": "2026-12-09",
   "ende": "2026-12-09",
@@ -1109,6 +1082,53 @@
   "schluessel": "2026-12-09|startup-region-stuttgart.de/termine/start-up-basics-gewerbesteuer-umsatzsteuer-und-co-2-2-2-2",
   "quellen": [
    "startup-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-03",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Veranstaltung: Sprache - die BAS!S für Inklusion",
+  "start": "2026-12-09",
+  "ende": "2026-12-09",
+  "ort": "online via Zoom",
+  "land": "",
+  "online": true,
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/09-12-2026_sprache-die-bass-fuer-inklusion-7",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-regensburg",
+  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-09|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/09-12-2026_sprache-die-bass-fuer-inklusion-7",
+  "quellen": [
+   "uni-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Zeit für meine Zukunft: Weiterbildung!",
+  "start": "2026-12-09",
+  "ende": "2026-12-09",
+  "ort": "zd-bb.de/events/think-big-zeit-f…",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/zeit-fuer-meine-zukunft-weiterbildung-3/",
+  "veranstalter": "",
+  "kurz": "Sie stehen im Job, bei der Arbeitssuche oder beim Wiedereinstieg in den Beruf vor Herausforderungen? Sie überlegen, ob eine Weiterbildung hilfreich sein könnte?",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-09|wrs.region-stuttgart.de/termine/zeit-fuer-meine-zukunft-weiterbildung-3",
+  "quellen": [
+   "wrs-termine"
   ],
   "zuerst_gesehen": "2026-12-03",
   "erfasst_als": null,
@@ -1141,29 +1161,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Zeit für meine Zukunft: Weiterbildung!",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "zd-bb.de/events/think-big-zeit-f…",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/zeit-fuer-meine-zukunft-weiterbildung-3/",
-  "veranstalter": "",
-  "kurz": "Sie stehen im Job, bei der Arbeitssuche oder beim Wiedereinstieg in den Beruf vor Herausforderungen? Sie überlegen, ob eine Weiterbildung hilfreich sein könnte?",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-09|wrs.region-stuttgart.de/termine/zeit-fuer-meine-zukunft-weiterbildung-3",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "ERFA Nachhaltigkeitsmanagement - Lieferantendaten / Lieferkette + Kommunikation",
   "start": "2026-12-10",
   "ende": "2026-12-10",
@@ -1188,6 +1185,58 @@
    "business-upper-austria"
   ],
   "zuerst_gesehen": "2026-12-03",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "KI Schulungs­programm für ESG Professionals",
+  "start": "2026-12-10",
+  "ende": "2026-12-10",
+  "ort": "stuttgart.de/wirtschaft/wirtscha…",
+  "land": "",
+  "online": true,
+  "url": "https://it.region-stuttgart.de/termine/ki-schulungsprogramm-fuer-esg-professionals-2-2-2/",
+  "veranstalter": "IT Region Stuttgart",
+  "kurz": "KI Tools können die Aufgaben von Nachhaltigkeitsverantwortlichen unterstützen.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "it-region-stuttgart",
+  "quelle_name": "IT-Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2026-12-10|it.region-stuttgart.de/termine/ki-schulungsprogramm-fuer-esg-professionals-2-2-2",
+  "quellen": [
+   "it-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "ZD.BB Digitalfrühstück: „Cyber Resilience Act: Der Countdown läuft“",
+  "start": "2026-12-10",
+  "ende": "2026-12-10",
+  "ort": "zd-bb.de/events/cyber-resilience…",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/zd-bb-digitalfruehstueck-cyber-resilience-act-der-countdown-laeuft/",
+  "veranstalter": "",
+  "kurz": "Beim ZD.BB Digitalfrühstück im Dezember erfahren Unternehmen, welche Anforderungen der Cyber Resilience Act (CRA) an Produkte mit digitalen Elementen stellt und wer betroffen ist. Experten aus Recht und Praxis erläutern ",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2026-12-10|wrs.region-stuttgart.de/termine/zd-bb-digitalfruehstueck-cyber-resilience-act-der-countdown-laeuft",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-04",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -1218,6 +1267,59 @@
   "entscheidung": ""
  },
  {
+  "titel": "CxO Academy",
+  "start": "2026-12-11",
+  "ende": "2026-12-11",
+  "ort": "Raum s003 (Würfel), Stuttgart",
+  "land": "",
+  "online": false,
+  "url": "https://www.startup-region-stuttgart.de/termine/cxo-academy/",
+  "veranstalter": "",
+  "kurz": "Die CxO Academy bereitet dich darauf vor, unter Unsicherheit zu entscheiden, Menschen und Teams zu führen und unternehmerische Herausforderungen zu meistern – in Startups, Spin-offs und im innovationsgetriebenen Mittelst",
+  "methode": "json-ld",
+  "quelle_id": "startup-region-stuttgart",
+  "quelle_name": "Start-up-Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation",
+   "Handwerk"
+  ],
+  "schluessel": "2026-12-11|startup-region-stuttgart.de/termine/cxo-academy",
+  "quellen": [
+   "startup-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "STARTUP xpress CURRICULUM Advanced: Finanzplanung als Basis für Finanzierung und Controlling",
+  "start": "2026-12-15",
+  "ende": "2026-12-15",
+  "ort": "AI xpress, 71032 Böblingen",
+  "land": "",
+  "online": false,
+  "url": "https://it.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2/",
+  "veranstalter": "IT Region Stuttgart",
+  "kurz": "Präsenz-Workshop für Startups",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "it-region-stuttgart",
+  "quelle_name": "IT-Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation",
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2026-12-15|it.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2",
+  "quellen": [
+   "it-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Veranstaltung: Wissen schafft Zukunft. Sozial- und geisteswissenschaftliche Perspektiven auf nachhaltigen Konsum",
   "start": "2026-12-15",
   "ende": "2026-12-15",
@@ -1244,6 +1346,80 @@
   "entscheidung": ""
  },
  {
+  "titel": "Webinar: PPWR in der Praxis",
+  "start": "2026-12-15",
+  "ende": "2026-12-15",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.biz-up.at/veranstaltung/webinar-ppwr-in-der-praxis-15-12-2026",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-15|biz-up.at/veranstaltung/webinar-ppwr-in-der-praxis-15-12-2026",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Batterie-Standort Oberösterreich: Vom Einzelerfolg zum Ökosystem",
+  "start": "2026-12-16",
+  "ende": "2026-12-16",
+  "ort": "Linz",
+  "land": "",
+  "online": true,
+  "url": "https://www.biz-up.at/veranstaltung/batterie-standort-oberoesterreich-vom-einzelerfolg-zum-oekosystem-16-12-2026",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Energie & Solar"
+  ],
+  "schluessel": "2026-12-16|biz-up.at/veranstaltung/batterie-standort-oberoesterreich-vom-einzelerfolg-zum-oekosystem-16-12-2026",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Inkjet-bioAM: Bioscaffolds Webinar",
+  "start": "2026-12-16",
+  "ende": "2026-12-16",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.biz-up.at/veranstaltung/inkjet-bioam-bioscaffolds-webinar-16-12-2026",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-16|biz-up.at/veranstaltung/inkjet-bioam-bioscaffolds-webinar-16-12-2026",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "MEDKAP Pitchevent at at ORBIZ Josef",
   "start": "2026-12-16",
   "ende": "2026-12-16",
@@ -1266,6 +1442,30 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-01",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "ROBERTA Auftaktevent Tirol",
+  "start": "2026-12-16",
+  "ende": "2026-12-16",
+  "ort": "Innsbruck",
+  "land": "",
+  "online": false,
+  "url": "https://www.biz-up.at/veranstaltung/roberta-auftaktevent-tirol-16-12-2026",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-16|biz-up.at/veranstaltung/roberta-auftaktevent-tirol-16-12-2026",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-04",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -1617,6 +1817,58 @@
   "entscheidung": ""
  },
  {
+  "titel": "Qualitätssicherung in automotiven Projekten für Projektmanager",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "Marchtrenk",
+  "land": "",
+  "online": false,
+  "url": "https://www.biz-up.at/veranstaltung/qualitaetssicherung-in-automotiven-projekten-fuer-projektmanager-12-01-2027",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-01-12|biz-up.at/veranstaltung/qualitaetssicherung-in-automotiven-projekten-fuer-projektmanager-12-01-2027",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "VäterCampus - Digitale Medien - Fluch oder Segen? Haltung finden statt Verbote erteilen!",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/digitale-medien-fluch-oder-segen-haltung-finden-statt-verbote-erteilen-1",
+  "veranstalter": "",
+  "kurz": "Austausch über den digitalen Alltag von Kindern und Jugendlichen. Welche Gefahren gibt es?\r\n",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-13|haw-landshut.de/veranstaltungen/termin/digitale-medien-fluch-oder-segen-haltung-finden-statt-verbote-erteilen-1",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "PARIS INTERNATIONAL DIVE SHOW",
   "start": "2027-01-17",
   "ende": "2027-01-17",
@@ -1637,6 +1889,56 @@
    "messe-viparis"
   ],
   "zuerst_gesehen": "2026-12-03",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Veranstaltung: Familienführung zur Ausstellung HUMAN NATURE",
+  "start": "2027-01-17",
+  "ende": "2027-01-17",
+  "ort": "Städtische Galerie im Leeren Beutel, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-12-2026_familienfuehrung-zur-ausstellung-human-nature",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-regensburg",
+  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-17|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-12-2026_familienfuehrung-zur-ausstellung-human-nature",
+  "quellen": [
+   "uni-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Digitale Kaffeepause: Cyber Resilience Act – so bereiten Sie sich vor!",
+  "start": "2027-01-26",
+  "ende": "2027-01-26",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/26/1/2027/digitale-kaffeepause-cyber-resilience-act-so-bereiten-sie-sich-vor",
+  "veranstalter": "",
+  "kurz": "Online, 12:30 - 13:00 Uhr",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-26|digitale-oberpfalz.de/news-events/termine/detail/26/1/2027/digitale-kaffeepause-cyber-resilience-act-so-bereiten-sie-sich-vor",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-04",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -1691,6 +1993,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Munich Co-Founder Matching",
+  "start": "2027-02-02",
+  "ende": "2027-02-02",
+  "ort": "gate - Garchinger Technologie- und Gründerzentrum GmbH, Garching bei München",
+  "land": "",
+  "online": false,
+  "url": "https://www.gruenderland.bayern/veranstaltungen/event/munich-co-founder-matching/",
+  "veranstalter": "",
+  "kurz": "Register now!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gruenderland-bayern",
+  "quelle_name": "Gründerland Bayern – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-02|gruenderland.bayern/veranstaltungen/event/munich-co-founder-matching",
+  "quellen": [
+   "gruenderland-bayern"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Online-Infoabend zum berufsbegleitenden Bachelor Betriebswirtschaft (B.A.) inkl. Schnuppervorlesung",
   "start": "2027-02-02",
   "ende": "2027-02-02",
@@ -1739,6 +2067,102 @@
   "entscheidung": ""
  },
  {
+  "titel": "Online-Infoveranstaltung zum berufsbegleitenden Bachelor Evidence Based Practice Pflege (B.Sc.)",
+  "start": "2027-02-02",
+  "ende": "2027-02-02",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-infoveranstaltung-zum-berufsbegleitenden-bachelor-evidence-based-practice-pflege",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "oth-regensburg",
+  "quelle_name": "OTH Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-02|oth-regensburg.de/termine/detailansicht/online-infoveranstaltung-zum-berufsbegleitenden-bachelor-evidence-based-practice-pflege",
+  "quellen": [
+   "oth-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Online-Infoveranstaltung zum berufsbegleitenden Bachelor Pflegemanagement (B.A.)",
+  "start": "2027-02-02",
+  "ende": "2027-02-02",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-infoveranstaltung-zum-berufsbegleitenden-bachelor-pflegemanagement",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "oth-regensburg",
+  "quelle_name": "OTH Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-02|oth-regensburg.de/termine/detailansicht/online-infoveranstaltung-zum-berufsbegleitenden-bachelor-pflegemanagement",
+  "quellen": [
+   "oth-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Businessplan Basic",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/businessplan-basic-%28169%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/businessplan-basic-%28169%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Insurance & provision for your company and yourself (EN)",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/insurance-provision-for-your-company-and-yourself-en-%2819%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/index.php/en/events/insurance-provision-for-your-company-and-yourself-en-%2819%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Introduction à la génération de prospects",
   "start": "2027-02-13",
   "ende": "2027-02-13",
@@ -1759,6 +2183,32 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-01",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Wie gründe ich eine Firma",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/wie-gruende-ich-eine-firma-%289%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/wie-gruende-ich-eine-firma-%289%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-04",
   "erfasst_als": null,
   "entscheidung": ""
  },
