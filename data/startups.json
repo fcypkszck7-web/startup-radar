@@ -2439,6 +2439,53 @@
   "letzte_runde": null
  },
  {
+  "region": "Deutschland",
+  "land": "DE",
+  "relevanz": 2,
+  "aufwand": 3,
+  "geprueft": "2026-12-07",
+  "investoren_weitere": [],
+  "herkunft": "websuche",
+  "id": "andercore",
+  "name": "Andercore",
+  "sitz": "Berlin",
+  "loesung": "KI-gestützte Handelsplattform, die Industriegüter international einkauft und an Abnehmer in Europa weiterverkauft.",
+  "branchen": [
+   "Logistik & Handel",
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "reifegrad": "Series B",
+  "finanzierung": "40 Mio. US-$ Series B (Feb. 2026)",
+  "quelle": "https://pulse2.com/andercore-40-million-series-b-closed-for-industrial-trade-platform",
+  "gruendung": "",
+  "suchfeld": "",
+  "mehrwert": "",
+  "anbindung": "",
+  "kooperation": "",
+  "website": null,
+  "geo": [
+   52.52,
+   13.405
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [
+   "Atomico",
+   "Project A",
+   "Inven Capital"
+  ],
+  "runden_ids": [
+   "andercore-series-b-2026"
+  ],
+  "letzte_runde": {
+   "datum": "2026-02-11",
+   "runde": "Series B",
+   "betrag": "40 Mio. US-$"
+  }
+ },
+ {
   "id": "co2materials",
   "name": "CO2Materials",
   "sitz": "Rülzheim",
@@ -3207,6 +3254,40 @@
    47.563,
    7.6
   ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
+  "region": "Deutschland",
+  "land": "DE",
+  "relevanz": 2,
+  "aufwand": 3,
+  "geprueft": "2026-12-07",
+  "investoren_weitere": [],
+  "herkunft": "websuche",
+  "id": "etalytics",
+  "name": "etalytics",
+  "sitz": "Darmstadt",
+  "loesung": "KI-Plattform, die den Energieeinsatz in energieintensiven Industrieanlagen analysiert und optimiert.",
+  "branchen": [
+   "Energie & Solar",
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "reifegrad": "Series A",
+  "finanzierung": "Series A auf 16 Mio. € erweitert (Okt. 2025), Lead M12",
+  "website": "https://etalytics.com",
+  "quelle": "https://hessian.ai/ai-startup-etalytics-secures-e16-million-series-a-with-strategic-investment-from-microsofts-m12/",
+  "gruendung": "",
+  "suchfeld": "",
+  "mehrwert": "",
+  "anbindung": "",
+  "kooperation": "",
+  "geo": null,
   "prioritaet": "C",
   "quickwin": false,
   "fokus": false,
@@ -5153,6 +5234,40 @@
    50.7753,
    6.0839
   ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
+  "region": "Deutschland",
+  "land": "DE",
+  "relevanz": 1,
+  "aufwand": 3,
+  "geprueft": "2026-12-07",
+  "investoren_weitere": [],
+  "herkunft": "websuche",
+  "id": "waku-robotics",
+  "name": "WAKU Robotics",
+  "sitz": "Radeberg",
+  "loesung": "Software zur Wartung und Verwaltung mobiler Roboter in der Intralogistik sowie Vergleichsplattform für Robotiklösungen.",
+  "branchen": [
+   "Logistik & Handel",
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "website": "https://waku-robotics.com",
+  "quelle": "https://silicon-saxony.de/mitglieder/waku-robotics-gmbh/",
+  "gruendung": "",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "geo": null,
   "prioritaet": "C",
   "quickwin": false,
   "fokus": false,

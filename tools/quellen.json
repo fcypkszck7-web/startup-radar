@@ -1391,8 +1391,9 @@
    "region": "Europa",
    "typ": "Messegelände",
    "url": "https://www.iegexpo.it/it/calendario-manifestazioni",
-   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
-   "rendern": true
+   "notiz": "2026-12-07: HTTP 403 seit 04.12. (Abruf gesperrt) – deaktiviert, Ecomondo/KEY u. a. per Websuche abdecken",
+   "rendern": true,
+   "aktiv": false
   },
   {
    "id": "messe-ifema",
@@ -1476,8 +1477,8 @@
    "art": "events",
    "region": "Europa",
    "typ": "Messegelände",
-   "url": "https://www.pvaexpo.cz/en/events",
-   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "url": "https://pvaexpo.cz/en/fair-calendar",
+   "notiz": "Europa-Erweiterung: wichtige Messen; 2026-12-07 URL korrigiert (alte Kalenderseite 404)",
    "folge": "/en/event/\\d+"
   },
   {
