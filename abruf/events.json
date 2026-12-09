@@ -1,75 +1,5 @@
 [
  {
-  "titel": "Christmas Party World 2026 - Day 11",
-  "start": "2026-12-07",
-  "ende": "2026-12-07",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-07|thenec.co.uk/events/christmas-party-world-2026",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "ultimate-demo-day-2026",
-  "entscheidung": ""
- },
- {
-  "titel": "Mitgliederversammlung des THD-Fördervereins",
-  "start": "2026-12-07",
-  "ende": "2026-12-07",
-  "ort": "Deggendorf",
-  "land": "",
-  "online": false,
-  "url": "https://www.th-deg.de/de/veranstaltung?id=44290128",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "thd-events",
-  "quelle_name": "TH Deggendorf – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-07|th-deg.de/de/veranstaltung",
-  "quellen": [
-   "thd-events"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
-  "entscheidung": "abgelehnt: interne Gremiensitzung"
- },
- {
-  "titel": "Winter Funland - Day 3",
-  "start": "2026-12-07",
-  "ende": "2026-12-07",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-07|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "Aufzeichnung: Innendämmung beim Fachwerk – energetische und bauphysikalische Herausforderungen",
   "start": "2026-12-08",
   "ende": "2026-12-08",
@@ -96,30 +26,6 @@
   "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
  },
  {
-  "titel": "Boyond English: Cross-Linguistic Perspectives on Language Processing",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/boyond-english-cross-linguistic-perspectives-on-language-processing",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-passau",
-  "quelle_name": "Universität Passau – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-08|uni-passau.de/veranstaltungskalender/detail/event/boyond-english-cross-linguistic-perspectives-on-language-processing",
-  "quellen": [
-   "uni-passau"
-  ],
-  "zuerst_gesehen": "2026-12-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
- },
- {
   "titel": "Christmas Party World 2026 - Day 12",
   "start": "2026-12-08",
   "ende": "2026-12-08",
@@ -141,156 +47,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "ultimate-demo-day-2026",
   "entscheidung": ""
- },
- {
-  "titel": "Company Mission to Morocco 2026 – Sardinian SMEs Exploring International Business and Partnership Opportunities",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://een.ec.europa.eu/events/company-mission-morocco-2026-sardinian-smes-exploring-international-business-and-partnership",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "een-events",
-  "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-08|een.ec.europa.eu/events/company-mission-morocco-2026-sardinian-smes-exploring-international-business-and-partnership",
-  "quellen": [
-   "een-events"
-  ],
-  "zuerst_gesehen": "2026-12-05",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Cybersecurity Region Stuttgart Meetup | 2026.12 @ WRS",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Das Gutbrod",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-12/",
-  "veranstalter": "",
-  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2026-12-08|wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-12",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": "cybersecurity-region-stuttgart-meetup-2026-12-wrs-2026",
-  "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-2026-12-wrs-2026"
- },
- {
-  "titel": "Cybersecurity Region Stuttgart Meetup | 2026.12 @ WRS",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Stuttgart",
-  "land": "",
-  "online": false,
-  "url": "https://it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-12/",
-  "veranstalter": "IT Region Stuttgart",
-  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "it-region-stuttgart",
-  "quelle_name": "IT-Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2026-12-08|it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-12",
-  "quellen": [
-   "it-region-stuttgart"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "cybersecurity-region-stuttgart-meetup-2026-12-wrs-2026",
-  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
- },
- {
-  "titel": "EXTERN SAENA ERFA",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Online",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/extern-saena-erfa/",
-  "veranstalter": "",
-  "kurz": "Die SAENA lädt zum Erfahrungsaustausch aktueller Themen der Gebäudeenergieberater. Dabei spricht sie ihre Netzwerkpartner aus der Energieeffizienz-Expertenliste für Förderprogramme des […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Energie & Solar"
-  ],
-  "schluessel": "2026-12-08|gih.de/veranstaltung/extern-saena-erfa",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "extern-saena-erfa-2026",
-  "entscheidung": "aufgenommen: extern-saena-erfa-2026"
- },
- {
-  "titel": "Einstiegsseminar für Existenzgründer im Handwerk in Ingolstadt",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Bildungszentrum Ingolstadt, Ingolstadt",
-  "land": "",
-  "online": false,
-  "url": "https://www.hwk-muenchen.de/termine/einstiegsseminar-fuer-existenzgruender-im-handwerk-in-ingolstadt-74,0,evedetail.html?eve=5132",
-  "veranstalter": "Existenzgründungsberatung der Handwerkskammer für München und Oberbayern",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "hwk-muenchen",
-  "quelle_name": "Handwerkskammer für München und Oberbayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Handwerk",
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-08|hwk-muenchen.de/termine/einstiegsseminar-fuer-existenzgruender-im-handwerk-in-ingolstadt-74,0,evedetail.html",
-  "quellen": [
-   "hwk-muenchen"
-  ],
-  "zuerst_gesehen": "2026-11-20",
-  "erfasst_als": "einstiegsseminar-fuer-existenzgruender-im-handwerk-in-ingols-2026",
-  "entscheidung": "aufgenommen: einstiegsseminar-fuer-existenzgruender-im-handwerk-in-ingols-2026"
- },
- {
-  "titel": "English Tutorial: US Reimbursement Strategy – Getting Paid After FDA",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/8/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3",
-  "veranstalter": "",
-  "kurz": "Online, 16:00-17:00 Uhr",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-08|digitale-oberpfalz.de/news-events/termine/detail/8/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-11-17",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "English Tutorial: US Reimbursement Strategy – Getting Paid After FDA",
@@ -317,485 +73,28 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
+  "titel": "English Tutorial: US Reimbursement Strategy – Getting Paid After FDA",
   "start": "2026-12-08",
   "ende": "2026-12-08",
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-317485629",
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/8/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3",
   "veranstalter": "",
-  "kurz": "Startup meetup Online",
-  "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-08|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-317485629",
-  "quellen": [
-   "dev-events-at"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Geschäftsmodell und Business Plan (Business Model Canvas, Lean Canvas, Business Plan, SWOT (finales USP) – STARTUP xpress CURRICULUM Advanced",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "AI xpress",
-  "land": "",
-  "online": false,
-  "url": "https://www.startup-region-stuttgart.de/termine/geschaeftsmodell-und-business-plan-business-model-canvas-lean-canvas-business-plan-swot-finales-usp-startup-xpress-curriculum-advanced/",
-  "veranstalter": "",
-  "kurz": "Mit einem überzeugenden Geschäftskonzept werden die Weichen für einen guten Start in die Selbstständigkeit gelegt.",
-  "methode": "json-ld",
-  "quelle_id": "startup-region-stuttgart",
-  "quelle_name": "Start-up-Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-08|startup-region-stuttgart.de/termine/geschaeftsmodell-und-business-plan-business-model-canvas-lean-canvas-business-plan-swot-finales-usp-startup-xpress-curriculum-advanced",
-  "quellen": [
-   "startup-region-stuttgart"
-  ],
-  "zuerst_gesehen": "2026-11-30",
-  "erfasst_als": "startup-xpress-curriculum-advanced-geschaeftsmodell-und-busi-2026",
-  "entscheidung": ""
- },
- {
-  "titel": "Helden der Transformation – Unternehmen zeigen, wie Wandel gelingt",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Nürnberg",
-  "land": "",
-  "online": false,
-  "url": "https://www.bayern-innovativ.de/events-termine/mobilitaet/detail/helden-der-transformation-unternehmen-zeigen-wie-wandel-gelingt/",
-  "veranstalter": "",
-  "kurz": "Helden der Transformation zeigt anhand konkreter Praxisbeispiele, wie bayerische Unternehmen den Wandel in der Mobilitäts- und Zulieferwirtschaft erfolgreich gestalten. Die Veranstaltung bietet Impulse zu Innovation und ",
+  "kurz": "Online, 16:00-17:00 Uhr",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "bayern-innovativ",
-  "quelle_name": "Bayern Innovativ – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-08|bayern-innovativ.de/events-termine/mobilitaet/detail/helden-der-transformation-unternehmen-zeigen-wie-wandel-gelingt",
-  "quellen": [
-   "bayern-innovativ"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "helden-der-transformation-unternehmen-zeigen-wie-wandel-geli-2026",
-  "entscheidung": "aufgenommen: helden-der-transformation-unternehmen-zeigen-wie-wandel-geli-2026"
- },
- {
-  "titel": "Helden der Transformation – Unternehmen zeigen, wie Wandel gelingt",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Nürnberg",
-  "land": "",
-  "online": false,
-  "url": "https://www.bayern-innovativ.de/events-termine/transformation/detail/helden-der-transformation-unternehmen-zeigen-wie-wandel-gelingt/",
-  "veranstalter": "",
-  "kurz": "Helden der Transformation zeigt anhand konkreter Praxisbeispiele, wie bayerische Unternehmen den Wandel in der Mobilitäts- und Zulieferwirtschaft erfolgreich gestalten. Die Veranstaltung bietet Impulse zu Innovation und ",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bayern-innovativ",
-  "quelle_name": "Bayern Innovativ – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-08|bayern-innovativ.de/events-termine/transformation/detail/helden-der-transformation-unternehmen-zeigen-wie-wandel-gelingt",
-  "quellen": [
-   "bayern-innovativ"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": "helden-der-transformation-unternehmen-zeigen-wie-wandel-geli-2026",
-  "entscheidung": ""
- },
- {
-  "titel": "How to Fund Your AI Startup: Ask an Investor Anything",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://dev.events/conferences/how-to-fund-your-ai-startup-ask-an-investor-anything-317657068",
-  "veranstalter": "",
-  "kurz": "Startup meetup Online",
-  "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [
-   "Gründung & Innovation",
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2026-12-08|dev.events/conferences/how-to-fund-your-ai-startup-ask-an-investor-anything-317657068",
-  "quellen": [
-   "dev-events-at"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "How to Land a Job in 2027: Build Your Strategy for the New YearD",
-  "start": "2026-12-08",
-  "ende": "2026-12-09",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://dev.events/conferences/how-to-land-a-job-in-2027-build-your-strategy-for-the-new-year-d-317436976",
-  "veranstalter": "",
-  "kurz": "Startup meetup Online",
-  "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-08|dev.events/conferences/how-to-land-a-job-in-2027-build-your-strategy-for-the-new-year-d-317436976",
-  "quellen": [
-   "dev-events-at"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "KI-Agenten sicher einsetzen: Schutzmechanismen testen und Schwachstellen erkennen",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "online auf Englisch",
-  "land": "",
-  "online": false,
-  "url": "https://www.startup-region-stuttgart.de/termine/ki-agenten-sicher-einsetzen-schutzmechanismen-testen-und-schwachstellen-erkennen/",
-  "veranstalter": "",
-  "kurz": "Wie können Unternehmen KI-Agenten sicher in ihre Geschäftsprozesse integrieren? Das Webinar richtet sich insbesondere an Startups und KMU, die KI-Agenten entwickeln, einkaufen oder in ihre Geschäftsabläufe einbinden möch",
-  "methode": "json-ld",
-  "quelle_id": "startup-region-stuttgart",
-  "quelle_name": "Start-up-Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten",
-   "Logistik & Handel",
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-08|startup-region-stuttgart.de/termine/ki-agenten-sicher-einsetzen-schutzmechanismen-testen-und-schwachstellen-erkennen",
-  "quellen": [
-   "startup-region-stuttgart"
-  ],
-  "zuerst_gesehen": "2026-12-04",
-  "erfasst_als": "ki-agenten-sicher-einsetzen-schutzmechanismen-testen-und-sch-2026",
-  "entscheidung": "aufgenommen: ki-agenten-sicher-einsetzen-schutzmechanismen-testen-und-sch-2026"
- },
- {
-  "titel": "Nachhaltigkeitsmanagement Informationsveranstaltung zum Kompetenzmodul",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/nachhaltigkeitsmanagement-informationsveranstaltung-zum-kompetenzmodul",
-  "veranstalter": "",
-  "kurz": "Onlineveranstaltung",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Material & Kreislauf"
-  ],
-  "schluessel": "2026-12-08|haw-landshut.de/veranstaltungen/termin/nachhaltigkeitsmanagement-informationsveranstaltung-zum-kompetenzmodul",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
- },
- {
-  "titel": "Online-Infosnack zum berufsbegleitenden Bachelor Betriebswirtschaft",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "online",
-  "land": "",
-  "online": false,
-  "url": "https://www.hwkno.de/termine/online-infosnack-zum-berufsbegleitenden-bachelor-betriebswirtschaft-76,0,evedetail.html?eve=1857",
-  "veranstalter": "Ostbayerische Technische Hochschule Regensburg (OTH)",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "hwkno",
-  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2026-12-08|hwkno.de/termine/online-infosnack-zum-berufsbegleitenden-bachelor-betriebswirtschaft-76,0,evedetail.html",
+  "schluessel": "2026-12-08|digitale-oberpfalz.de/news-events/termine/detail/8/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3",
   "quellen": [
-   "hwkno"
+   "dgo-termine"
   ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
- },
- {
-  "titel": "Online-Infosnack zum berufsbegleitenden Bachelor Betriebswirtschaft (B.A.)",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-bachelor-betriebswirtschaft",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "oth-regensburg",
-  "quelle_name": "OTH Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-08|oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-bachelor-betriebswirtschaft",
-  "quellen": [
-   "oth-regensburg"
-  ],
-  "zuerst_gesehen": "2026-11-19",
+  "zuerst_gesehen": "2026-11-17",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "Philosophisches Café – Die gut erzogene Maschine: Kann KI einen guten Charakter haben?",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.oth-regensburg.de/termine/detailansicht/philosophisches-cafe-die-gut-erzogene-maschine-kann-ki-einen-guten-charakter-haben",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "oth-regensburg",
-  "quelle_name": "OTH Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2026-12-08|oth-regensburg.de/termine/detailansicht/philosophisches-cafe-die-gut-erzogene-maschine-kann-ki-einen-guten-charakter-haben",
-  "quellen": [
-   "oth-regensburg"
-  ],
-  "zuerst_gesehen": "2026-11-30",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Fachbezug zu den Branchen"
- },
- {
-  "titel": "Photovoltaikanlagen auf Dächern mit Abdichtungen: Was muss aus Sicht des Brandschutzes beachtet werden? mit IVPU",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Online über GoTo Webinar",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/photovoltaikanlagen-auf-daechern-mit-abdichtungen-was-muss-aus-sicht-des-brandschutzes-beachtet-werden/",
-  "veranstalter": "",
-  "kurz": "Der Ausbau der solaren Stromerzeugung auf oder an Gebäuden ist ökonomisch und ökologisch geboten, wirft aber Fragen hinsichtlich des Brandschutzes […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Energie & Solar",
-   "Dach & Gebäudehülle"
-  ],
-  "schluessel": "2026-12-08|gih.de/veranstaltung/photovoltaikanlagen-auf-daechern-mit-abdichtungen-was-muss-aus-sicht-des-brandschutzes-beachtet-werden",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "photovoltaikanlagen-auf-daechern-mit-abdichtungen-was-muss-a-2026",
-  "entscheidung": "aufgenommen: photovoltaikanlagen-auf-daechern-mit-abdichtungen-was-muss-a-2026"
- },
- {
-  "titel": "Ringvorlesung Legal Tech - KI auf beiden Seiten des Richtertischs – der Zivilprozess im Zeitalter generierter Schriftsätze",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-passau",
-  "quelle_name": "Universität Passau – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2026-12-08|uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze",
-  "quellen": [
-   "uni-passau"
-  ],
-  "zuerst_gesehen": "2026-12-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
- },
- {
-  "titel": "STARTUP xpress CURRICULUM Advanced: Geschäftsmodell und Businessplan",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "AI xpress",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-geschaftsmodell26-2/",
-  "veranstalter": "",
-  "kurz": "Präsenz-Workshop für Startups",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-08|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-geschaftsmodell26-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "startup-xpress-curriculum-advanced-geschaeftsmodell-und-busi-2026",
-  "entscheidung": ""
- },
- {
-  "titel": "STARTUP xpress CURRICULUM Advanced: Geschäftsmodell und Businessplan",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "AI xpress, 71032 Böblingen",
-  "land": "",
-  "online": false,
-  "url": "https://it.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-geschaftsmodell26-2/",
-  "veranstalter": "IT Region Stuttgart",
-  "kurz": "Präsenz-Workshop für Startups",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "it-region-stuttgart",
-  "quelle_name": "IT-Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation",
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2026-12-08|it.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-geschaftsmodell26-2",
-  "quellen": [
-   "it-region-stuttgart"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": "startup-xpress-curriculum-advanced-geschaeftsmodell-und-busi-2026",
-  "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-geschaeftsmodell-und-busi-2026"
- },
- {
-  "titel": "Solarplaza Summit | Energy Storage Germany",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Attendees",
-  "land": "",
-  "online": true,
-  "url": "https://www.solarplaza.com/event/solarplaza-summit-energy-storage-germany/",
-  "veranstalter": "",
-  "kurz": "\n  \n    Looking for industry insights and exclusive content from expert speakers? Join our\n    upcoming\n    event Solarplaza Summit Energy Storage Germany! Get ahead of the curve and reconnect with the industry's top lea",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "solarplaza-events",
-  "quelle_name": "Solarplaza – Konferenzen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Energie & Solar",
-   "Industrie & Fertigung"
-  ],
-  "schluessel": "2026-12-08|solarplaza.com/event/solarplaza-summit-energy-storage-germany",
-  "quellen": [
-   "solarplaza-events"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "solarplaza-summit-energy-storage-germany-2026",
-  "entscheidung": "aufgenommen: solarplaza-summit-energy-storage-germany-2026"
- },
- {
-  "titel": "Stammtisch Karlsruhe",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Weihnachtsmarkt Durlach",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/stammtisch-karlsruhe-12/",
-  "veranstalter": "",
-  "kurz": "Das Stammtisch-Treffen bietet Gelegenheit zum gegenseitigen Kennenlernen, für Diskussionen und zum Erfahrungsaustausch. Diese Runde ist für alle Fragen und Anliegen […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-08|gih.de/veranstaltung/stammtisch-karlsruhe-12",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "stammtisch-karlsruhe-2026-1208",
-  "entscheidung": "aufgenommen: stammtisch-karlsruhe-2026-1208"
- },
- {
-  "titel": "Veranstaltung: MBA Controlling - Nächster Studienstart April 27",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "Vielberth Gebäude",
-  "land": "",
-  "online": false,
-  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/08-12-2026_mba-controlling-naechster-studienstart-april-27",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-regensburg",
-  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-08|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/08-12-2026_mba-controlling-naechster-studienstart-april-27",
-  "quellen": [
-   "uni-regensburg"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
- },
- {
-  "titel": "Veranstaltung: School Systems Worldwide",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "online via Zoom",
-  "land": "",
-  "online": true,
-  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/08-12-2026_school-systems-worldwide-5",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-regensburg",
-  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-08|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/08-12-2026_school-systems-worldwide-5",
-  "quellen": [
-   "uni-regensburg"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
  },
  {
   "titel": "Webinar: Effizient fördern, richtig beraten: Die neue BEG im Überblick",
@@ -845,158 +144,6 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
-  "titel": "Women of Tech im Ländle: XMAS Special",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "men of Tech im Ländle: XMAS Special",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/women-of-tech-im-laendle-2/",
-  "veranstalter": "",
-  "kurz": "Punsch & Prompting: Mit Mut die eigene Zukunft gestalten mit dem Women of Tech im Ländle XMAS Special.",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-08|wrs.region-stuttgart.de/termine/women-of-tech-im-laendle-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Women of Tech im Ländle: XMAS Special",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "men of Tech im ...Women ...",
-  "land": "",
-  "online": false,
-  "url": "https://it.region-stuttgart.de/termine/women-of-tech-im-laendle-2/",
-  "veranstalter": "IT Region Stuttgart",
-  "kurz": "Punsch & Prompting: Mit Mut die eigene Zukunft gestalten mit dem Women of Tech im Ländle XMAS Special.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "it-region-stuttgart",
-  "quelle_name": "IT-Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2026-12-08|it.region-stuttgart.de/termine/women-of-tech-im-laendle-2",
-  "quellen": [
-   "it-region-stuttgart"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Zeitmanagement & Task Force Management (ALTEN GmbH)",
-  "start": "2026-12-08",
-  "ende": "2026-12-08",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/workshop-zeitmanagement-task-force-management-alten-gmbh",
-  "veranstalter": "",
-  "kurz": "Effizienter arbeiten, wenn es zählt. Für alle, die mehr Struktur, weniger Stress und echte Lösungen für ihre täglichen Herausforderungen wollen.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-08|haw-landshut.de/veranstaltungen/termin/workshop-zeitmanagement-task-force-management-alten-gmbh",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-11-24",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "ALBANIA & TÜRKİYE CONSTRUCTION AND BUILDING MATERIALS B2B MEETING",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://een.ec.europa.eu/events/albania-turkiye-construction-and-building-materials-b2b-meeting",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "een-events",
-  "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Bau & Immobilien",
-   "Material & Kreislauf"
-  ],
-  "schluessel": "2026-12-09|een.ec.europa.eu/events/albania-turkiye-construction-and-building-materials-b2b-meeting",
-  "quellen": [
-   "een-events"
-  ],
-  "zuerst_gesehen": "2026-12-08",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Aufzeichnung: Wärmebrücken am Fensteranschluss",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://events.gentner.de/de/aufzeichnung-waermebruecken-am-fensteranschluss",
-  "veranstalter": "Gentner Events",
-  "kurz": "Fenstereinbau und -tausch sind komplex: Das GEB-Webinar zeigt Planung, Bauphysik, Luftdichtheit und Praxis-Tipps vom Profi mit Franz Freundorfer.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gentner-events",
-  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Dach & Gebäudehülle"
-  ],
-  "schluessel": "2026-12-09|events.gentner.de/de/aufzeichnung-waermebruecken-am-fensteranschluss",
-  "quellen": [
-   "gentner-events"
-  ],
-  "zuerst_gesehen": "2026-12-08",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Beyond the Deal: How HealthTech Startups Can Build Successful Distribution Partnerships",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "Healthtechpark, Rütistrasse 14, 8952 Schlieren",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/beyond-the-deal-how-healthtech-startups-can-build-successful-distribution-partnerships",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-09|startupticker.ch/en/events/beyond-the-deal-how-healthtech-startups-can-build-successful-distribution-partnerships",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "Christmas Party World 2026 - Day 13",
   "start": "2026-12-09",
   "ende": "2026-12-09",
@@ -1018,56 +165,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "ultimate-demo-day-2026",
   "entscheidung": ""
- },
- {
-  "titel": "Deadline REPIC",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "Startup Camp India",
-  "land": "",
-  "online": false,
-  "url": "https://www.startupticker.ch/en/events/deadline-repic",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-09|startupticker.ch/en/events/deadline-repic",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Fristhinweis ohne Veranstaltung"
- },
- {
-  "titel": "ERFA Business Software 4. Treffen - die Rolle von KI & Cyber Security im Kontext der Business Software",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "Linz",
-  "land": "",
-  "online": false,
-  "url": "https://www.biz-up.at/veranstaltung/erfa-business-software-4-treffen-die-rolle-von-ki-cyber-security-im-kontext-der-business-software-09-12-2026",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "business-upper-austria",
-  "quelle_name": "Business Upper Austria – Veranstaltungen",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2026-12-09|biz-up.at/veranstaltung/erfa-business-software-4-treffen-die-rolle-von-ki-cyber-security-im-kontext-der-business-software-09-12-2026",
-  "quellen": [
-   "business-upper-austria"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": "erfa-business-software-4-treffen-die-rolle-von-ki-cyber-secu-2026",
-  "entscheidung": "aufgenommen: erfa-business-software-4-treffen-die-rolle-von-ki-cyber-secu-2026"
  },
  {
   "titel": "Energieberatung von Wohnungseigentümergemeinschaften",
@@ -1094,30 +191,6 @@
   "zuerst_gesehen": "2026-12-01",
   "erfasst_als": "energieberatung-von-wohnungseigentuemergemeinschaften-2026",
   "entscheidung": "aufgenommen: energieberatung-von-wohnungseigentuemergemeinschaften-2026"
- },
- {
-  "titel": "Fördersprechtag OÖ: Förderinformation im Einzelgespräch",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "Linz",
-  "land": "",
-  "online": false,
-  "url": "https://www.biz-up.at/veranstaltung/foerdersprechtag-ooe-foerderinformation-im-einzelgespraech-09-12-2026",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "business-upper-austria",
-  "quelle_name": "Business Upper Austria – Veranstaltungen",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-09|biz-up.at/veranstaltung/foerdersprechtag-ooe-foerderinformation-im-einzelgespraech-09-12-2026",
-  "quellen": [
-   "business-upper-austria"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Einzelberatung, keine Veranstaltung"
  },
  {
   "titel": "Global Classrooms - educational journeys: Schooling in Kenya",
@@ -1167,54 +240,6 @@
   "zuerst_gesehen": "2026-12-04",
   "erfasst_als": "gruenderstammtisch-stuttgart-ein-zwangloses-treffen-fuer-gru-2026-1209",
   "entscheidung": "aufgenommen: gruenderstammtisch-stuttgart-ein-zwangloses-treffen-fuer-gru-2026-1209"
- },
- {
-  "titel": "IP Workshop di base",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "A distanza",
-  "land": "",
-  "online": false,
-  "url": "https://www.startupticker.ch/en/events/ip-workshop-di-base-%283%29",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-09|startupticker.ch/en/events/ip-workshop-di-base-%283%29",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
- },
- {
-  "titel": "Ideen von Anfang an clever schützen: So sicherst Du Dir Marken, Designs und Patente",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "Online",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/index.php/en/events/ideen-von-anfang-an-clever-schuetzen-so-sicherst-du-dir-marken-designs-und-patente",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-09|startupticker.ch/index.php/en/events/ideen-von-anfang-an-clever-schuetzen-so-sicherst-du-dir-marken-designs-und-patente",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
   "titel": "Informationen zur Existenzgründung (Esslingen)",
@@ -1317,60 +342,6 @@
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
-  "titel": "KI meets KMU - Von der Idee zur Anwendung - Mehrwert durch KI in der Produktion schaffen",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.bayern-innovativ.de/events-termine/produktion/detail/ki-meets-kmu-dez2026/",
-  "veranstalter": "",
-  "kurz": "In diesem Workshop wird die KI entmystifiziert und als das nützliche Werkzeug mit den Ecken, Kanten und Grenzen vorgestellt, das es ist. Jetzt mehr erfahren!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bayern-innovativ",
-  "quelle_name": "Bayern Innovativ – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Software, KI & Daten",
-   "Industrie & Fertigung"
-  ],
-  "schluessel": "2026-12-09|bayern-innovativ.de/events-termine/produktion/detail/ki-meets-kmu-dez2026",
-  "quellen": [
-   "bayern-innovativ"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "ki-meets-kmu-von-der-idee-zur-anwendung-mehrwert-durch-ki-in-2026",
-  "entscheidung": "aufgenommen: ki-meets-kmu-von-der-idee-zur-anwendung-mehrwert-durch-ki-in-2026"
- },
- {
-  "titel": "KI meets KMU - Von der Idee zur Anwendung - Mehrwert durch KI in der Produktion schaffen",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.bayern-innovativ.de/events-termine/digitalisierung/detail/ki-meets-kmu-dez2026/",
-  "veranstalter": "",
-  "kurz": "In diesem Workshop wird die KI entmystifiziert und als das nützliche Werkzeug mit den Ecken, Kanten und Grenzen vorgestellt, das es ist. Jetzt mehr erfahren!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bayern-innovativ",
-  "quelle_name": "Bayern Innovativ – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Software, KI & Daten",
-   "Industrie & Fertigung"
-  ],
-  "schluessel": "2026-12-09|bayern-innovativ.de/events-termine/digitalisierung/detail/ki-meets-kmu-dez2026",
-  "quellen": [
-   "bayern-innovativ"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "ki-meets-kmu-von-der-idee-zur-anwendung-mehrwert-durch-ki-in-2026",
-  "entscheidung": "abgelehnt: doppelt gemeldet (gleicher Termin unter zwei Rubriken)"
- },
- {
   "titel": "Keen to be Green: Was treibt uns an? Mobilität und alternative Kraftstoffe im Praxistest",
   "start": "2026-12-09",
   "ende": "2026-12-09",
@@ -1390,30 +361,6 @@
    "wrs-termine"
   ],
   "zuerst_gesehen": "2026-12-04",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Meet the Netherlands: Matchmaking at the Netherlands Pavilion at Semicon Japan 2026",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://een.ec.europa.eu/events/meet-netherlands-matchmaking-netherlands-pavilion-semicon-japan-2026",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "een-events",
-  "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-09|een.ec.europa.eu/events/meet-netherlands-matchmaking-netherlands-pavilion-semicon-japan-2026",
-  "quellen": [
-   "een-events"
-  ],
-  "zuerst_gesehen": "2026-12-05",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -1612,33 +559,6 @@
   "entscheidung": "aufgenommen: start-up-basics-gewerbesteuer-umsatzsteuer-und-co-2026"
  },
  {
-  "titel": "Startup im Handwerk",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "Schleifenstraße 57, 1/2, Königsbrunn",
-  "land": "",
-  "online": true,
-  "url": "https://www.gruenderland.bayern/veranstaltungen/event/startup-im-handwerk-6/",
-  "veranstalter": "",
-  "kurz": "Ein Start-Up zu gründen ist nicht schwer! Es erfolgreich zu tun schon! Damit Sie richtig durchstarten können, gilt es einiges zu beachten. ",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gruenderland-bayern",
-  "quelle_name": "Gründerland Bayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation",
-   "Handwerk"
-  ],
-  "schluessel": "2026-12-09|gruenderland.bayern/veranstaltungen/event/startup-im-handwerk-6",
-  "quellen": [
-   "gruenderland-bayern"
-  ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "einstiegsseminar-fuer-existenzgruender-im-handwerk-in-ingols-2026",
-  "entscheidung": ""
- },
- {
   "titel": "Startup im Handwerk - frag uns einfach!",
   "start": "2026-12-09",
   "ende": "2026-12-09",
@@ -1696,32 +616,6 @@
   "ort": "sind diesbezüglich eure Stärken und Schwächen?",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/9/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3-1-1",
-  "veranstalter": "",
-  "kurz": "Online, 13:30 - 14:30 Uhr",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-09|digitale-oberpfalz.de/news-events/termine/detail/9/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3-1-1",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-11-17",
-  "erfasst_als": "tutorial-pitchen-vor-investoren-deine-startup-story-2026",
-  "entscheidung": "abgelehnt: Dublette (gleicher Termin, andere Quelle/Rubrik)"
- },
- {
-  "titel": "Tutorial: Pitchen vor Investoren – deine Startup-Story",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "sind diesbezüglich eure Stärken und Schwächen?",
-  "land": "",
-  "online": true,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/9/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3-1-1",
   "veranstalter": "",
   "kurz": "Online, 13:30 - 14:30 Uhr",
@@ -1740,32 +634,6 @@
   "zuerst_gesehen": "2026-11-19",
   "erfasst_als": "tutorial-pitchen-vor-investoren-deine-startup-story-2026",
   "entscheidung": "aufgenommen: tutorial-pitchen-vor-investoren-deine-startup-story-2026"
- },
- {
-  "titel": "Venture Briefing @ ZHdK",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "ZHdK, Toni Areal, Pfingstweidstrasse 96, 8005 Zurich",
-  "land": "",
-  "online": false,
-  "url": "https://www.startupticker.ch/en/events/venture-briefing-at-zhdk",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-09|startupticker.ch/en/events/venture-briefing-at-zhdk",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": "venture-briefing-zhdk-2026",
-  "entscheidung": "aufgenommen: venture-briefing-zhdk-2026"
  },
  {
   "titel": "Veranstaltung: Sprache - die BAS!S für Inklusion",
@@ -1792,30 +660,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
  },
  {
-  "titel": "Versicherung und Vorsorge für deine Firma und für dich",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "Online",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/index.php/en/events/versicherung-und-vorsorge-fuer-deine-firma-und-fuer-dich-%282%29",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-09|startupticker.ch/index.php/en/events/versicherung-und-vorsorge-fuer-deine-firma-und-fuer-dich-%282%29",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
- },
- {
   "titel": "Vortragsreihe: „Wie schreibe ich gute Klausuren?“",
   "start": "2026-12-09",
   "ende": "2026-12-09",
@@ -1838,32 +682,6 @@
   "zuerst_gesehen": "2026-12-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: hochschulinterne Veranstaltung"
- },
- {
-  "titel": "Webinar: GW-Thementag Fenstersanierung trifft Vakuumglas",
-  "start": "2026-12-09",
-  "ende": "2026-12-09",
-  "ort": "müssen Glasaufbau, Rahmenkonstruktion, Falzgeometrie und denkmalpflegerische Vorgaben zusammengedacht werden?",
-  "land": "",
-  "online": true,
-  "url": "https://events.gentner.de/de/webinar-gw-thementag-fenstersanierung-trifft-vakuumglas",
-  "veranstalter": "Gentner Events",
-  "kurz": "Experten zeigen, wie historische Fenster durch Restaurierung und Vakuumglas modernisiert werden können, ohne ihren Charakter zu verlieren. Beiträge von Holzmanufaktur Rottweil und Fineo by AGC. Diskussionen und Live-Frag",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gentner-events",
-  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Dach & Gebäudehülle"
-  ],
-  "schluessel": "2026-12-09|events.gentner.de/de/webinar-gw-thementag-fenstersanierung-trifft-vakuumglas",
-  "quellen": [
-   "gentner-events"
-  ],
-  "zuerst_gesehen": "2026-11-17",
-  "erfasst_als": "webinar-gw-thementag-fenstersanierung-trifft-vakuumglas-2026",
-  "entscheidung": "aufgenommen: webinar-gw-thementag-fenstersanierung-trifft-vakuumglas-2026"
  },
  {
   "titel": "Winter Funland - Day 5",
@@ -2045,6 +863,32 @@
   "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
  },
  {
+  "titel": "Aufzeichnung: Einfachere und schnellere Entwicklung von Solarprojekten",
+  "start": "2026-12-10",
+  "ende": "2026-12-10",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-einfachere-und-schnellere-entwicklung-von-solarprojekten",
+  "veranstalter": "Gentner Events",
+  "kurz": "Warum scheitern 80 % aller Solarprojekte – und wie lassen sie sich deutlich schneller realisieren? Dieses Webinar zeigt praxisnahe Lösungen, um Engpässe zu überwinden und Projektentwicklungen effizient zu beschleunigen.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar"
+  ],
+  "schluessel": "2026-12-10|events.gentner.de/de/aufzeichnung-einfachere-und-schnellere-entwicklung-von-solarprojekten",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-11-27",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+ },
+ {
   "titel": "Aufzeichnung: Elektrifizierung der Logistik",
   "start": "2026-12-10",
   "ende": "2026-12-10",
@@ -2150,33 +994,6 @@
   "zuerst_gesehen": "2026-11-27",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
- },
- {
-  "titel": "Aufzeichnung: Innovative Systemlösung für PV- plus Speicherbetrieb in Gewerbe und Industrie",
-  "start": "2026-12-10",
-  "ende": "2026-12-10",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://events.gentner.de/de/aufzeichnung-innovative-systemloesung-fuer-pv-plus-speicherbetrieb-gewerbe-und-industrie",
-  "veranstalter": "Gentner Events",
-  "kurz": "Steigende Energiekosten im Griff behalten: Im Webinar erfahren Sie, wie innovative PV- und Speicherlösungen für Gewerbe und Industrie wirtschaftlich und effizient umgesetzt werden können.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gentner-events",
-  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Energie & Solar",
-   "Industrie & Fertigung"
-  ],
-  "schluessel": "2026-12-10|events.gentner.de/de/aufzeichnung-innovative-systemloesung-fuer-pv-plus-speicherbetrieb-gewerbe-und-industrie",
-  "quellen": [
-   "gentner-events"
-  ],
-  "zuerst_gesehen": "2026-12-08",
-  "erfasst_als": null,
-  "entscheidung": ""
  },
  {
   "titel": "Aufzeichnung: Intelligente Sektorenkopplung: thermische Pufferspeicher zur optimalen Nutzung von Strom, Wärme und Kälte",
@@ -2956,6 +1773,29 @@
   "entscheidung": "aufgenommen: ideenpitch-region-nuernberg-x-mas-edition-2026"
  },
  {
+  "titel": "Jahresabschlussveranstaltung des Weiterbildungsverbunds Region Stuttgart 2026",
+  "start": "2026-12-10",
+  "ende": "2026-12-10",
+  "ort": "Das Gutbrod",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/jahresabschlussveranstaltung-des-weiterbildungsverbunds-region-stuttgart-2026/",
+  "veranstalter": "",
+  "kurz": "WBV Jahresabschlussveranstaltung 2026",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-10|wrs.region-stuttgart.de/termine/jahresabschlussveranstaltung-des-weiterbildungsverbunds-region-stuttgart-2026",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "cybersecurity-region-stuttgart-meetup-2026-12-wrs-2026",
+  "entscheidung": ""
+ },
+ {
   "titel": "KI Schulungs­programm für ESG Professionals",
   "start": "2026-12-10",
   "ende": "2026-12-10",
@@ -3009,6 +1849,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Kabarett Gelb \"Wenn der Hund net gschiss'n hätt... oder alles beim Alten\" Wiggerl Gruber - Riff Hartmann - Kurt Heine - Günther Lange und als \"Special Guest\" Claudia Schwerdtfeger",
+  "start": "2026-12-10",
+  "ende": "2026-12-10",
+  "ort": "STATT-THEATER Kleinkunstbühne, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/617701",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-10|regensburg.de/veranstaltungen/detail/617701",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Kein Einzelfall. Machtmissbrauch in der Wissenschaft.",
   "start": "2026-12-10",
   "ende": "2026-12-10",
@@ -3058,7 +1922,30 @@
   "entscheidung": ""
  },
  {
-  "titel": "Online Stammtisch",
+  "titel": "Meet-Music",
+  "start": "2026-12-10",
+  "ende": "1970-01-01",
+  "ort": "Merlin Kulturzentrum, Café",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/meet-music-dez-26/",
+  "veranstalter": "",
+  "kurz": "Ein bisschen Meeting aber auch viel Musik – das gibt’s beim Netzwerktreffen Meet-Music!",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-10|wrs.region-stuttgart.de/termine/meet-music-dez-26",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Online Stammtisch – Jahresausklang und Ausblick 27′ mit Dieter und Benedikt",
   "start": "2026-12-10",
   "ende": "2026-12-10",
   "ort": "Online:",
@@ -3066,20 +1953,18 @@
   "online": false,
   "url": "https://www.gih.de/veranstaltung/online-stammtisch-15/",
   "veranstalter": "",
-  "kurz": "Herzliche Einladung zu unserem Online Stammtisch, wir möchten euch hier die Möglichkeit zu einem Austausch rund das Thema Energieberatung bieten. […] \\n",
+  "kurz": "Gemeinsam blicken wir nicht nur auf 2026 und die vielen Änderungen zurück, sondern möchten auch ein Schlaglich auf anstehenden Neuerungen […] \\n",
   "methode": "json-ld",
   "quelle_id": "geb-energieberater",
   "quelle_name": "GIH Energieberater – Veranstaltungen",
   "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Energie & Solar"
-  ],
+  "branchen_vorschlag": [],
   "schluessel": "2026-12-10|gih.de/veranstaltung/online-stammtisch-15",
   "quellen": [
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-08",
-  "erfasst_als": "kostenfreies-online-einstiegsseminar-fuer-existenzgruender-i-2026",
+  "erfasst_als": "stammtisch-karlsruhe-2026-1208",
   "entscheidung": ""
  },
  {
@@ -3191,32 +2076,6 @@
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/10/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3-1-1-1",
-  "veranstalter": "",
-  "kurz": "Online, 13:30 - 14:30 Uhr",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-10|digitale-oberpfalz.de/news-events/termine/detail/10/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3-1-1-1",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "tutorial-startup-valuation-value-creation-bewertung-verstehe-2026",
-  "entscheidung": "abgelehnt: Dublette (gleicher Termin, andere Quelle/Rubrik)"
- },
- {
-  "titel": "Tutorial: Startup Valuation & Value Creation: Bewertung verstehen und gezielt steigern",
-  "start": "2026-12-10",
-  "ende": "2026-12-10",
-  "ort": "",
-  "land": "",
-  "online": true,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/10/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3-1-1-1",
   "veranstalter": "",
   "kurz": "Online, 13:30 - 14:30 Uhr",
@@ -3235,6 +2094,32 @@
   "zuerst_gesehen": "2026-11-21",
   "erfasst_als": "tutorial-startup-valuation-value-creation-bewertung-verstehe-2026",
   "entscheidung": "aufgenommen: tutorial-startup-valuation-value-creation-bewertung-verstehe-2026"
+ },
+ {
+  "titel": "Tutorial: Startup Valuation & Value Creation: Bewertung verstehen und gezielt steigern",
+  "start": "2026-12-10",
+  "ende": "2026-12-10",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/10/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3-1-1-1",
+  "veranstalter": "",
+  "kurz": "Online, 13:30 - 14:30 Uhr",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-10|digitale-oberpfalz.de/news-events/termine/detail/10/12/2026/tutorial-was-startup-gruender-von-spitzentrainern-im-sport-lernen-koennen-3-1-1-1",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-11-19",
+  "erfasst_als": "tutorial-startup-valuation-value-creation-bewertung-verstehe-2026",
+  "entscheidung": "abgelehnt: Dublette (gleicher Termin, andere Quelle/Rubrik)"
  },
  {
   "titel": "Ultimate Demo Day 2026",
@@ -3285,6 +2170,31 @@
   "zuerst_gesehen": "2026-11-27",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: außerhalb Europas"
+ },
+ {
+  "titel": "Valvesonly Europe",
+  "start": "2026-12-10",
+  "ende": "2026-12-10",
+  "ort": "Berlin",
+  "land": "",
+  "online": false,
+  "url": "https://www.startbase.de/events/valvesonly-europe-2026-12/",
+  "veranstalter": "",
+  "kurz": "Explore industrial solutions from a Knife Gate Valve Manufacturer in Germany for demanding flow isolation applications. valvesonlyeurope.com supplies valve products for suitable industrial processes, including water trea",
+  "methode": "json-ld",
+  "quelle_id": "startbase-events",
+  "quelle_name": "Startbase – Start-up-Events Deutschland",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2026-12-10|startbase.de/events/valvesonly-europe-2026-12",
+  "quellen": [
+   "startbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Venture Trailblazers featuring Harry Stebbings",
@@ -3434,6 +2344,31 @@
    "it-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-03",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "#126 Expert Session | Get funding, get help, get moving!",
+  "start": "2026-12-11",
+  "ende": "2026-12-11",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://austrianstartups.com/events/228678",
+  "veranstalter": "AustrianStartups",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "austrianstartups",
+  "quelle_name": "AustrianStartups – Events",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-11|austrianstartups.com/events/228678",
+  "quellen": [
+   "austrianstartups"
+  ],
+  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -3762,6 +2697,32 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "Wang Wei",
+  "start": "2026-12-11",
+  "ende": "2026-12-11",
+  "ort": "Hong Kong, Hong Kong",
+  "land": "",
+  "online": false,
+  "url": "https://www.startbase.de/events/wang-wei-2026-12-hong-kong/",
+  "veranstalter": "",
+  "kurz": "Activate Google AI Pro or Ultra directly on your own Google account without a USD card. Compare Pro and Ultra perks on getgemini.net, select corporate invoice or standard checkout, and pay via Alipay QR code.",
+  "methode": "json-ld",
+  "quelle_id": "startbase-events",
+  "quelle_name": "Startbase – Start-up-Events Deutschland",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-11|startbase.de/events/wang-wei-2026-12-hong-kong",
+  "quellen": [
+   "startbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Winter Funland - Day 7",
   "start": "2026-12-11",
   "ende": "2026-12-11",
@@ -3905,30 +2866,6 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
-  "titel": "Wir stempeln Weihnachtskarten und -tüten",
-  "start": "2026-12-12",
-  "ende": "2026-12-12",
-  "ort": "Stadtteilbücherei Candis, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/611073",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-12|regensburg.de/veranstaltungen/detail/611073",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-08",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Christmas Party World 2026 - Day 17",
   "start": "2026-12-13",
   "ende": "2026-12-13",
@@ -4048,6 +2985,54 @@
   "entscheidung": ""
  },
  {
+  "titel": "Klimawandel und Habitat­veränderungen – Neue Erkenntnisse zum Insektensterben",
+  "start": "2026-12-14",
+  "ende": "2026-12-14",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/klimawandel-und-habitatveraenderungen-neue-erkenntnisse-zum-insektensterben",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-passau",
+  "quelle_name": "Universität Passau – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-14|uni-passau.de/veranstaltungskalender/detail/event/klimawandel-und-habitatveraenderungen-neue-erkenntnisse-zum-insektensterben",
+  "quellen": [
+   "uni-passau"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Lernwerkstatt Religionsunterricht: Vielfalt erleben: Weihnachten",
+  "start": "2026-12-14",
+  "ende": "2026-12-14",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/lernwerkstatt-religionsunterricht-vielfalt-erleben-weihnachten",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-passau",
+  "quelle_name": "Universität Passau – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-14|uni-passau.de/veranstaltungskalender/detail/event/lernwerkstatt-religionsunterricht-vielfalt-erleben-weihnachten",
+  "quellen": [
+   "uni-passau"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "MASTERS EXPO",
   "start": "2026-12-14",
   "ende": "2026-12-14",
@@ -4099,6 +3084,31 @@
   "entscheidung": ""
  },
  {
+  "titel": "Start-up Talk Esslingen: Neues wagen. Zukunft gestalten.",
+  "start": "2026-12-14",
+  "ende": "2026-12-14",
+  "ort": "MakersInn, Esslingen",
+  "land": "",
+  "online": false,
+  "url": "https://www.startup-region-stuttgart.de/termine/start-up-talk-esslingen-neues-wagen-zukunft-gestalten/",
+  "veranstalter": "",
+  "kurz": "Drei Gründer:innen, drei innovative Ideen und ehrliche Einblicke – mit Glühwein, Plätzchen und gemütlichem Networking zum Jahresausklang. Was braucht es, um aus einer Idee ein erfolgreiches Unternehmen zu machen? Wie geh",
+  "methode": "json-ld",
+  "quelle_id": "startup-region-stuttgart",
+  "quelle_name": "Start-up-Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-14|startup-region-stuttgart.de/termine/start-up-talk-esslingen-neues-wagen-zukunft-gestalten",
+  "quellen": [
+   "startup-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Winter Funland - Day 10",
   "start": "2026-12-14",
   "ende": "2026-12-14",
@@ -4120,6 +3130,32 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "#153 AustrianStartups Stammtisch - Digital Euro: Ready, Set, Build",
+  "start": "2026-12-15",
+  "ende": "2026-12-15",
+  "ort": "Stella-Klein-Löw-Weg 8, 1020 Wien, Austria Stella-Klein-Löw-Weg 8, 1020 Wien, Austria",
+  "land": "",
+  "online": false,
+  "url": "https://austrianstartups.com/events/229678",
+  "veranstalter": "AustrianStartups",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "austrianstartups",
+  "quelle_name": "AustrianStartups – Events",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation",
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2026-12-15|austrianstartups.com/events/229678",
+  "quellen": [
+   "austrianstartups"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Brauchen Unternehmen noch Berufseinsteiger? Einstieg und Talententwicklung im KI-Zeitalter",
@@ -4272,6 +3308,31 @@
   "entscheidung": ""
  },
  {
+  "titel": "Finanzplanung als Basis für Finanzierung und Controlling, sowie als Basis für EXIST Anträge – STARTUP xpress CURRICULUM Advanced",
+  "start": "2026-12-15",
+  "ende": "2026-12-15",
+  "ort": "AI xpress",
+  "land": "",
+  "online": false,
+  "url": "https://www.startup-region-stuttgart.de/termine/finanzplanung-als-basis-fuer-finanzierung-und-controlling-sowie-als-basis-fuer-exist-antraege-startup-xpress-curriculum-advanced/",
+  "veranstalter": "",
+  "kurz": "An Hand eines verständlichen Finanzplanungstools lernst du, deine Planung für Umsatz, Investitionen und Kosten zu erstellen und die Auswertungen zu Rentabilität, Liquidität und zum Finanzbedarf zu bewerten. Mit Soll-Ist-",
+  "methode": "json-ld",
+  "quelle_id": "startup-region-stuttgart",
+  "quelle_name": "Start-up-Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-15|startup-region-stuttgart.de/termine/finanzplanung-als-basis-fuer-finanzierung-und-controlling-sowie-als-basis-fuer-exist-antraege-startup-xpress-curriculum-advanced",
+  "quellen": [
+   "startup-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "startup-xpress-curriculum-advanced-finanzplanung-als-basis-f-2026",
+  "entscheidung": ""
+ },
+ {
   "titel": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
   "start": "2026-12-15",
   "ende": "2026-12-15",
@@ -4373,6 +3434,31 @@
   "titel": "STARTUP xpress CURRICULUM Advanced: Finanzplanung als Basis für Finanzierung und Controlling",
   "start": "2026-12-15",
   "ende": "2026-12-15",
+  "ort": "AI xpress",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2/",
+  "veranstalter": "",
+  "kurz": "Präsenz-Workshop für Startups",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-15|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "startup-xpress-curriculum-advanced-finanzplanung-als-basis-f-2026",
+  "entscheidung": ""
+ },
+ {
+  "titel": "STARTUP xpress CURRICULUM Advanced: Finanzplanung als Basis für Finanzierung und Controlling",
+  "start": "2026-12-15",
+  "ende": "2026-12-15",
   "ort": "AI xpress, 71032 Böblingen",
   "land": "",
   "online": false,
@@ -4431,7 +3517,7 @@
   "ort": "H9",
   "land": "",
   "online": false,
-  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/08-12-2026_wissen-schafft-zukunft-sozial-und-geisteswissenschaftliche-perspektiven-auf-nachhaltigen-konsum-7",
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/15-12-2026_wissen-schafft-zukunft-sozial-und-geisteswissenschaftliche-perspektiven-auf-nachhaltigen-konsum-8",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -4442,13 +3528,13 @@
   "branchen_vorschlag": [
    "Material & Kreislauf"
   ],
-  "schluessel": "2026-12-15|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/08-12-2026_wissen-schafft-zukunft-sozial-und-geisteswissenschaftliche-perspektiven-auf-nachhaltigen-konsum-7",
+  "schluessel": "2026-12-15|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/15-12-2026_wissen-schafft-zukunft-sozial-und-geisteswissenschaftliche-perspektiven-auf-nachhaltigen-konsum-8",
   "quellen": [
    "uni-regensburg"
   ],
-  "zuerst_gesehen": "2026-12-01",
+  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
+  "entscheidung": ""
  },
  {
   "titel": "Vortragsreihe Bauingenieurwesen im Wintersemester 2026/27, Vom schwierigen Berufseinstieg zur internationalen Baupraxis - Ein Alumni berichtet",
@@ -4548,6 +3634,31 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
+  "titel": "Ausführung von Sonnenschutz im Detail  Bauteilanschlüsse optimiert auf Schall-, Wärme- und Feuchteschutz mit IVRSA",
+  "start": "2026-12-16",
+  "ende": "2026-12-16",
+  "ort": "Online über GoTo Webinar",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/ausfuehrung-von-sonnenschutz-im-detail-%c2%96-bauteilanschluesse-optimiert-auf-schall-waerme-und-feuchteschutz-mit-ivrsa/",
+  "veranstalter": "",
+  "kurz": "Im Fokus dieses Vortrages steht die Erläuterung von Fensteranschlussdetails unter Berücksichtigung des Einbaus von Sonnenschutzanlagen. Aspekte des Wärmeschutzes, des Schallschutzes, […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Dach & Gebäudehülle"
+  ],
+  "schluessel": "2026-12-16|gih.de/veranstaltung/ausfuehrung-von-sonnenschutz-im-detail-%c2%96-bauteilanschluesse-optimiert-auf-schall-waerme-und-feuchteschutz-mit-ivrsa",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "ausfuehrung-von-sonnenschutz-im-detail-bauteilanschluesse-op-2026",
+  "entscheidung": ""
+ },
+ {
   "titel": "Batterie-Standort Oberösterreich: Vom Einzelerfolg zum Ökosystem",
   "start": "2026-12-16",
   "ende": "2026-12-16",
@@ -4572,6 +3683,32 @@
   "zuerst_gesehen": "2026-12-04",
   "erfasst_als": "batterie-standort-oberoesterreich-vom-einzelerfolg-zum-oekos-2026",
   "entscheidung": "aufgenommen: batterie-standort-oberoesterreich-vom-einzelerfolg-zum-oekos-2026"
+ },
+ {
+  "titel": "Businessplan - So gehst du richtig vor.",
+  "start": "2026-12-16",
+  "ende": "2026-12-16",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.hwk-muenchen.de/termine/businessplan-so-gehst-du-richtig-vor-74,0,evedetail.html?eve=5225",
+  "veranstalter": "Existenzgründungsberatung der Handwerkskammer für München und Oberbayern",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwk-muenchen",
+  "quelle_name": "Handwerkskammer für München und Oberbayern – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Handwerk",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-16|hwk-muenchen.de/termine/businessplan-so-gehst-du-richtig-vor-74,0,evedetail.html",
+  "quellen": [
+   "hwk-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Businessplan für Bank und Gründung",
@@ -4677,7 +3814,7 @@
   "ort": "Online",
   "land": "",
   "online": true,
-  "url": "https://www.startupticker.ch/index.php/en/events/einfuehrung-buchhaltung-%2853%29",
+  "url": "https://www.startupticker.ch/en/events/einfuehrung-buchhaltung-%2853%29",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -4686,13 +3823,13 @@
   "quelle_name": "Startupticker.ch – Events",
   "region_hinweis": "Schweiz",
   "branchen_vorschlag": [],
-  "schluessel": "2026-12-16|startupticker.ch/index.php/en/events/einfuehrung-buchhaltung-%2853%29",
+  "schluessel": "2026-12-16|startupticker.ch/en/events/einfuehrung-buchhaltung-%2853%29",
   "quellen": [
    "startupticker"
   ],
-  "zuerst_gesehen": "2026-11-30",
+  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
+  "entscheidung": ""
  },
  {
   "titel": "Einstiegsseminar für Existenzgründer im Handwerk in München",
@@ -4823,32 +3960,6 @@
   "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
  },
  {
-  "titel": "Open Innovation Challenges 2026",
-  "start": "2026-12-16",
-  "ende": "2026-12-16",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://een.ec.europa.eu/events/open-innovation-challenges-2026",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "een-events",
-  "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-16|een.ec.europa.eu/events/open-innovation-challenges-2026",
-  "quellen": [
-   "een-events"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "ROBERTA Auftaktevent Tirol",
   "start": "2026-12-16",
   "ende": "2026-12-16",
@@ -4894,6 +4005,32 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-08",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Stammtisch Reutlingen/Tübingen – Putz- und Fassadensysteme mit patrick Faller",
+  "start": "2026-12-16",
+  "ende": "2026-12-16",
+  "ort": "Clubhaus TSV Betzingen Haldenäckerweg 3, 72770 Reutlingen",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/stammtisch-reutlingen-tuebingen-putz-und-fassadensysteme-mit-patrick-faller/",
+  "veranstalter": "",
+  "kurz": "Hallo zusammen, der Reutlinger/Tübinger Energieberater Stammtisch „live und in Farbe“ trifft sich wieder. Wo: Clubhaus TSV Betzingen Adresse: Haldenäckerweg […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Dach & Gebäudehülle",
+   "Energie & Solar"
+  ],
+  "schluessel": "2026-12-16|gih.de/veranstaltung/stammtisch-reutlingen-tuebingen-putz-und-fassadensysteme-mit-patrick-faller",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -5217,6 +4354,56 @@
   "zuerst_gesehen": "2026-11-20",
   "erfasst_als": "opportunity-hunters-talks-2026-1217",
   "entscheidung": "aufgenommen: opportunity-hunters-talks-2026-1217"
+ },
+ {
+  "titel": "SIBB Incubator 2027: Info Session & AMA on the Berlin Startup Stipendium",
+  "start": "2026-12-17",
+  "ende": "2026-12-17",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://dev.events/conferences/sibb-incubator-2027-info-session-and-ama-on-the-berlin-startup-stipendium-317746224",
+  "veranstalter": "",
+  "kurz": "Startup meetup Online",
+  "methode": "json-ld",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-17|dev.events/conferences/sibb-incubator-2027-info-session-and-ama-on-the-berlin-startup-stipendium-317746224",
+  "quellen": [
+   "dev-events-at"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Start in die Energieberatung – Wissenswertes für den Einstieg in die Selbständigkeit",
+  "start": "2026-12-17",
+  "ende": "2026-12-17",
+  "ort": "Online-Seminar",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/start-in-die-energieberatung-wissenswertes-fuer-den-einstieg-in-die-selbstaendigkeit-6/",
+  "veranstalter": "",
+  "kurz": "Wissenswertes für den Einstieg in die Selbständigkeit Der Nutzen im Überblick Ziel des Seminars ist es, Energieberater*innen auf den neuesten […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar"
+  ],
+  "schluessel": "2026-12-17|gih.de/veranstaltung/start-in-die-energieberatung-wissenswertes-fuer-den-einstieg-in-die-selbstaendigkeit-6",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "ki-workshop-fuer-den-mittelstand-2026",
+  "entscheidung": ""
  },
  {
   "titel": "VäterCampus-Lagerfeuer im Dezember",
@@ -6123,30 +5310,6 @@
   "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
  },
  {
-  "titel": "EDF Partner Pool",
-  "start": "2026-12-31",
-  "ende": "2026-12-31",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://een.ec.europa.eu/events/edf-partner-pool",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "een-events",
-  "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-31|een.ec.europa.eu/events/edf-partner-pool",
-  "quellen": [
-   "een-events"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "Fristen Kreativwirtschaft",
   "start": "2026-12-31",
   "ende": "2026-12-31",
@@ -6337,6 +5500,31 @@
   "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
  },
  {
+  "titel": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
+  "start": "2027-01-05",
+  "ende": "2027-01-05",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbhb",
+  "veranstalter": "",
+  "kurz": "Startup meetup Online",
+  "methode": "json-ld",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-05|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbhb",
+  "quellen": [
+   "dev-events-at"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Deadline AIT South Africa",
   "start": "2027-01-06",
   "ende": "2027-01-06",
@@ -6385,6 +5573,32 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "businessplan-wettbewerb-2027-q-a-session-phase-1-2026",
   "entscheidung": "aufgenommen: businessplan-wettbewerb-2027-q-a-session-phase-1-2027"
+ },
+ {
+  "titel": "Eröffnung der Posteraustellung „Gemeinsam gegen Sexismus“",
+  "start": "2027-01-07",
+  "ende": "2027-01-07",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.oth-aw.de/hochschule/aktuelles/veranstaltungen/veranstaltungsliste/eroeffnung-der-posteraustellung-gemeinsam-gegen-sexismus/",
+  "veranstalter": "",
+  "kurz": "Sexismus begegnet Menschen oft im Alltag, manchmal offensichtlich, manchmal subtil. Um für dieses Thema zu sensibilisieren und zum Austausch anzuregen, wird  am Donnerstag, den 07.01.2027 um 14 Uhr im Foyer des digitalen",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "oth-aw",
+  "quelle_name": "OTH Amberg-Weiden – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-07|oth-aw.de/hochschule/aktuelles/veranstaltungen/veranstaltungsliste/eroeffnung-der-posteraustellung-gemeinsam-gegen-sexismus",
+  "quellen": [
+   "oth-aw"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "The ASI Show!",
@@ -6587,30 +5801,6 @@
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
-  "veranstalter": "",
-  "kurz": "Wettbewerb, 25.11.2026 bis 10.01.2027 (Fristende)",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "bau-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Start?Zuschuss!",
-  "start": "2027-01-10",
-  "ende": "2027-01-10",
-  "ort": "",
-  "land": "",
-  "online": true,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/10/1/2027/startzuschuss-3",
   "veranstalter": "",
   "kurz": "Wettbewerb, 25.11.2026 bis 10.01.2027 (Fristende)",
@@ -6625,6 +5815,30 @@
    "techbase-events"
   ],
   "zuerst_gesehen": "2026-11-28",
+  "erfasst_als": "bau-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Start?Zuschuss!",
+  "start": "2027-01-10",
+  "ende": "2027-01-10",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
+  "veranstalter": "",
+  "kurz": "Wettbewerb, 25.11.2026 bis 10.01.2027 (Fristende)",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-10|digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-11-19",
   "erfasst_als": "bau-2027",
   "entscheidung": ""
  },
@@ -6701,6 +5915,35 @@
   "zuerst_gesehen": "2026-11-25",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
+ },
+ {
+  "titel": "Baumetall Workshop: Flugzeugmodell aus Titanzink",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "Eisenkies Spenglerbedarf Tirol GmbH",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/baumetall-workshop-flugzeugmodell-aus-titanzink",
+  "veranstalter": "Gentner Events",
+  "kurz": "Workshop bei Eisenkies in Tirol unter Leitung der Spenglermeister Friedrich und Thomas Reinbold. Inklusive Material, Zertifikat und Betriebsrundgang. Max. 12 Teilnehmer.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Handwerk",
+   "Dach & Gebäudehülle",
+   "Metall & Oberflächen",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-01-12|events.gentner.de/de/baumetall-workshop-flugzeugmodell-aus-titanzink",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Bayerische Businessplan Wettbewerbe 2027 – Abgabe Phase 1",
@@ -6824,6 +6067,33 @@
   ],
   "zuerst_gesehen": "2026-11-14",
   "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
+  "entscheidung": ""
+ },
+ {
+  "titel": "LfA-Finanzierungssprechtag in Regensburg",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "Handwerkskammer in Regensburg, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.hwkno.de/termine/lfa-finanzierungssprechtag-in-regensburg-76,0,evedetail.html?eve=1859",
+  "veranstalter": "Handwerkskammer Niederbayern-Oberpfalz und Industrie- und Handelskammer für Oberpfalz / Kelheim",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwkno",
+  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung",
+   "Handwerk",
+   "Logistik & Handel"
+  ],
+  "schluessel": "2027-01-12|hwkno.de/termine/lfa-finanzierungssprechtag-in-regensburg-76,0,evedetail.html",
+  "quellen": [
+   "hwkno"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
   "entscheidung": ""
  },
  {
@@ -7148,6 +6418,32 @@
   "zuerst_gesehen": "2026-11-26",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "Cybersecurity Region Stuttgart Meetup bei der IHK Stuttgart",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "IHK Stuttgart, Stuttgart",
+  "land": "",
+  "online": false,
+  "url": "https://it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
+  "veranstalter": "IT Region Stuttgart",
+  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "it-region-stuttgart",
+  "quelle_name": "IT-Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-13|it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2",
+  "quellen": [
+   "it-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Digitale Medien – Fluch oder Segen? Haltung finden statt Verbote erteilen!",
@@ -7500,6 +6796,33 @@
   "zuerst_gesehen": "2026-11-26",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
+ },
+ {
+  "titel": "DGNB Sonderschau auf der BAU",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.dgnb.de/de/events-und-termine/messen-und-kongresse/bau",
+  "veranstalter": "DGNB GmbH",
+  "kurz": "Der DGNB Auftritt im Rahmen der Weltleitmesse für Architektur, Materialien, Systeme",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgnb",
+  "quelle_name": "DGNB – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Bau & Immobilien",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-01-15|dgnb.de/de/events-und-termine/messen-und-kongresse/bau",
+  "quellen": [
+   "dgnb"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Deadline Digital Health Lab Day",
@@ -8116,6 +7439,86 @@
   "entscheidung": "aufgenommen: fuels-of-the-future-2027"
  },
  {
+  "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "AI xpress, 71032 Böblingen",
+  "land": "",
+  "online": false,
+  "url": "https://it.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2/",
+  "veranstalter": "IT Region Stuttgart",
+  "kurz": "Präsenz-Workshop für Startups",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "it-region-stuttgart",
+  "quelle_name": "IT-Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation",
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-19|it.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2",
+  "quellen": [
+   "it-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Women of Tech im Ländle @ Thieme Verlag",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "men of Tech im ...Women ...",
+  "land": "",
+  "online": false,
+  "url": "https://it.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027/",
+  "veranstalter": "IT Region Stuttgart",
+  "kurz": "Regionales Netzwerkformat für Frauen im IT-Umfeld in der Region Stuttgart",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "it-region-stuttgart",
+  "quelle_name": "IT-Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-19|it.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027",
+  "quellen": [
+   "it-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "AI IS CHANGING STARTUPS. WHAT ABOUT THEIR BOARDS?",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/ai-is-changing-startups-what-about-their-boards",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Software, KI & Daten",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-20|startupticker.ch/en/events/ai-is-changing-startups-what-about-their-boards",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Crop Tec - Day 1",
   "start": "2027-01-20",
   "ende": "2027-01-20",
@@ -8139,28 +7542,54 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
-  "titel": "Eureka Globalstars Japan 2026",
+  "titel": "Deadline Export-Award",
   "start": "2027-01-20",
   "ende": "2027-01-20",
-  "ort": "",
+  "ort": "Startup Camp India",
   "land": "",
-  "online": true,
-  "url": "https://een.ec.europa.eu/events/eureka-globalstars-japan-2026",
+  "online": false,
+  "url": "https://www.startupticker.ch/en/events/deadline-export-award",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "een-events",
-  "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|een.ec.europa.eu/events/eureka-globalstars-japan-2026",
-  "quellen": [
-   "een-events"
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Logistik & Handel"
   ],
-  "zuerst_gesehen": "2026-11-04",
+  "schluessel": "2027-01-20|startupticker.ch/en/events/deadline-export-award",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+  "entscheidung": ""
+ },
+ {
+  "titel": "Die Grundlagen des Marketings",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/die-grundlagen-des-marketings-%2841%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|startupticker.ch/index.php/en/events/die-grundlagen-des-marketings-%2841%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Fitur",
@@ -8305,26 +7734,28 @@
   "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
  },
  {
-  "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
+  "titel": "Online-Infoveranstaltung berufsbegleitender Master \"Prozessmanagement und Ressourceneffizienz\"",
   "start": "2027-01-20",
   "ende": "2027-01-20",
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/infoveranstaltung-berufsbegleitender-master-prozessmanagement-und-ressourceneffizienz-1",
   "veranstalter": "",
-  "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
+  "kurz": "<strong>Infoveranstaltung (Präsenz und online)</strong>",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
   "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
-  "quellen": [
-   "dgo-termine"
+  "branchen_vorschlag": [
+   "Material & Kreislauf"
   ],
-  "zuerst_gesehen": "2026-12-08",
+  "schluessel": "2027-01-20|haw-landshut.de/veranstaltungen/termin/infoveranstaltung-berufsbegleitender-master-prozessmanagement-und-ressourceneffizienz-1",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -8349,6 +7780,56 @@
    "techbase-events"
   ],
   "zuerst_gesehen": "2026-12-08",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
+  "veranstalter": "",
+  "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-08",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Venture Leaders Graduation Ceremony Year 2026",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "Zurich",
+  "land": "",
+  "online": false,
+  "url": "https://www.startupticker.ch/en/events/venture-leaders-graduation-ceremony-year-2026",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-20|startupticker.ch/en/events/venture-leaders-graduation-ceremony-year-2026",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -8425,6 +7906,30 @@
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": "baumag-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Businessplan Basic (EN)",
+  "start": "2027-01-21",
+  "ende": "2027-01-21",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/businessplan-basic-en-%287%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-21|startupticker.ch/index.php/en/events/businessplan-basic-en-%287%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
   "entscheidung": ""
  },
  {
@@ -8696,6 +8201,30 @@
   "entscheidung": "aufgenommen: b-impuls-spezial-batteriepass-teil-2-2027"
  },
  {
+  "titel": "Offene Sprechstunde Landshut Graduate Center",
+  "start": "2027-01-22",
+  "ende": "2027-01-22",
+  "ort": "N3 21",
+  "land": "",
+  "online": false,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270122",
+  "veranstalter": "",
+  "kurz": "Offene Sprechstunde des Graduate Centers",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-22|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270122",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Unser Dorf hat Zukunft",
   "start": "2027-01-22",
   "ende": "2027-01-22",
@@ -8939,6 +8468,32 @@
   "entscheidung": "aufgenommen: digitale-kaffeepause-cyber-resilience-act-so-bereiten-sie-si-2027"
  },
  {
+  "titel": "Digitale Kaffeepause: Cyber Resilience Act – so bereiten Sie sich vor!",
+  "start": "2027-01-26",
+  "ende": "2027-01-26",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.bayern-innovativ.de/events-termine/produktion/detail/digitale-kaffeepause-cyber-resilience-act-so-bereiten-sie-sich-vor/",
+  "veranstalter": "",
+  "kurz": "Weihnachten 2027 steht quasi vor der Tür - und damit die finale Deadline des Cyber Resilience Acts: Ab dem 11. Dezember 2027 gelten alle Anforderungen verbindlich. Die Zeit bis dahin ist knapper, als sie scheint.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bayern-innovativ",
+  "quelle_name": "Bayern Innovativ – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-26|bayern-innovativ.de/events-termine/produktion/detail/digitale-kaffeepause-cyber-resilience-act-so-bereiten-sie-sich-vor",
+  "quellen": [
+   "bayern-innovativ"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "digitale-kaffeepause-cyber-resilience-act-so-bereiten-sie-si-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "January Furniture Show - Day 3",
   "start": "2027-01-26",
   "ende": "2027-01-26",
@@ -8962,6 +8517,56 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
+  "titel": "112. Treffen IHK-AnwenderClub „Energie | Klima“",
+  "start": "2027-01-27",
+  "ende": "2027-01-27",
+  "ort": "null",
+  "land": "",
+  "online": false,
+  "url": "https://www.ihk-nuernberg.de/ihk-themen/umwelt-ressourcen-oekologische-nachhaltigkeit/uebersicht-aller-veranstaltungen-innovation-umwelt-digitalisierung",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "ihk-nuernberg",
+  "quelle_name": "IHK Nürnberg für Mittelfranken – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Energie & Solar"
+  ],
+  "schluessel": "2027-01-27|ihk-nuernberg.de/ihk-themen/umwelt-ressourcen-oekologische-nachhaltigkeit/uebersicht-aller-veranstaltungen-innovation-umwelt-digitalisierung",
+  "quellen": [
+   "ihk-nuernberg"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "112. Treffen IHK-AnwenderClub „Energie | Klima“",
+  "start": "2027-01-27",
+  "ende": "2027-01-27",
+  "ort": "null",
+  "land": "",
+  "online": false,
+  "url": "https://www.ihk-nuernberg.de/veranstaltungen/detail/112treffen-ihk-anwenderclub-energie-klima-3416",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "ihk-nuernberg",
+  "quelle_name": "IHK Nürnberg für Mittelfranken – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Energie & Solar"
+  ],
+  "schluessel": "2027-01-27|ihk-nuernberg.de/veranstaltungen/detail/112treffen-ihk-anwenderclub-energie-klima-3416",
+  "quellen": [
+   "ihk-nuernberg"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "January Furniture Show - Day 4",
   "start": "2027-01-27",
   "ende": "2027-01-27",
@@ -8983,6 +8588,32 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "MINT Projektschmiede - Drittes Treffen",
+  "start": "2027-01-27",
+  "ende": "2027-01-27",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.biz-up.at/veranstaltung/mint-projektschmiede-drittes-treffen-27-01-2027",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Metall & Oberflächen"
+  ],
+  "schluessel": "2027-01-27|biz-up.at/veranstaltung/mint-projektschmiede-drittes-treffen-27-01-2027",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "UnternehmerSchule Freyung-Grafenau",
@@ -9057,6 +8688,32 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "Zukunft.Produktion 2027",
+  "start": "2027-01-27",
+  "ende": "2027-01-27",
+  "ort": "lfgang-Pauli-Straße 1, Linz",
+  "land": "",
+  "online": false,
+  "url": "https://www.biz-up.at/veranstaltung/zukunftproduktion-2027-27-01-2027",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-01-27|biz-up.at/veranstaltung/zukunftproduktion-2027-27-01-2027",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "budma-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "APP VISION 27",
   "start": "2027-01-28",
   "ende": "2027-01-28",
@@ -9107,6 +8764,32 @@
   "zuerst_gesehen": "2026-12-03",
   "erfasst_als": "how-to-avoid-pricing-mistakes-and-maximize-your-startup-s-va-2027",
   "entscheidung": "aufgenommen: how-to-avoid-pricing-mistakes-and-maximize-your-startup-s-va-2027"
+ },
+ {
+  "titel": "Webinar: GModG – und nun?",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/webinar-gmodg-und-nun",
+  "veranstalter": "Gentner Events",
+  "kurz": "Mehr Möglichkeiten für Wärmepumpen? Was man als Fachmann jetzt wissen muss erfahren Sie im Webinar.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gebäudetechnik"
+  ],
+  "schluessel": "2027-01-28|events.gentner.de/de/webinar-gmodg-und-nun",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "A\\FAIR",
@@ -9491,13 +9174,13 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
-  "titel": "Online-Infoabend zum berufsbegleitenden Master Car IT und Elektronik (M.Eng.)",
+  "titel": "Online-Infoabend zum berufsbegleitenden MBA – General Management",
   "start": "2027-02-03",
   "ende": "2027-02-03",
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-master-car-it-und-elektronik-meng-3",
+  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-mba-general-management-1",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -9505,41 +9188,61 @@
   "quelle_id": "oth-regensburg",
   "quelle_name": "OTH Regensburg – Veranstaltungen",
   "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-02-03|oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-master-car-it-und-elektronik-meng-3",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-03|oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-mba-general-management-1",
   "quellen": [
    "oth-regensburg"
   ],
-  "zuerst_gesehen": "2026-12-05",
+  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
+  "entscheidung": ""
  },
  {
-  "titel": "Tiger der TechBase – Winter 2027",
+  "titel": "Online-Infoabend zum berufsbegleitenden MBA – Leadership, Management und Transformation",
   "start": "2027-02-03",
   "ende": "2027-02-03",
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
+  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-mba-leadership-management-und-transformation-1",
   "veranstalter": "",
-  "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
+  "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "quelle_id": "oth-regensburg",
+  "quelle_name": "OTH Regensburg – Veranstaltungen",
   "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-03|digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-03|oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-mba-leadership-management-und-transformation-1",
   "quellen": [
-   "dgo-termine"
+   "oth-regensburg"
   ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": "bouwbeurs-2027",
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Online-Infoabend zum berufsbegleitenden Master Informationstechnologie (M.Eng.)",
+  "start": "2027-02-03",
+  "ende": "2027-02-03",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-master-informationstechnologie",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "oth-regensburg",
+  "quelle_name": "OTH Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-03|oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-master-informationstechnologie",
+  "quellen": [
+   "oth-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
   "entscheidung": ""
  },
  {
@@ -9563,6 +9266,32 @@
   "schluessel": "2027-02-03|techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
   "quellen": [
    "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-07",
+  "erfasst_als": "bouwbeurs-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Tiger der TechBase – Winter 2027",
+  "start": "2027-02-03",
+  "ende": "2027-02-03",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
+  "veranstalter": "",
+  "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-03|digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
+  "quellen": [
+   "dgo-termine"
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": "bouwbeurs-2027",
@@ -9972,6 +9701,30 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
+  "titel": "Business Creation ICT",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "startup space, Wiesenstrasse 10A, 8952 Schlieren",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/business-creation-ict-%2882%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/business-creation-ict-%2882%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Businessplan Basic",
   "start": "2027-02-13",
   "ende": "2027-02-13",
@@ -10018,6 +9771,30 @@
   "zuerst_gesehen": "2026-11-30",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
+ },
+ {
+  "titel": "Einführung Buchhaltung",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/einfuehrung-buchhaltung-%2854%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/index.php/en/events/einfuehrung-buchhaltung-%2854%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Insurance & provision for your company and yourself (EN)",
@@ -10113,32 +9890,6 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "for-therm-2027",
   "entscheidung": ""
- },
- {
-  "titel": "Think Global Earlier: Why Most Startups Expand Too Late - or Too Fast",
-  "start": "2027-02-13",
-  "ende": "2027-02-13",
-  "ort": "Online",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/index.php/en/events/think-global-earlier-why-most-startups-expand-too-late-or-too-fast",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-13|startupticker.ch/index.php/en/events/think-global-earlier-why-most-startups-expand-too-late-or-too-fast",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": "think-global-earlier-why-most-startups-expand-too-late-or-to-2026",
-  "entscheidung": "aufgenommen: think-global-earlier-why-most-startups-expand-too-late-or-to-2026"
  },
  {
   "titel": "Wie gründe ich eine Firma",
@@ -10291,6 +10042,33 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Digitale Kaffeepause: Mehr Daten. Mehr Durchblick?",
+  "start": "2027-02-16",
+  "ende": "2027-02-16",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.bayern-innovativ.de/events-termine/produktion/detail/digitale-kaffeepause-mehr-daten-mehr-durchblick/",
+  "veranstalter": "",
+  "kurz": "In der Produktion entstehen täglich große Mengen an Daten. Doch wie werden daraus Informationen, die im Arbeitsalltag wirklich weiterhelfen?",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bayern-innovativ",
+  "quelle_name": "Bayern Innovativ – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten",
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-02-16|bayern-innovativ.de/events-termine/produktion/detail/digitale-kaffeepause-mehr-daten-mehr-durchblick",
+  "quellen": [
+   "bayern-innovativ"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "E-world energy & water 2027",
@@ -10459,6 +10237,30 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "How to Start Selling in B2B: A Simp",
+  "start": "2027-02-18",
+  "ende": "2027-02-18",
+  "ort": "gate - Garchinger Technologie- und Gründerzentrum GmbH, Garching bei München",
+  "land": "",
+  "online": false,
+  "url": "https://www.gruenderland.bayern/veranstaltungen/event/how-to-start-selling-in-b2b-a-simp/",
+  "veranstalter": "",
+  "kurz": "live gate-Academy with Marc-David Wagner",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gruenderland-bayern",
+  "quelle_name": "Gründerland Bayern – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-18|gruenderland.bayern/veranstaltungen/event/how-to-start-selling-in-b2b-a-simp",
+  "quellen": [
+   "gruenderland-bayern"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "IHK-Energie- und Ressourcen-Scouts - Qualifizierung für Auszubildende",
@@ -11473,6 +11275,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Digitale Kaffeepause: Eye-Tracking meets UX – was Augenbewegungen über digitale Produkte aussagen",
+  "start": "2027-03-02",
+  "ende": "2027-03-02",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.bayern-innovativ.de/events-termine/produktion/detail/digitale-kaffeepause-eye-tracking-meets-ux-was-augenbewegungen-ueber-digitale-produkte-aussagen/",
+  "veranstalter": "",
+  "kurz": "Wie lassen sich digitale Produkte stärker an den Bedürfnissen ihrer Nutzenden ausrichten? Eye-Tracking zeigt, welche Bereiche Aufmerksamkeit erhalten und welche möglicherweise übersehen werden. ",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bayern-innovativ",
+  "quelle_name": "Bayern Innovativ – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-03-02|bayern-innovativ.de/events-termine/produktion/detail/digitale-kaffeepause-eye-tracking-meets-ux-was-augenbewegungen-ueber-digitale-produkte-aussagen",
+  "quellen": [
+   "bayern-innovativ"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Feuerwerk der Turnkunst | on stage",
   "start": "2027-03-02",
   "ende": "2027-03-02",
@@ -11835,6 +11663,33 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "LfA-Finanzierungssprechtag in Amberg",
+  "start": "2027-03-09",
+  "ende": "2027-03-09",
+  "ort": "Handwerkskammer in Amberg, Amberg",
+  "land": "",
+  "online": false,
+  "url": "https://www.hwkno.de/termine/lfa-finanzierungssprechtag-in-amberg-76,0,evedetail.html?eve=1860",
+  "veranstalter": "Handwerkskammer Niederbayern-Oberpfalz und Industrie- und Handelskammer für Oberpfalz / Kelheim",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwkno",
+  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung",
+   "Handwerk",
+   "Logistik & Handel"
+  ],
+  "schluessel": "2027-03-09|hwkno.de/termine/lfa-finanzierungssprechtag-in-amberg-76,0,evedetail.html",
+  "quellen": [
+   "hwkno"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Cold Chain Hub 2027 - Day 1",
   "start": "2027-03-10",
   "ende": "2027-03-10",
@@ -11881,13 +11736,13 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "IHM + Zukunft Handwerk",
+  "titel": "IHM mit ZUKUNFT HANDWERK Forum",
   "start": "2027-03-10",
-  "ende": "2027-03-12",
+  "ende": "2027-03-14",
   "ort": "München",
   "land": "",
   "online": false,
-  "url": "https://www.zdh.de/presse/veranstaltungen/zdh-termine/ihm-zukunft-handwerk/",
+  "url": "https://www.zdh.de/presse/veranstaltungen/zdh-termine/ihm-mit-zukunft-handwerk-forum/",
   "veranstalter": "",
   "kurz": "",
   "methode": "json-ld",
@@ -11897,12 +11752,38 @@
   "branchen_vorschlag": [
    "Handwerk"
   ],
-  "schluessel": "2027-03-10|zdh.de/presse/veranstaltungen/zdh-termine/ihm-zukunft-handwerk",
+  "schluessel": "2027-03-10|zdh.de/presse/veranstaltungen/zdh-termine/ihm-mit-zukunft-handwerk-forum",
   "quellen": [
    "zdh"
   ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": "zukunft-handwerk-2027",
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "h2-forum-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "IPEC 2027 - Advanced Automation & Human-Centric Robotics",
+  "start": "2027-03-10",
+  "ende": "2027-03-10",
+  "ort": "Institut für Nachhaltigkeit",
+  "land": "",
+  "online": true,
+  "url": "https://www.bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/detail/ipec-2027-advanced-automation-human-centric-robotics/",
+  "veranstalter": "",
+  "kurz": "Von autonomen Systemen bis zur humanoiden Robotik: Die IPEC 2027 beleuchtet am 10. März neue Technologien, industrielle Anwendungen und Geschäftsmöglichkeiten für KMU und Zulieferer. Im Mittelpunkt stehen Praxisbeispiele",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bayern-innovativ",
+  "quelle_name": "Bayern Innovativ – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-03-10|bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/detail/ipec-2027-advanced-automation-human-centric-robotics",
+  "quellen": [
+   "bayern-innovativ"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "h2-forum-2027",
   "entscheidung": ""
  },
  {
@@ -12996,28 +12877,30 @@
   "entscheidung": ""
  },
  {
-  "titel": "Seminar: Von der Idee zum Produkt",
+  "titel": "Digitale Kaffeepause: von der KI-Idee zur Anwendung",
   "start": "2027-03-16",
   "ende": "2027-03-16",
-  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
+  "ort": "",
   "land": "",
-  "online": false,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
+  "online": true,
+  "url": "https://www.bayern-innovativ.de/events-termine/produktion/detail/digitale-kaffeepause-von-der-ki-idee-zur-anwendung/",
   "veranstalter": "",
-  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
+  "kurz": "Künstliche Intelligenz bietet Unternehmen und öffentlichen Einrichtungen vielfältige Möglichkeiten – von der Analyse großer Datenmengen bis zur Unterstützung betrieblicher Prozesse. ",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-16|digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
-  "quellen": [
-   "dgo-termine"
+  "quelle_id": "bayern-innovativ",
+  "quelle_name": "Bayern Innovativ – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
   ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
-  "entscheidung": "aufgenommen: seminar-von-der-idee-zum-produkt-2027"
+  "schluessel": "2027-03-16|bayern-innovativ.de/events-termine/produktion/detail/digitale-kaffeepause-von-der-ki-idee-zur-anwendung",
+  "quellen": [
+   "bayern-innovativ"
+  ],
+  "zuerst_gesehen": "2026-12-05",
+  "erfasst_als": "digitale-kaffeepause-von-der-ki-idee-zur-anwendung-2027",
+  "entscheidung": "aufgenommen: digitale-kaffeepause-von-der-ki-idee-zur-anwendung-2027"
  },
  {
   "titel": "Seminar: Von der Idee zum Produkt",
@@ -13042,6 +12925,30 @@
   "zuerst_gesehen": "2026-11-06",
   "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
   "entscheidung": ""
+ },
+ {
+  "titel": "Seminar: Von der Idee zum Produkt",
+  "start": "2027-03-16",
+  "ende": "2027-03-16",
+  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
+  "veranstalter": "",
+  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-16|digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
+  "entscheidung": "aufgenommen: seminar-von-der-idee-zum-produkt-2027"
  },
  {
   "titel": "XPONENTIAL Europe",
@@ -13780,6 +13687,58 @@
   "entscheidung": ""
  },
  {
+  "titel": "WiNBat-Tag - Workshop \"Nachhaltige Batterietechnik\"",
+  "start": "2027-03-23",
+  "ende": "2027-03-23",
+  "ort": "null",
+  "land": "",
+  "online": false,
+  "url": "https://www.ihk-nuernberg.de/ihk-themen/umwelt-ressourcen-oekologische-nachhaltigkeit/uebersicht-aller-veranstaltungen-innovation-umwelt-digitalisierung",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "ihk-nuernberg",
+  "quelle_name": "IHK Nürnberg für Mittelfranken – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-03-23|ihk-nuernberg.de/ihk-themen/umwelt-ressourcen-oekologische-nachhaltigkeit/uebersicht-aller-veranstaltungen-innovation-umwelt-digitalisierung",
+  "quellen": [
+   "ihk-nuernberg"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "WiNBat-Tag - Workshop \"Nachhaltige Batterietechnik\"",
+  "start": "2027-03-23",
+  "ende": "2027-03-23",
+  "ort": "null",
+  "land": "",
+  "online": false,
+  "url": "https://www.ihk-nuernberg.de/veranstaltungen/detail/winbat-tag-workshop-nachhaltige-batterietechnik-3419",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "ihk-nuernberg",
+  "quelle_name": "IHK Nürnberg für Mittelfranken – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-03-23|ihk-nuernberg.de/veranstaltungen/detail/winbat-tag-workshop-nachhaltige-batterietechnik-3419",
+  "quellen": [
+   "ihk-nuernberg"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Care & Dementia - Day 2",
   "start": "2027-03-24",
   "ende": "2027-03-24",
@@ -13825,6 +13784,33 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "Innovation Coffee mit Neue Materialien Bayreuth GmbH",
+  "start": "2027-03-24",
+  "ende": "2027-03-24",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.bayern-innovativ.de/events-termine/material/detail/innovation-coffee-mit-neue-materialien-bayreuth-gmbh-1/",
+  "veranstalter": "",
+  "kurz": "Im Rahmen unseres Innovation Coffee begrüßen wir diesmal Dr.-Ing. Haneen Daoud von der Neue Materialien Bayreuth GmbH. Das Unternehmen zählt zu den führenden Forschungs- und Entwicklungszentren für innovative Werkstoffe ",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bayern-innovativ",
+  "quelle_name": "Bayern Innovativ – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Material & Kreislauf",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-03-24|bayern-innovativ.de/events-termine/material/detail/innovation-coffee-mit-neue-materialien-bayreuth-gmbh-1",
+  "quellen": [
+   "bayern-innovativ"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Naidex - Day 2",
@@ -14048,6 +14034,33 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
+  "titel": "Digitale Kaffeepause: Fördermittel 1x1 - was sollten Sie beachten?",
+  "start": "2027-04-06",
+  "ende": "2027-04-06",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.bayern-innovativ.de/events-termine/produktion/detail/digitale-kaffeepause-foerdermittel-1x1-was-sollten-sie-beachten/",
+  "veranstalter": "",
+  "kurz": "In der Digitalen Kaffeepause „Fördermittel 1x1 – Was sollten Sie beachten?“ können die Teilnehmenden lernen, wie sie ihre Innovationskraft stärken und die Digitalisierung im eigenen Unternehmen gezielt voranbringen – mit",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bayern-innovativ",
+  "quelle_name": "Bayern Innovativ – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-04-06|bayern-innovativ.de/events-termine/produktion/detail/digitale-kaffeepause-foerdermittel-1x1-was-sollten-sie-beachten",
+  "quellen": [
+   "bayern-innovativ"
+  ],
+  "zuerst_gesehen": "2026-12-05",
+  "erfasst_als": "digitale-kaffeepause-foerdermittel-1x1-was-sollten-sie-beach-2027",
+  "entscheidung": "aufgenommen: digitale-kaffeepause-foerdermittel-1x1-was-sollten-sie-beach-2027"
+ },
+ {
   "titel": "FIRSTCONTACT 2027",
   "start": "2027-04-06",
   "ende": "2027-04-06",
@@ -14078,30 +14091,6 @@
   "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/6/4/2027/seminar-von-der-idee-zum-produkt-1",
-  "veranstalter": "",
-  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-04-06|digitale-oberpfalz.de/news-events/termine/detail/6/4/2027/seminar-von-der-idee-zum-produkt-1",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-11-10",
-  "erfasst_als": "seminar-vom-produkt-zum-markt-2027",
-  "entscheidung": "aufgenommen: seminar-vom-produkt-zum-markt-2027"
- },
- {
-  "titel": "Seminar: Vom Produkt zum Markt",
-  "start": "2027-04-06",
-  "ende": "2027-04-06",
-  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
-  "land": "",
-  "online": true,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/6/4/2027/seminar-von-der-idee-zum-produkt-1",
   "veranstalter": "",
   "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
@@ -14118,6 +14107,30 @@
   "zuerst_gesehen": "2026-12-04",
   "erfasst_als": "seminar-vom-produkt-zum-markt-2027",
   "entscheidung": ""
+ },
+ {
+  "titel": "Seminar: Vom Produkt zum Markt",
+  "start": "2027-04-06",
+  "ende": "2027-04-06",
+  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/6/4/2027/seminar-von-der-idee-zum-produkt-1",
+  "veranstalter": "",
+  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-06|digitale-oberpfalz.de/news-events/termine/detail/6/4/2027/seminar-von-der-idee-zum-produkt-1",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-11-10",
+  "erfasst_als": "seminar-vom-produkt-zum-markt-2027",
+  "entscheidung": "aufgenommen: seminar-vom-produkt-zum-markt-2027"
  },
  {
   "titel": "Battery Business & Development Forum 2027",
@@ -15032,6 +15045,31 @@
   "entscheidung": "schon erfasst: commercial-vehicle-show-2027"
  },
  {
+  "titel": "EU Energy Summit 2027 (Brussels)",
+  "start": "2027-04-21",
+  "ende": "2027-04-22",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://ectp.info/event/eu-energy-summit-2027-brussels/",
+  "veranstalter": "",
+  "kurz": "Europe enters 2027 after its second major energy shock in five years. The 2026 crisis showed how quickly disruption travels from energy markets to factories, transport and households. The focus is now on turning emergenc",
+  "methode": "ical",
+  "quelle_id": "ectp-events",
+  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Energie & Solar"
+  ],
+  "schluessel": "2027-04-21|ectp.info/event/eu-energy-summit-2027-brussels",
+  "quellen": [
+   "ectp-events"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Fachforum Handwerk, Beratung und Planung",
   "start": "2027-04-21",
   "ende": "2027-04-22",
@@ -15325,28 +15363,48 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
-  "titel": "From Lab to Market Challenge 2027",
-  "start": "2027-04-26",
-  "ende": "2027-04-26",
-  "ort": "rkshop Brewery 2030+",
+  "titel": "Model World LIVE 2027 - Day 1",
+  "start": "2027-04-24",
+  "ende": "2027-04-24",
+  "ort": "The NEC",
   "land": "",
-  "online": true,
-  "url": "https://www.tum-venture-labs.de/events/from-lab-to-market-challenge-2027/",
-  "veranstalter": "TUM Venture Labs",
-  "kurz": "The TUM Venture Labs support scientists and students with a large ecosystem on their entrepreneurial journey in numerous technology-based domains.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "tum-venture-labs",
-  "quelle_name": "TUM Venture Labs – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-04-26|tum-venture-labs.de/events/from-lab-to-market-challenge-2027",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/model-world-live/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-24|thenec.co.uk/events/model-world-live",
   "quellen": [
-   "tum-venture-labs"
+   "messe-nec"
   ],
-  "zuerst_gesehen": "2026-12-08",
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "changenow-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Model World LIVE 2027 - Day 2",
+  "start": "2027-04-25",
+  "ende": "2027-04-25",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/model-world-live/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-25|thenec.co.uk/events/model-world-live",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "changenow-2027",
   "entscheidung": ""
  },
@@ -15806,32 +15864,6 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Matchmaking platform for Driving Urban Transitions (DUT) Call 2026",
-  "start": "2027-04-30",
-  "ende": "2027-04-30",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://een.ec.europa.eu/events/matchmaking-platform-driving-urban-transitions-dut-call-2026",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "een-events",
-  "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-04-30|een.ec.europa.eu/events/matchmaking-platform-driving-urban-transitions-dut-call-2026",
-  "quellen": [
-   "een-events"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "Torsten Sträter",
@@ -16460,6 +16492,33 @@
   "entscheidung": "aufgenommen: investorenkonferenz-venturecon-bioeconomy-2027"
  },
  {
+  "titel": "LfA-Finanzierungssprechtag in Regensburg",
+  "start": "2027-06-01",
+  "ende": "2027-06-01",
+  "ort": "Handwerkskammer in Regensburg, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.hwkno.de/termine/lfa-finanzierungssprechtag-in-regensburg-76,0,evedetail.html?eve=1861",
+  "veranstalter": "Handwerkskammer Niederbayern-Oberpfalz und Industrie- und Handelskammer für Oberpfalz / Kelheim",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwkno",
+  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung",
+   "Handwerk",
+   "Logistik & Handel"
+  ],
+  "schluessel": "2027-06-01|hwkno.de/termine/lfa-finanzierungssprechtag-in-regensburg-76,0,evedetail.html",
+  "quellen": [
+   "hwkno"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Startup Demo Night & Prämierung zur Phase 2 im Münchener Businessplan Wettbewerb 2027",
   "start": "2027-06-01",
   "ende": "2027-06-01",
@@ -16902,6 +16961,29 @@
   "entscheidung": ""
  },
  {
+  "titel": "The Big Bang Fair 2027 - Day 1",
+  "start": "2027-06-15",
+  "ende": "2027-06-15",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/the-big-bang-fair/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-15|thenec.co.uk/events/the-big-bang-fair",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "achema-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "DIKITALE",
   "start": "2027-06-16",
   "ende": "2027-06-17",
@@ -16925,6 +17007,52 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "valve-world-expo-2026",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "The Big Bang Fair 2027 - Day 2",
+  "start": "2027-06-16",
+  "ende": "2027-06-16",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/the-big-bang-fair/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-16|thenec.co.uk/events/the-big-bang-fair",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "achema-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "The Big Bang Fair 2027 - Day 3",
+  "start": "2027-06-17",
+  "ende": "2027-06-17",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/the-big-bang-fair/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-17|thenec.co.uk/events/the-big-bang-fair",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "achema-2027",
+  "entscheidung": ""
  },
  {
   "titel": "Deutsche Gesellschaft für Senologie e.V.",
@@ -17117,6 +17245,32 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-11-21",
+  "erfasst_als": "metec-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "European Sustainable Energy Week 2027 (Brussels & online)",
+  "start": "2027-06-23",
+  "ende": "2027-06-25",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://ectp.info/event/european-sustainable-energy-week-2027/",
+  "veranstalter": "",
+  "kurz": "As Europe continues to strengthen its energy security, competitiveness and resilience, the European Sustainable Energy Week (EUSEW) will bring the clean energy community together to discuss key policy trends and perspect",
+  "methode": "ical",
+  "quelle_id": "ectp-events",
+  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-06-23|ectp.info/event/european-sustainable-energy-week-2027",
+  "quellen": [
+   "ectp-events"
+  ],
+  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "metec-2027",
   "entscheidung": ""
  },
@@ -17493,31 +17647,6 @@
   "entscheidung": "abgelehnt: Rückblick, kein neuer Termin"
  },
  {
-  "titel": "Verleihung Goldene Meisterbriefe",
-  "start": "2027-07-02",
-  "ende": "2027-07-02",
-  "ort": "Bürgersaal, Ergolding",
-  "land": "",
-  "online": false,
-  "url": "https://www.hwkno.de/termine/verleihung-goldene-meisterbriefe-76,0,evedetail.html?eve=1842",
-  "veranstalter": "Handwerkskammer Niederbayern-Oberpfalz",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "hwkno",
-  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Handwerk"
-  ],
-  "schluessel": "2027-07-02|hwkno.de/termine/verleihung-goldene-meisterbriefe-76,0,evedetail.html",
-  "quellen": [
-   "hwkno"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": "verleihung-goldene-meisterbriefe-2027",
-  "entscheidung": ""
- },
- {
   "titel": "DROPZONEXPO",
   "start": "2027-07-04",
   "ende": "2027-07-04",
@@ -17882,31 +18011,6 @@
   "entscheidung": "aufgenommen: wie-nutze-ich-ki-um-schneller-auf-bessere-ideen-zu-kommen-2027"
  },
  {
-  "titel": "Verleihung Goldene Meisterbriefe",
-  "start": "2027-07-29",
-  "ende": "2027-07-29",
-  "ort": "Schwarzachtalhalle, Neunburg vorm Wald",
-  "land": "",
-  "online": false,
-  "url": "https://www.hwkno.de/termine/verleihung-goldene-meisterbriefe-76,0,evedetail.html?eve=1843",
-  "veranstalter": "Handwerkskammer Niederbayern-Oberpfalz",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "hwkno",
-  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Handwerk"
-  ],
-  "schluessel": "2027-07-29|hwkno.de/termine/verleihung-goldene-meisterbriefe-76,0,evedetail.html",
-  "quellen": [
-   "hwkno"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": "verleihung-goldene-meisterbriefe-2027",
-  "entscheidung": ""
- },
- {
   "titel": "Formex August 2027",
   "start": "2027-08-24",
   "ende": "2027-08-26",
@@ -18027,30 +18131,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "valve-world-expo-2026",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "IAA Mobility 2027",
-  "start": "2027-09-06",
-  "ende": "2027-09-06",
-  "ort": "München",
-  "land": "",
-  "online": false,
-  "url": "https://www.bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/detail/iaa-mobility-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bayern-innovativ",
-  "quelle_name": "Bayern Innovativ – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-09-06|bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/detail/iaa-mobility-2027",
-  "quellen": [
-   "bayern-innovativ"
-  ],
-  "zuerst_gesehen": "2026-12-05",
-  "erfasst_als": "iaa-mobility-2027",
-  "entscheidung": "aufgenommen: iaa-mobility-2027"
  },
  {
   "titel": "IFA 2027",
@@ -18396,30 +18476,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
-  "titel": "NEXTCHAIN - Building Europe's Future Value Chains",
-  "start": "2027-10-03",
-  "ende": "2027-10-03",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://een.ec.europa.eu/events/nextchain-building-europes-future-value-chains",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "een-events",
-  "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-10-03|een.ec.europa.eu/events/nextchain-building-europes-future-value-chains",
-  "quellen": [
-   "een-events"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "Bar Convent Berlin",
