@@ -2,7 +2,7 @@
  "quelle": "liste-groundbreakers",
  "name": "GROUNDBREAKERS – Start-ups",
  "url": "https://groundbreakers.io/en",
- "abgerufen": "2026-12-09",
+ "abgerufen": "2026-12-10",
  "koepfe": [
   "What brings you here?",
   "From pitch deck to paying customer",
@@ -14,10 +14,10 @@
   "European Challenge",
   "GROUNDBREAKERS Alumni",
   "Nice to meet you",
-  "Cyber Valley Impulse: AI in Architecture, Engineering and Construction",
   "AECO Hackathon @BAU 2027",
   "Bauen der Zukunft – Heilbronn",
   "Bauen der Zukunft – Berlin",
+  "Bauen der Zukunft – Hamburg",
   "Your Innovation­Department",
   "Venture Clienting",
   "GROUNDBREAKERS Tool",
@@ -368,7 +368,6 @@
   "Unternehmensgruppe Metzger + Co.",
   "MÖRK",
   "SchwörerHaus",
-  "Stadtwerke Stuttgart",
   "Werner Sobek",
   "albrings + müller",
   "JKM consult",
@@ -397,6 +396,7 @@
   "Talent & Enablement",
   "What Companies Often Ask Us",
   "A First Conversation – As Equals",
+  "Hi Tech! Batch #11: International ConTech Startups Meet Stuttgart’s Construction Industry",
   "That Was the GROUNDBREAKERS Summit 2026",
   "Straw That Bears Loads: Topping-Out for the StrawBrick Pavilion",
   "Renderings in Minutes Instead of Hours: VisioPlan & SchwörerHaus",
@@ -462,26 +462,6 @@
    "extern": false
   },
   {
-   "text": "Hydrop systems",
-   "url": "https://www.groundbreakers.io/en/alumni/hydrop-systems",
-   "extern": false
-  },
-  {
-   "text": "Pelicad",
-   "url": "https://www.groundbreakers.io/en/alumni/pelicad",
-   "extern": false
-  },
-  {
-   "text": "Azekura",
-   "url": "https://www.groundbreakers.io/en/alumni/azekura",
-   "extern": false
-  },
-  {
-   "text": "Register Now >",
-   "url": "https://www.eventbrite.de/e/cyber-valley-impulse-on-aec-tickets-2004758351195",
-   "extern": true
-  },
-  {
    "text": "Info & Application >",
    "url": "https://hackathonhub.eu/aeco-bau-2027",
    "extern": true
@@ -497,7 +477,12 @@
    "extern": true
   },
   {
-   "text": "+3 more events View All >",
+   "text": "More on Bauen der Zukunft >",
+   "url": "https://www.bauenderzukunft.com/",
+   "extern": true
+  },
+  {
+   "text": "+2 more events View All >",
    "url": "https://www.groundbreakers.io/en/events",
    "extern": false
   },
@@ -1528,11 +1513,6 @@
   },
   {
    "text": "Visit Website >",
-   "url": "https://www.stadtwerke-stuttgart.de",
-   "extern": true
-  },
-  {
-   "text": "Visit Website >",
    "url": "https://www.wernersobek.com",
    "extern": true
   },
@@ -1583,6 +1563,11 @@
   },
   {
    "text": "Read Article >",
+   "url": "https://www.groundbreakers.io/en/magazin/hi-tech-batch-11-stuttgart",
+   "extern": false
+  },
+  {
+   "text": "Read more >",
    "url": "https://www.groundbreakers.io/en/magazin/summit-2026",
    "extern": false
   },
@@ -1884,6 +1869,81 @@
   {
    "text": "More about the Summit >",
    "url": "https://www.groundbreakers.io/en/summit",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "Startup Welcome Package Stuttgart Region",
+   "url": "https://www.groundbreakers.io/en/international-batch",
+   "extern": false
+  },
+  {
+   "text": "CH / Switzerland EcoTool calculates the carbon footprint and costs of a building directly from early design sketches, without a BIM model View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/ecotool",
+   "extern": false
+  },
+  {
+   "text": "FI / Finland Ekotekt robotically prints precast concrete elements with integrated hempcrete View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/ekotekt",
+   "extern": false
+  },
+  {
+   "text": "CH / Switzerland Foldcast replaces timber and metal formwork with digitally fabricated paper formwork View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/foldcast",
+   "extern": false
+  },
+  {
+   "text": "AT / Austria Hempstatic makes acoustic panels from hemp, without plastic or chemical flame retardants View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/hempstatic",
+   "extern": false
+  },
+  {
+   "text": "CH / Switzerland Impact Build prints load-bearing walls from gravel and excavation residues, without cement View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/impact-build",
+   "extern": false
+  },
+  {
+   "text": "CH / Switzerland LAYERED sprays plaster, insulation and coatings with a mobile robot View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/layered",
+   "extern": false
+  },
+  {
+   "text": "FI / Finland Metroc shows construction companies new projects as early as the planning phase View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/metroc",
+   "extern": false
+  },
+  {
+   "text": "EE / Estonia Myceen makes insulation from mycelium and industrial residues View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/myceen",
+   "extern": false
+  },
+  {
+   "text": "CH / Switzerland Timber Carbon turns the CO₂ stored in timber construction into tradable carbon credits View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/timber-carbon",
+   "extern": false
+  },
+  {
+   "text": "venture clienting",
+   "url": "https://www.groundbreakers.io/en/topics/venture-clienting",
+   "extern": false
+  },
+  {
+   "text": "More about the International Batch >",
+   "url": "https://www.groundbreakers.io/en/international-batch",
+   "extern": false
+  },
+  {
+   "text": "Subscribe to the Newsletter >",
+   "url": "https://www.groundbreakers.io/en/newsletter",
    "extern": false
   },
   {
@@ -2250,26 +2310,6 @@
    "text": "Read Article >",
    "url": "https://www.groundbreakers.io/en/magazin/strawbrick",
    "extern": false
-  },
-  {
-   "text": "Hydrop systems",
-   "url": "https://www.groundbreakers.io/en/alumni/hydrop-systems",
-   "extern": false
-  },
-  {
-   "text": "Pelicad",
-   "url": "https://www.groundbreakers.io/en/alumni/pelicad",
-   "extern": false
-  },
-  {
-   "text": "Azekura",
-   "url": "https://www.groundbreakers.io/en/alumni/azekura",
-   "extern": false
-  },
-  {
-   "text": "Register Now >",
-   "url": "https://www.eventbrite.de/e/cyber-valley-impulse-on-aec-tickets-2004758351195",
-   "extern": true
   },
   {
    "text": "Info & Application >",

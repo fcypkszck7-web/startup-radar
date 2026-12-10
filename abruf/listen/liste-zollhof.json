@@ -2,8 +2,10 @@
  "quelle": "liste-zollhof",
  "name": "ZOLLHOF – Start-ups",
  "url": "https://zollhof.de/startups/",
- "abgerufen": "2026-12-09",
- "koepfe": [],
+ "abgerufen": "2026-12-10",
+ "koepfe": [
+  "Can we use cookies?"
+ ],
  "links": [
   {
    "text": "BLOG",
@@ -26,8 +28,18 @@
    "extern": false
   },
   {
-   "text": "Cookies Policy",
+   "text": "Cookie settings",
+   "url": "https://zollhof.de/",
+   "extern": false
+  },
+  {
+   "text": "Privacy Policy",
    "url": "https://zollhof.de/privacy-policy",
+   "extern": false
+  },
+  {
+   "text": "Imprint",
+   "url": "https://zollhof.de/imprint",
    "extern": false
   }
  ],
