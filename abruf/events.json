@@ -1,123 +1,5 @@
 [
  {
-  "titel": "Christmas Party World 2026 - Day 15",
-  "start": "2026-12-11",
-  "ende": "2026-12-11",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-11|thenec.co.uk/events/christmas-party-world-2026",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "ultimate-demo-day-2026",
-  "entscheidung": ""
- },
- {
-  "titel": "Retromóvil Madrid",
-  "start": "2026-12-11",
-  "ende": "2026-12-13",
-  "ort": "IFEMA, Madrid",
-  "land": "ES",
-  "online": false,
-  "url": "https://www.ifema.es/retromovil-madrid",
-  "veranstalter": "IFEMA MADRID",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-ifema",
-  "quelle_name": "IFEMA Madrid – Messekalender",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-11|ifema.es/retromovil-madrid",
-  "quellen": [
-   "messe-ifema"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "Starlite",
-  "start": "2026-12-11",
-  "ende": "2026-12-21",
-  "ort": "IFEMA, Madrid",
-  "land": "ES",
-  "online": false,
-  "url": "https://www.ifema.es/starlite-madrid",
-  "veranstalter": "IFEMA MADRID",
-  "kurz": "15 años siendo irrepetibles",
-  "methode": "json-ld",
-  "quelle_id": "messe-ifema",
-  "quelle_name": "IFEMA Madrid – Messekalender",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-11|ifema.es/starlite-madrid",
-  "quellen": [
-   "messe-ifema"
-  ],
-  "zuerst_gesehen": "2026-11-20",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "Winter Funland - Day 7",
-  "start": "2026-12-11",
-  "ende": "2026-12-11",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-11|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "20. European Headache Congress",
-  "start": "2026-12-12",
-  "ende": "2026-12-12",
-  "ort": "hub27",
-  "land": "",
-  "online": false,
-  "url": "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/20-european-headache-congress-2026",
-  "veranstalter": "",
-  "kurz": "Walls Come Down",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "messe-berlin",
-  "quelle_name": "Messe Berlin – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Dach & Gebäudehülle"
-  ],
-  "schluessel": "2026-12-12|messe-berlin.de/de/veranstaltungen/veranstaltungskalender/20-european-headache-congress-2026",
-  "quellen": [
-   "messe-berlin"
-  ],
-  "zuerst_gesehen": "2026-11-17",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "Christmas Party World 2026 - Day 16",
   "start": "2026-12-12",
   "ende": "2026-12-12",
@@ -139,78 +21,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "ultimate-demo-day-2026",
   "entscheidung": ""
- },
- {
-  "titel": "Forschen – Lernen – Erinnern",
-  "start": "2026-12-12",
-  "ende": "2026-12-12",
-  "ort": "Zentralbücherei - Lesehalle, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/618709",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-12|regensburg.de/veranstaltungen/detail/618709",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-11-24",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur/Geisteswissenschaft)"
- },
- {
-  "titel": "Is Your Startup Idea Worth Building?",
-  "start": "2026-12-12",
-  "ende": "2026-12-12",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://dev.events/conferences/is-your-startup-idea-worth-building-317670078",
-  "veranstalter": "",
-  "kurz": "Startup meetup Online",
-  "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-12|dev.events/conferences/is-your-startup-idea-worth-building-317670078",
-  "quellen": [
-   "dev-events-at"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Oro Viejo",
-  "start": "2026-12-12",
-  "ende": "2026-12-12",
-  "ort": "IFEMA, Madrid",
-  "land": "ES",
-  "online": false,
-  "url": "https://www.ifema.es/oro-viejo-by-dj-nano",
-  "veranstalter": "IFEMA MADRID",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-ifema",
-  "quelle_name": "IFEMA Madrid – Messekalender",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-12|ifema.es/oro-viejo-by-dj-nano",
-  "quellen": [
-   "messe-ifema"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "Winter Funland - Day 8",
@@ -2488,6 +2298,31 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Is Your Startup Idea Worth Building?",
+  "start": "2026-12-19",
+  "ende": "2026-12-19",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://dev.events/conferences/is-your-startup-idea-worth-building-317671924",
+  "veranstalter": "",
+  "kurz": "Startup meetup Online",
+  "methode": "json-ld",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-19|dev.events/conferences/is-your-startup-idea-worth-building-317671924",
+  "quellen": [
+   "dev-events-at"
+  ],
+  "zuerst_gesehen": "2026-12-13",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Malte Marten Trio with special guest Lubiana",
