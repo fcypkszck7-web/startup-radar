@@ -1,51 +1,5 @@
 [
  {
-  "titel": "Christmas Party World 2026 - Day 16",
-  "start": "2026-12-12",
-  "ende": "2026-12-12",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-12|thenec.co.uk/events/christmas-party-world-2026",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "ultimate-demo-day-2026",
-  "entscheidung": ""
- },
- {
-  "titel": "Winter Funland - Day 8",
-  "start": "2026-12-12",
-  "ende": "2026-12-12",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-12|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "Christmas Party World 2026 - Day 17",
   "start": "2026-12-13",
   "ende": "2026-12-13",
@@ -69,28 +23,52 @@
   "entscheidung": ""
  },
  {
-  "titel": "Jimmy Carr",
+  "titel": "Hlger Paetz: \"So schön war's noch selten\" Der satirisch-politische Jahresrückblick",
   "start": "2026-12-13",
   "ende": "2026-12-13",
-  "ort": "",
+  "ort": "STATT-THEATER Kleinkunstbühne, Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.rai.nl/agenda/jimmy-car-2026",
+  "url": "https://www.regensburg.de/veranstaltungen/detail/617703",
   "veranstalter": "",
-  "kurz": "Britse comedian Jimmy Carr komt op bezoek bij de RAI",
+  "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "messe-rai",
-  "quelle_name": "RAI Amsterdam – Agenda",
-  "region_hinweis": "Europa",
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2026-12-13|rai.nl/agenda/jimmy-car-2026",
+  "schluessel": "2026-12-13|regensburg.de/veranstaltungen/detail/617703",
   "quellen": [
-   "messe-rai"
+   "regensburg-wirtschaft"
   ],
-  "zuerst_gesehen": "2026-11-09",
+  "zuerst_gesehen": "2026-12-14",
   "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
+  "entscheidung": ""
+ },
+ {
+  "titel": "Pop-Up-Weihnachtsmarkt „Winterglimmer“",
+  "start": "2026-12-13",
+  "ende": "2026-12-13",
+  "ort": "Leerer Beutel, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622307",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-13|regensburg.de/veranstaltungen/detail/622307",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Winter Funland - Day 9",
@@ -139,32 +117,6 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
-  "titel": "Einladung zum Filmabend: „The A-Word: The Future of Aging“.",
-  "start": "2026-12-14",
-  "ende": "2026-12-14",
-  "ort": "G0 12 / G0 13",
-  "land": "",
-  "online": false,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/einladung-zum-filmabend-the-a-word-the-future-of-aging",
-  "veranstalter": "",
-  "kurz": "The A-Word: The Future of Aging ist ein Dokumentarfilm aus dem Jahr 2026 unter der Regie von Greg Kohs (Produktion: Gary Krieg), der sich mit Langlebigkeitsforschung und der Frage beschäftigt, ob das Ziel eher ein länger",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Industrie & Fertigung"
-  ],
-  "schluessel": "2026-12-14|haw-landshut.de/veranstaltungen/termin/einladung-zum-filmabend-the-a-word-the-future-of-aging",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Is Founder Institute Worth It? An Honest AMA on Cost, Time and Results",
   "start": "2026-12-14",
   "ende": "2026-12-14",
@@ -188,7 +140,7 @@
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Klimawandel und Habitat­veränderungen – Neue Erkenntnisse zum Insektensterben",
@@ -212,7 +164,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Lernwerkstatt Religionsunterricht: Vielfalt erleben: Weihnachten",
@@ -236,58 +188,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "MASTERS EXPO",
-  "start": "2026-12-14",
-  "ende": "2026-12-14",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.rai.nl/agenda/masters-expo-2026",
-  "veranstalter": "",
-  "kurz": "MASTERS EXPO is Europe’s premium business fair, unique in its concept. Each year, around 350 national and international parties come together here amidst an atmosphere of vibrant entrepreneurship.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "messe-rai",
-  "quelle_name": "RAI Amsterdam – Agenda",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-14|rai.nl/agenda/masters-expo-2026",
-  "quellen": [
-   "messe-rai"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikumsmesse"
- },
- {
-  "titel": "Online-Fortbildung „LCA – Einführung in die Nachhaltigkeit im Gebäudesektor (WG & NWG)“ vom 14.12. bis 17.12.2026",
-  "start": "2026-12-14",
-  "ende": "2026-12-14",
-  "ort": "GIH Baden-Württemberg Webinarplattform",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/online-fortbildung-lca-einfuehrung-in-die-nachhaltigkeit-im-gebaeudesektor-wg-nwg-vom-14-12-bis-17-12-2026/",
-  "veranstalter": "",
-  "kurz": "LCA – Einführung in die Nachhaltigkeit im Gebäudesektor (WG & NWG) | Online-Zertifikatslehrgang | 16 UE Der GIH Baden-Württemberg bietet vom […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Material & Kreislauf"
-  ],
-  "schluessel": "2026-12-14|gih.de/veranstaltung/online-fortbildung-lca-einfuehrung-in-die-nachhaltigkeit-im-gebaeudesektor-wg-nwg-vom-14-12-bis-17-12-2026",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-08",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Start-up Talk Esslingen: Neues wagen. Zukunft gestalten.",
@@ -311,8 +212,8 @@
    "startup-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "start-up-talk-esslingen-neues-wagen-zukunft-gestalten-2026",
+  "entscheidung": "aufgenommen: start-up-talk-esslingen-neues-wagen-zukunft-gestalten-2026"
  },
  {
   "titel": "Winter Funland - Day 10",
@@ -360,8 +261,8 @@
    "austrianstartups"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "153-austrianstartups-stammtisch-digital-euro-ready-set-build-2026",
+  "entscheidung": "aufgenommen: 153-austrianstartups-stammtisch-digital-euro-ready-set-build-2026"
  },
  {
   "titel": "Brauchen Unternehmen noch Berufseinsteiger? Einstieg und Talententwicklung im KI-Zeitalter",
@@ -411,7 +312,7 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-11-30",
-  "erfasst_als": "businessplan-fuer-bank-und-gruendung-2026-1216",
+  "erfasst_als": "businessplan-so-gehst-du-richtig-vor-2026-1216",
   "entscheidung": ""
  },
  {
@@ -487,7 +388,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
  },
  {
   "titel": "Deadline StreamUp",
@@ -587,7 +488,7 @@
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Gastvortrag: Katastrophen erinnern. Geschichte, Verwundbarkeit und Umwelt­gerechtigkeit in den USA und der atlantischen Welt",
@@ -611,7 +512,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "HLCF webinar – One year on: European Strategy for Housing Construction, 15 December",
@@ -710,7 +611,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "STARTUP xpress CURRICULUM Advanced: Finanzplanung als Basis für Finanzierung und Controlling",
@@ -842,7 +743,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Veranstaltung: School Systems Worldwide",
@@ -866,7 +767,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Veranstaltung: Wissen schafft Zukunft. Sozial- und geisteswissenschaftliche Perspektiven auf nachhaltigen Konsum",
@@ -892,7 +793,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Vortragsreihe Bauingenieurwesen im Wintersemester 2026/27, Vom schwierigen Berufseinstieg zur internationalen Baupraxis - Ein Alumni berichtet",
@@ -1065,34 +966,8 @@
    "hwk-muenchen"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Businessplan für Bank und Gründung",
-  "start": "2026-12-16",
-  "ende": "2026-12-16",
-  "ort": "Schleifenstraße 57, 1/2, Königsbrunn",
-  "land": "",
-  "online": true,
-  "url": "https://www.gruenderland.bayern/veranstaltungen/event/businessplan-fuer-bank-und-gruendung-4/",
-  "veranstalter": "",
-  "kurz": "Sind Sie bereit, Ihre Geschäftsidee auf die nächste Stufe zu stellen? Dann verpassen Sie nicht unser neues Webinar \"Businessplan - so gehen Sie richtig vor\".",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gruenderland-bayern",
-  "quelle_name": "Gründerland Bayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-16|gruenderland.bayern/veranstaltungen/event/businessplan-fuer-bank-und-gruendung-4",
-  "quellen": [
-   "gruenderland-bayern"
-  ],
-  "zuerst_gesehen": "2026-11-20",
-  "erfasst_als": "businessplan-fuer-bank-und-gruendung-2026-1216",
-  "entscheidung": "aufgenommen: businessplan-fuer-bank-und-gruendung-2026-1216"
+  "erfasst_als": "businessplan-so-gehst-du-richtig-vor-2026-1216",
+  "entscheidung": "aufgenommen: businessplan-so-gehst-du-richtig-vor-2026-1216"
  },
  {
   "titel": "Christmas Party World 2026 - Day 20",
@@ -1186,34 +1061,8 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Einstiegsseminar für Existenzgründer im Handwerk in München",
-  "start": "2026-12-16",
-  "ende": "2026-12-16",
-  "ort": "Online",
-  "land": "",
-  "online": true,
-  "url": "https://www.hwk-muenchen.de/termine/einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muenchen-74,0,evedetail.html?eve=5160",
-  "veranstalter": "Existenzgründungsberatung der Handwerkskammer für München und Oberbayern",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "hwk-muenchen",
-  "quelle_name": "Handwerkskammer für München und Oberbayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Handwerk",
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-16|hwk-muenchen.de/termine/einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muenchen-74,0,evedetail.html",
-  "quellen": [
-   "hwk-muenchen"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": "einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muench-2026",
-  "entscheidung": "aufgenommen: einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muench-2026"
+  "erfasst_als": "online-fortbildung-lca-einfuehrung-in-die-nachhaltigkeit-im-2026",
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "European Cyber Week 2026 B2Match - One Event, One Months of Connections",
@@ -1239,7 +1088,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "IP-Workshop: Sind Softwarelösungen patentierbar?",
@@ -1344,6 +1193,32 @@
   "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
  },
  {
+  "titel": "Online-Einstiegsseminar für Existenzgründer im Handwerk in München",
+  "start": "2026-12-16",
+  "ende": "2026-12-16",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.hwk-muenchen.de/termine/online-einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muenchen-74,0,evedetail.html?eve=5160",
+  "veranstalter": "Existenzgründungsberatung der Handwerkskammer für München und Oberbayern",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwk-muenchen",
+  "quelle_name": "Handwerkskammer für München und Oberbayern – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Handwerk",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2026-12-16|hwk-muenchen.de/termine/online-einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muenchen-74,0,evedetail.html",
+  "quellen": [
+   "hwk-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": "einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muench-2026",
+  "entscheidung": ""
+ },
+ {
   "titel": "Open Innovation Challenges 2026",
   "start": "2026-12-16",
   "ende": "2026-12-16",
@@ -1415,8 +1290,8 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-08",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "schulung-zum-waermepumpen-pre-check-fuer-gih-nord-und-gih-ni-2026",
+  "entscheidung": "aufgenommen: schulung-zum-waermepumpen-pre-check-fuer-gih-nord-und-gih-ni-2026"
  },
  {
   "titel": "Sprechstunde des Welcome Service Region Stuttgart in Ludwigsburg",
@@ -1439,7 +1314,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Einzelberatung bzw. Recruiting-Format ohne Branchenbezug"
  },
  {
   "titel": "Stammtisch Reutlingen/Tübingen – Putz- und Fassadensysteme mit patrick Faller",
@@ -1464,8 +1339,8 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "stammtisch-reutlingen-tuebingen-putz-und-fassadensysteme-mit-2026",
+  "entscheidung": "aufgenommen: stammtisch-reutlingen-tuebingen-putz-und-fassadensysteme-mit-2026"
  },
  {
   "titel": "Start-Up Basics – Marketing",
@@ -1489,8 +1364,8 @@
    "startup-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "start-up-basics-marketing-2026",
+  "entscheidung": "aufgenommen: start-up-basics-marketing-2026"
  },
  {
   "titel": "Startup Co-Founder Matching",
@@ -1514,8 +1389,8 @@
    "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "startup-co-founder-matching-2026",
+  "entscheidung": "aufgenommen: startup-co-founder-matching-2026"
  },
  {
   "titel": "Veranstaltung: Kritische Perspektiven auf Bildung für nachhaltige Entwicklung: Theoretische Grundlagen und Praxisanwendungen",
@@ -1541,7 +1416,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Winter Funland - Day 12",
@@ -1590,7 +1465,7 @@
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Christmas Party World 2026 - Day 21",
@@ -1663,8 +1538,8 @@
    "startup-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "gruendungs-werkstatt-jahresrueckblick-weihnachtsfeier-2026",
+  "entscheidung": "aufgenommen: gruendungs-werkstatt-jahresrueckblick-weihnachtsfeier-2026"
  },
  {
   "titel": "Healthtech Innovation Heroes - Reinraumkonzepte in der Praxis - zu Gast bei Hoefer & Sohn",
@@ -1886,8 +1761,8 @@
    "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "sibb-incubator-2027-info-session-ama-on-the-berlin-startup-s-2026",
+  "entscheidung": "aufgenommen: sibb-incubator-2027-info-session-ama-on-the-berlin-startup-s-2026"
  },
  {
   "titel": "Stammtisch Nordhessen",
@@ -1909,7 +1784,7 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "mobility-experts-stammtisch-afterwork-2026",
+  "erfasst_als": "153-austrianstartups-stammtisch-digital-euro-ready-set-build-2026",
   "entscheidung": ""
  },
  {
@@ -1932,7 +1807,7 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "mobility-experts-stammtisch-afterwork-2026",
+  "erfasst_als": "153-austrianstartups-stammtisch-digital-euro-ready-set-build-2026",
   "entscheidung": ""
  },
  {
@@ -1957,7 +1832,7 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "mobility-experts-stammtisch-afterwork-2026",
+  "erfasst_als": "153-austrianstartups-stammtisch-digital-euro-ready-set-build-2026",
   "entscheidung": ""
  },
  {
@@ -2084,6 +1959,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Ausstellung: Licht, Schatten und viele Farben - Die Filmfestivals in Spanien im Spiegel ihrer Plakate",
+  "start": "2026-12-18",
+  "ende": "2026-12-18",
+  "ort": "Universität Regensburg - Universitätsbibliothek - Zentralbibliothek Oberes Foyer, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622897",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-18|regensburg.de/veranstaltungen/detail/622897",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-11-30",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur/Geisteswissenschaft)"
+ },
+ {
   "titel": "Christmas Party World 2026 - Day 22",
   "start": "2026-12-18",
   "ende": "2026-12-18",
@@ -2203,31 +2102,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Offene Sprechstunde Landshut Graduate Center",
-  "start": "2026-12-18",
-  "ende": "2026-12-18",
-  "ort": "N3 21",
-  "land": "",
-  "online": false,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20261218",
-  "veranstalter": "",
-  "kurz": "Offene Sprechstunde des Graduate Centers",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-18|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20261218",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-11-25",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
+  "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
  },
  {
   "titel": "Tatsächlich Liebe in Concert - Der Weihnachtsklassiker mit Live-Orchester",
@@ -2322,7 +2197,7 @@
   ],
   "zuerst_gesehen": "2026-12-13",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Malte Marten Trio with special guest Lubiana",
@@ -2395,6 +2270,32 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
+  "titel": "Ausstellung \"Über die Zeit erhaben - Metallkunst der Werkstätte Weichmann\"",
+  "start": "2026-12-20",
+  "ende": "2026-12-20",
+  "ort": "Kunst- und Gewerbeverein Regensburg, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622198",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Metall & Oberflächen"
+  ],
+  "schluessel": "2026-12-20|regensburg.de/veranstaltungen/detail/622198",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-11-24",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur/Geisteswissenschaft)"
+ },
+ {
   "titel": "Christmas Party World 2026 - Day 24",
   "start": "2026-12-20",
   "ende": "2026-12-20",
@@ -2416,6 +2317,54 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Der Weihnachtsapfel",
+  "start": "2026-12-20",
+  "ende": "2026-12-20",
+  "ort": "Treffpunkt: Stadtamhof, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/621640",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-20|regensburg.de/veranstaltungen/detail/621640",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-07",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Kunstausstellung 'Touché'",
+  "start": "2026-12-20",
+  "ende": "2026-12-20",
+  "ort": "Thon-Dittmer-Palais, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/570686",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-20|regensburg.de/veranstaltungen/detail/570686",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-07",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Winter Funland - Day 16",
@@ -2464,7 +2413,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Winter Funland - Day 17",
@@ -2512,7 +2461,7 @@
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "IP Workshop: Patenting in Life Science",
@@ -2537,6 +2486,32 @@
   "zuerst_gesehen": "2026-12-01",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
+ },
+ {
+  "titel": "PREMIERE VISION PARIS",
+  "start": "2026-12-22",
+  "ende": "2026-12-22",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.viparis.com/en/news-events/events/premiere-vision-paris-3",
+  "veranstalter": "PREMIERE VISION PARIS",
+  "kurz": "For several editions, Première Vision Paris has been exploring the “Territories of Savoir-Faire”, an editorial platform highlighting the creative heritage a...",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "messe-viparis",
+  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2026-12-22|viparis.com/en/news-events/events/premiere-vision-paris-3",
+  "quellen": [
+   "messe-viparis"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Winter Funland - Day 18",
@@ -2586,6 +2561,30 @@
   "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
+  "titel": "Lucrezia-Markt 2026",
+  "start": "2026-12-23",
+  "ende": "2026-12-23",
+  "ort": "Haidplatz, Kohlenmarkt, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/544318",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-23|regensburg.de/veranstaltungen/detail/544318",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-07",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Winter Funland - Day 19",
   "start": "2026-12-23",
   "ende": "2026-12-23",
@@ -2632,7 +2631,7 @@
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Hillsong Christmas Eve Spectacular",
@@ -2656,7 +2655,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Winter Funland - Day 20",
@@ -2680,30 +2679,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "Offene Sprechstunde Landshut Graduate Center",
-  "start": "2026-12-25",
-  "ende": "2026-12-25",
-  "ort": "N3 21",
-  "land": "",
-  "online": false,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20261225",
-  "veranstalter": "",
-  "kurz": "Offene Sprechstunde des Graduate Centers",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-25|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20261225",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-11-25",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
  },
  {
   "titel": "Winter Funland - Day 21",
@@ -2891,7 +2866,7 @@
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Winter Funland - Day 25",
@@ -2963,7 +2938,7 @@
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Deadline Ernst Göhner Stiftung",
@@ -3085,30 +3060,6 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
-  "titel": "Offene Sprechstunde Landshut Graduate Center",
-  "start": "2027-01-01",
-  "ende": "2027-01-01",
-  "ort": "N3 21",
-  "land": "",
-  "online": false,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270101",
-  "veranstalter": "",
-  "kurz": "Offene Sprechstunde des Graduate Centers",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-01|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270101",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
- },
- {
   "titel": "Winter Funland - Day 28",
   "start": "2027-01-01",
   "ende": "2027-01-01",
@@ -3178,6 +3129,30 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
+  "titel": "Ausstellung \"Albert Hiller - Regensburger Leben & Werk, Modelle & Gemälde\"",
+  "start": "2027-01-04",
+  "ende": "2027-01-04",
+  "ort": "AKUSO Regensburg, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622845",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622845",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Deadline W A de Vigier Foundation Startup Award",
   "start": "2027-01-04",
   "ende": "2027-01-04",
@@ -3226,6 +3201,30 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
+ },
+ {
+  "titel": "Jasmin Schmidt: One door opens",
+  "start": "2027-01-05",
+  "ende": "2027-01-05",
+  "ort": "Schaulager Erdel, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/620787",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-05|regensburg.de/veranstaltungen/detail/620787",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-11-24",
+  "erfasst_als": null,
   "entscheidung": ""
  },
  {
@@ -3253,6 +3252,30 @@
   "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
  },
  {
+  "titel": "Ökumenischer Krippenweg",
+  "start": "2027-01-06",
+  "ende": "2027-01-06",
+  "ort": "Altstadt, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/599486",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-06|regensburg.de/veranstaltungen/detail/599486",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Businessplan Wettbewerb 2027 | Phase 1: Q&A-Session",
   "start": "2027-01-07",
   "ende": "2027-01-07",
@@ -3275,7 +3298,7 @@
    "baystartup"
   ],
   "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "businessplan-wettbewerb-2027-q-a-session-phase-1-2026",
+  "erfasst_als": "businessplan-wettbewerb-2027-q-a-session-phase-1-2027",
   "entscheidung": "aufgenommen: businessplan-wettbewerb-2027-q-a-session-phase-1-2027"
  },
  {
@@ -3302,7 +3325,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "The ASI Show!",
@@ -3351,30 +3374,6 @@
   "zuerst_gesehen": "2026-12-03",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
- },
- {
-  "titel": "Offene Sprechstunde Landshut Graduate Center",
-  "start": "2027-01-08",
-  "ende": "2027-01-08",
-  "ort": "N3 21",
-  "land": "",
-  "online": false,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270108",
-  "veranstalter": "",
-  "kurz": "Offene Sprechstunde des Graduate Centers",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-08|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270108",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
  },
  {
   "titel": "Preview 2027: YFN Day One: Gemeinsam ins Startup-Jahr 2027",
@@ -3672,6 +3671,86 @@
   "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
  },
  {
+  "titel": "Aufzeichnung: Heizungsmonitoring in der Praxis – Technik, Recht & Akzeptanz",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "rkshop bei Eisenkies in Tirol unter Leitung der Spenglermeister Friedrich ...",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-heizungsmonitoring-der-praxis-technik-recht-akzeptanz",
+  "veranstalter": "Gentner Events",
+  "kurz": "Das Thema Heizungsmonitoring gewinnt mit Blick auf Energieeffizienz, Klimaschutz und rechtliche Anforderungen zunehmend an Bedeutung. In diesem Webinar geben Expertinnen und Experten des Kompetenzzentrum Energieeffizienz",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Gebäudetechnik"
+  ],
+  "schluessel": "2027-01-12|events.gentner.de/de/aufzeichnung-heizungsmonitoring-der-praxis-technik-recht-akzeptanz",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Aufzeichnung: Mit Energiespar-Contracting zur energetischen Sanierung öffentlicher Gebäude",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "rkshop bei Eisenkies in Tirol unter Leitung der Spenglermeister Friedrich ...",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-mit-energiespar-contracting-zur-energetischen-sanierung-oeffentlicher-gebaeude",
+  "veranstalter": "Gentner Events",
+  "kurz": "Energiespar-Contracting (ESC) bietet eine effektive Lösung, um die energetische Sanierung insbesondere öffentlicher Gebäude und Liegenschaften voranzutreiben.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar"
+  ],
+  "schluessel": "2027-01-12|events.gentner.de/de/aufzeichnung-mit-energiespar-contracting-zur-energetischen-sanierung-oeffentlicher-gebaeude",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Aufzeichnung: Raumluftqualität unter Druck? – Auf der Suche nach dem passenden Lüftungskonzept",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "rkshop bei Eisenkies in Tirol unter Leitung der Spenglermeister Friedrich ...",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-raumluftqualitaet-unter-druck-auf-der-suche-nach-dem-passenden-lueftungskonzept",
+  "veranstalter": "Gentner Events",
+  "kurz": "Wie gelingt energieeffizientes, gesundes Wohnen mit dem richtigen Lüftungskonzept? Das Webinar am 25.6. zeigt Anforderungen nach DIN 1946-6, passende Systeme und praktische Lösungen.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gebäudetechnik",
+   "Energie & Solar"
+  ],
+  "schluessel": "2027-01-12|events.gentner.de/de/aufzeichnung-raumluftqualitaet-unter-druck-auf-der-suche-nach-dem-passenden-lueftungskonzept",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Baumetall Workshop: Flugzeugmodell aus Titanzink",
   "start": "2027-01-12",
   "ende": "2027-01-12",
@@ -3697,32 +3776,8 @@
    "gentner-events"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Bayerische Businessplan Wettbewerbe 2027 – Abgabe Phase 1",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
-  "ort": "Online-Veranstaltung",
-  "land": "",
-  "online": true,
-  "url": "https://www.gruenderland.bayern/veranstaltungen/event/businessplan-wettbewerb-phase-1/",
-  "veranstalter": "",
-  "kurz": "Geschäftsidee und Kundennutzen",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gruenderland-bayern",
-  "quelle_name": "Gründerland Bayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-12|gruenderland.bayern/veranstaltungen/event/businessplan-wettbewerb-phase-1",
-  "quellen": [
-   "gruenderland-bayern"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": "hardware-luzern-2027",
-  "entscheidung": ""
+  "erfasst_als": "baumetall-workshop-flugzeugmodell-aus-titanzink-2027",
+  "entscheidung": "aufgenommen: baumetall-workshop-flugzeugmodell-aus-titanzink-2027"
  },
  {
   "titel": "Businessplan Wettbewerb 2027 | Phase 1: Q&A-Session",
@@ -3873,8 +3928,8 @@
    "hwkno"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "lfa-finanzierungssprechtag-in-regensburg-2027",
+  "entscheidung": "aufgenommen: lfa-finanzierungssprechtag-in-regensburg-2027"
  },
  {
   "titel": "Lunch Bag Sessions",
@@ -3899,6 +3954,31 @@
   "zuerst_gesehen": "2026-11-28",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
+ },
+ {
+  "titel": "Online-Infoveranstaltung zum Wärmepumpen Pre-Check",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "Online",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/online-infoveranstaltung-zum-waermepumpen-pre-check-2/",
+  "veranstalter": "",
+  "kurz": "Eine interne Veranstaltung für GIH Mitglieder. Wir stellen Dir Details zum GIH NRW Wärmepumpen Pre-Check vor. Diese Infoveranstaltung führt dich in die […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gebäudetechnik"
+  ],
+  "schluessel": "2027-01-12|gih.de/veranstaltung/online-infoveranstaltung-zum-waermepumpen-pre-check-2",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "PMG Promogift",
@@ -4047,7 +4127,7 @@
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Startup-Neugründungen 2027",
@@ -4123,6 +4203,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Aufzeichnung: Gesundheitliche Eignung nach Fahrerlaubnisverordnung (FeV) (in Kooperation mit der DGAUM)",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-gesundheitliche-eignung-nach-fahrerlaubnisverordnung-fev-kooperation-mit-der-dgaum",
+  "veranstalter": "Gentner Events",
+  "kurz": "Fahreignung im Wandel: Erfahren Sie im Webinar, welche neuen Regelungen der FeV gelten und wie gesundheitliche Aspekte rechtssicher bewertet werden.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-13|events.gentner.de/de/aufzeichnung-gesundheitliche-eignung-nach-fahrerlaubnisverordnung-fev-kooperation-mit-der-dgaum",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Aufzeichnung: Gesundheitliche Wirkungen hochfrequenter elektromagnetischer Felder (in Kooperation mit der DGAUM)",
   "start": "2027-01-13",
   "ende": "2027-01-13",
@@ -4144,7 +4248,7 @@
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
  },
  {
   "titel": "Aufzeichnung: KI-Booster für die arbeitsmedizinische Praxis – Fortgeschrittene Techniken mit CustomGPT, Gamma & Co.",
@@ -4195,7 +4299,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
  },
  {
   "titel": "Aufzeichnung: Neues zum Impfen – aus Theorie und Praxis 2025 (in Kooperation mit der DGAUM)",
@@ -4219,7 +4323,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
  },
  {
   "titel": "Aufzeichnung: Planetary Health - Gesundheit in der Klimakrise (in Kooperation mit der DGAUM)",
@@ -4243,7 +4347,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
  },
  {
   "titel": "Aufzeichnung: Volkskrankheiten – was kann die Arbeitsmedizin in der Prävention und Rehabilitation leisten? (in Kooperation mit der DGAUM)",
@@ -4341,8 +4445,8 @@
    "wrs-termine"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027",
+  "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027"
  },
  {
   "titel": "Cybersecurity Region Stuttgart Meetup bei der IHK Stuttgart",
@@ -4367,8 +4471,8 @@
    "it-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027",
+  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
   "titel": "Digitale Medien – Fluch oder Segen? Haltung finden statt Verbote erteilen!",
@@ -4569,7 +4673,7 @@
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: veralteter Eintrag (Titel mit altem Datum)"
  },
  {
   "titel": "Informationsveranstaltung 1 - Zusatzstudien an der OTH",
@@ -4772,7 +4876,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "schon erfasst: bau-2027"
  },
  {
   "titel": "Deadline Digital Health Lab Day",
@@ -4846,7 +4950,7 @@
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
  },
  {
   "titel": "Deadline Social Business Innovation Lab",
@@ -4872,7 +4976,7 @@
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
  },
  {
   "titel": "Global Forum for Food and Agriculture",
@@ -4920,7 +5024,7 @@
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "JAGEN UND FISCHEN 2027",
@@ -4968,57 +5072,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Offene Sprechstunde Landshut Graduate Center",
-  "start": "2027-01-15",
-  "ende": "2027-01-15",
-  "ort": "N3 21",
-  "land": "",
-  "online": false,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270115",
-  "veranstalter": "",
-  "kurz": "Offene Sprechstunde des Graduate Centers",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-15|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270115",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-12-05",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: hochschulinterne Veranstaltung"
- },
- {
-  "titel": "gate-Network: Female Founders Breakfast",
-  "start": "2027-01-15",
-  "ende": "2027-01-15",
-  "ort": "Garchinger Technologie- und Gründerzentrum GmbH, Garching bei München",
-  "land": "",
-  "online": false,
-  "url": "https://www.gruenderland.bayern/veranstaltungen/event/gate-network-female-founders-break/",
-  "veranstalter": "",
-  "kurz": "Meet entrepreneurs and female founders in a facilitated networking format",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gruenderland-bayern",
-  "quelle_name": "Gründerland Bayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-15|gruenderland.bayern/veranstaltungen/event/gate-network-female-founders-break",
-  "quellen": [
-   "gruenderland-bayern"
-  ],
-  "zuerst_gesehen": "2026-11-22",
-  "erfasst_als": "gate-network-female-founders-breakfast-2027",
-  "entscheidung": "aufgenommen: gate-network-female-founders-breakfast-2027"
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "JUNIOSHOW 2027 – 23rd International Baby Kidswear & Kids Necessities Fair and Brokerage Event",
@@ -5042,7 +5096,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Fremdbranche, außerhalb DACH"
  },
  {
   "titel": "AECO Hackathon @BAU 2027",
@@ -5094,7 +5148,7 @@
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
  },
  {
   "titel": "HOCHZEITSTAGE 2027",
@@ -5191,30 +5245,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "Veranstaltung: Familienführung zur Ausstellung HUMAN NATURE",
-  "start": "2027-01-17",
-  "ende": "2027-01-17",
-  "ort": "Städtische Galerie im Leeren Beutel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-12-2026_familienfuehrung-zur-ausstellung-human-nature",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-regensburg",
-  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-17|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-12-2026_familienfuehrung-zur-ausstellung-human-nature",
-  "quellen": [
-   "uni-regensburg"
-  ],
-  "zuerst_gesehen": "2026-12-04",
-  "erfasst_als": null,
-  "entscheidung": ""
  },
  {
   "titel": "Cool Climate Wine Summit",
@@ -5459,8 +5489,8 @@
    "startup-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "ihk-webinare-startups-und-gruendung-digitalisierung-2027",
+  "entscheidung": "aufgenommen: ihk-webinare-startups-und-gruendung-digitalisierung-2027"
  },
  {
   "titel": "Info-Webinar: Fachkräfte gewinnen mit “Transition Bridge – Fachkräfte für die Zukunft”",
@@ -5487,7 +5517,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Einzelberatung bzw. Recruiting-Format ohne Branchenbezug"
  },
  {
   "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
@@ -5511,8 +5541,8 @@
    "wrs-termine"
   ],
   "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
+  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
   "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
@@ -5538,8 +5568,8 @@
    "it-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
+  "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027"
  },
  {
   "titel": "Steuerfragen – Roundtable – STARTUP xpress CURRICULUM Advanced",
@@ -5563,8 +5593,8 @@
    "startup-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
+  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
   "titel": "Women of Tech im Ländle @ Thieme Verlag",
@@ -5588,8 +5618,8 @@
    "wrs-termine"
   ],
   "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
+  "entscheidung": "aufgenommen: women-of-tech-im-laendle-thieme-verlag-2027"
  },
  {
   "titel": "Women of Tech im Ländle @ Thieme Verlag",
@@ -5614,8 +5644,8 @@
    "it-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
+  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
   "titel": "AI IS CHANGING STARTUPS. WHAT ABOUT THEIR BOARDS?",
@@ -5641,6 +5671,34 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
+ },
+ {
+  "titel": "Aufzeichnung: Solarstromspeicher smarter nutzen",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-solarstromspeicher-smarter-nutzen",
+  "veranstalter": "Gentner Events",
+  "kurz": "Neue Trends, neue Chancen: Erfahren Sie im Webinar, wie Installateure mit bidirektionalem Laden, dynamischen Stromtarifen und innovativen Speicherlösungen zusätzliche Umsätze erschließen können.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Gebäudetechnik",
+   "Handwerk"
+  ],
+  "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-solarstromspeicher-smarter-nutzen",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-14",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -5669,7 +5727,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
  },
  {
   "titel": "Crop Tec - Day 1",
@@ -5718,7 +5776,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
  },
  {
   "titel": "Der Stuttgarter Filmstammtisch trifft sich am 20.01.2027",
@@ -5765,7 +5823,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Eureka Globalstars Japan 2026",
@@ -5957,7 +6015,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Einzelberatung bzw. Recruiting-Format ohne Branchenbezug"
  },
  {
   "titel": "Ringvorlesung “Entrepreneurship” – Innovation in Mobility & Gründungserfahrungen",
@@ -6006,7 +6064,7 @@
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
@@ -6030,7 +6088,7 @@
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Venture Leaders Graduation Ceremony Year 2026",
@@ -6056,7 +6114,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: geschlossene Abschlussfeier"
  },
  {
   "titel": "VäterCampus - Lagerfeuer",
@@ -6080,7 +6138,7 @@
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Webinar: Sunenergy XT neue Powerbox: Von Balkonsolar zur dreiphasigen Energiezentrale",
@@ -6155,7 +6213,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Aufzeichnung: IFH/Intherm Baddesign",
@@ -6179,7 +6237,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
  },
  {
   "titel": "Businessplan Basic (EN)",
@@ -6203,7 +6261,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Crop Tec - Day 2",
@@ -6274,7 +6332,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
  },
  {
   "titel": "Green and Inclusive Future International Brokerage Event (Istanbul)",
@@ -6346,32 +6404,6 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "grundlagen-zur-anwendung-der-neuen-maschinenverordnung-eu-20-2027",
   "entscheidung": ""
- },
- {
-  "titel": "How to Boost Your Startup’s Value with Patents",
-  "start": "2027-01-21",
-  "ende": "2027-01-21",
-  "ort": "gate - Garchinger Technologie -und Gründerzentrum GmbH, Garching bei München",
-  "land": "",
-  "online": false,
-  "url": "https://www.gruenderland.bayern/veranstaltungen/event/how-to-boost-your-startups-value-w/",
-  "veranstalter": "",
-  "kurz": "Join the gate-Academy",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gruenderland-bayern",
-  "quelle_name": "Gründerland Bayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-21|gruenderland.bayern/veranstaltungen/event/how-to-boost-your-startups-value-w",
-  "quellen": [
-   "gruenderland-bayern"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
   "titel": "Informationsveranstaltung - Zusatzstudium Digital Skills",
@@ -6569,32 +6601,8 @@
    "it-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Offene Sprechstunde Landshut Graduate Center",
-  "start": "2027-01-22",
-  "ende": "2027-01-22",
-  "ort": "N3 21",
-  "land": "",
-  "online": false,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270122",
-  "veranstalter": "",
-  "kurz": "Offene Sprechstunde des Graduate Centers",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-22|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270122",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "informationsveranstaltung-kofinanzierungsprogramm-zukunftste-2027",
+  "entscheidung": "aufgenommen: informationsveranstaltung-kofinanzierungsprogramm-zukunftste-2027"
  },
  {
   "titel": "PME : POURQUOI RENFORCER VOTRE CONSEIL D’ADMINISTRATION ?",
@@ -6618,7 +6626,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Unser Dorf hat Zukunft",
@@ -6690,7 +6698,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "boot Düsseldorf",
@@ -6987,8 +6995,8 @@
    "it-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "startup-xpress-curriculum-advanced-marken-bildung-marken-und-2027",
+  "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-marken-bildung-marken-und-2027"
  },
  {
   "titel": "112. Treffen IHK-AnwenderClub „Energie | Klima“",
@@ -7038,7 +7046,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
   "titel": "January Furniture Show - Day 4",
@@ -7087,7 +7095,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Trinkwasserinstallationen richtig betreiben und instand halten",
@@ -7110,56 +7118,8 @@
    "gentner-events"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "UnternehmerSchule Freyung-Grafenau",
-  "start": "2027-01-27",
-  "ende": "2027-01-27",
-  "ort": "GreG FRG, Freyung",
-  "land": "",
-  "online": false,
-  "url": "https://www.gruenderland.bayern/veranstaltungen/event/unternehmerschule-freyung-grafenau/",
-  "veranstalter": "",
-  "kurz": "Die Hans Lindner Stiftung veranstaltet in Kooperation mit zahlreichen Partnern die kostenfreie, sechsteilige Seminarreihe „UnternehmerSchule“.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gruenderland-bayern",
-  "quelle_name": "Gründerland Bayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-27|gruenderland.bayern/veranstaltungen/event/unternehmerschule-freyung-grafenau",
-  "quellen": [
-   "gruenderland-bayern"
-  ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": "unternehmerschule-freyung-grafenau-2027",
-  "entscheidung": "aufgenommen: unternehmerschule-freyung-grafenau-2027"
- },
- {
-  "titel": "Webinar zur Betriebsführung in Kleinunternehmen",
-  "start": "2027-01-27",
-  "ende": "2027-01-27",
-  "ort": "Online-Veranstaltung",
-  "land": "",
-  "online": true,
-  "url": "https://www.gruenderland.bayern/veranstaltungen/event/betriebsfuehrung-in-kleinunternehmen/",
-  "veranstalter": "",
-  "kurz": "Erfahren Sie mehr über das kostenfreie Unternehmenssteuerungssystem ICE",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gruenderland-bayern",
-  "quelle_name": "Gründerland Bayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-27|gruenderland.bayern/veranstaltungen/event/betriebsfuehrung-in-kleinunternehmen",
-  "quellen": [
-   "gruenderland-bayern"
-  ],
-  "zuerst_gesehen": "2026-11-28",
-  "erfasst_als": "webinar-zur-betriebsfuehrung-in-kleinunternehmen-2027",
-  "entscheidung": "aufgenommen: webinar-zur-betriebsfuehrung-in-kleinunternehmen-2027"
+  "erfasst_als": "trinkwasserinstallationen-richtig-betreiben-und-instand-halt-2027",
+  "entscheidung": "aufgenommen: trinkwasserinstallationen-richtig-betreiben-und-instand-halt-2027"
  },
  {
   "titel": "Webinar: MedSach Forum \"Post-COVID-Syndrom\"",
@@ -7266,32 +7226,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "How to Avoid Pricing Mistakes and Maximize Your Startup’s Value",
-  "start": "2027-01-28",
-  "ende": "2027-01-28",
-  "ort": "gate - Garchinger Technologie- und Gründerzentrum GmbH, Garching bei München",
-  "land": "",
-  "online": false,
-  "url": "https://www.gruenderland.bayern/veranstaltungen/event/how-to-avoid-pricing-mistakes-and-m/",
-  "veranstalter": "",
-  "kurz": "Are you charging what your product is really worth? Or are you leaving money on the table?",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gruenderland-bayern",
-  "quelle_name": "Gründerland Bayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-28|gruenderland.bayern/veranstaltungen/event/how-to-avoid-pricing-mistakes-and-m",
-  "quellen": [
-   "gruenderland-bayern"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": "how-to-avoid-pricing-mistakes-and-maximize-your-startup-s-va-2027",
-  "entscheidung": "aufgenommen: how-to-avoid-pricing-mistakes-and-maximize-your-startup-s-va-2027"
- },
- {
   "titel": "Infoveranstaltung zum Projekt „Auszubildende aus Kirgistan“",
   "start": "2027-01-28",
   "ende": "2027-01-28",
@@ -7312,7 +7246,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Joint Forces #58 - hosted by WU Entrepreneurship Center",
@@ -7336,8 +7270,8 @@
    "i2c-tuwien"
   ],
   "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "joint-forces-58-hosted-by-wu-entrepreneurship-center-2027",
+  "entscheidung": "aufgenommen: joint-forces-58-hosted-by-wu-entrepreneurship-center-2027"
  },
  {
   "titel": "Webinar: GModG – und nun?",
@@ -7362,8 +7296,8 @@
    "gentner-events"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "webinar-gmodg-und-nun-2027",
+  "entscheidung": "aufgenommen: webinar-gmodg-und-nun-2027"
  },
  {
   "titel": "A\\FAIR",
@@ -7388,30 +7322,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
-  "titel": "Offene Sprechstunde Landshut Graduate Center",
-  "start": "2027-01-29",
-  "ende": "2027-01-29",
-  "ort": "N3 21",
-  "land": "",
-  "online": false,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270129",
-  "veranstalter": "",
-  "kurz": "Offene Sprechstunde des Graduate Centers",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-29|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270129",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-12-12",
-  "erfasst_als": null,
-  "entscheidung": ""
  },
  {
   "titel": "Collected Card Show NEC Edition - Day 1",
@@ -7579,32 +7489,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Munich Co-Founder Matching",
-  "start": "2027-02-02",
-  "ende": "2027-02-02",
-  "ort": "gate - Garchinger Technologie- und Gründerzentrum GmbH, Garching bei München",
-  "land": "",
-  "online": false,
-  "url": "https://www.gruenderland.bayern/veranstaltungen/event/munich-co-founder-matching/",
-  "veranstalter": "",
-  "kurz": "Register now!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gruenderland-bayern",
-  "quelle_name": "Gründerland Bayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-02|gruenderland.bayern/veranstaltungen/event/munich-co-founder-matching",
-  "quellen": [
-   "gruenderland-bayern"
-  ],
-  "zuerst_gesehen": "2026-12-04",
-  "erfasst_als": "munich-co-founder-matching-2027",
-  "entscheidung": "aufgenommen: munich-co-founder-matching-2027"
- },
- {
   "titel": "Online-Infoabend zum berufsbegleitenden Bachelor Betriebswirtschaft (B.A.) inkl. Schnuppervorlesung",
   "start": "2027-02-02",
   "ende": "2027-02-02",
@@ -7725,6 +7609,30 @@
   "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
  },
  {
+  "titel": "Quo Vadis Pflegekinderhilfe",
+  "start": "2027-02-02",
+  "ende": "2027-02-02",
+  "ort": "hin bewegt sich die Pflegekinderhilfe?",
+  "land": "",
+  "online": false,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/quo-vadis-pflegekinderhilfe",
+  "veranstalter": "",
+  "kurz": "Neue Ansätze in der Akquise, Begleitung und Qualifizierung von Pflegeeltern ",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-02|haw-landshut.de/veranstaltungen/termin/quo-vadis-pflegekinderhilfe",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Fördersprechtag OÖ: Förderinformation im Einzelgespräch",
   "start": "2027-02-03",
   "ende": "2027-02-03",
@@ -7745,6 +7653,30 @@
    "business-upper-austria"
   ],
   "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Einzelberatung bzw. Recruiting-Format ohne Branchenbezug"
+ },
+ {
+  "titel": "Infoabend (online) für Studieninteressierte",
+  "start": "2027-02-03",
+  "ende": "2027-02-03",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/infoabend-online",
+  "veranstalter": "",
+  "kurz": "Infoabend (online) für Studieninteressierte",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-03|haw-landshut.de/veranstaltungen/termin/infoabend-online",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-14",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -7817,7 +7749,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Online-Infoabend zum berufsbegleitenden MBA – Leadership, Management und Transformation",
@@ -7841,7 +7773,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Online-Infoabend zum berufsbegleitenden Master Informationstechnologie (M.Eng.)",
@@ -7865,7 +7797,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Tiger der TechBase – Winter 2027",
@@ -8037,8 +7969,8 @@
    "werk1"
   ],
   "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "werksfruehstueck-community-breakfast-2027",
+  "entscheidung": "aufgenommen: werksfruehstueck-community-breakfast-2027"
  },
  {
   "titel": "Weiterbildungswoche: Große Info-Woche rund um die berufsbegleitende Weiterbildung an der OTH Regensburg",
@@ -8344,7 +8276,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Businessplan Basic",
@@ -8416,7 +8348,7 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Insurance & provision for your company and yourself (EN)",
@@ -8539,7 +8471,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "TRYKA Birmingham 2027 - Day 2",
@@ -8691,8 +8623,8 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "digitale-kaffeepause-mehr-daten-mehr-durchblick-2027",
+  "entscheidung": "aufgenommen: digitale-kaffeepause-mehr-daten-mehr-durchblick-2027"
  },
  {
   "titel": "E-world energy & water 2027",
@@ -8814,6 +8746,56 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
+  "titel": "Offene Sprechstunde Forschungsdatenmanagement",
+  "start": "2027-02-17",
+  "ende": "2027-02-17",
+  "ort": "?",
+  "land": "",
+  "online": false,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-forschungsdatenmanagement-20270217",
+  "veranstalter": "",
+  "kurz": "Die offene Sprechstunde bietet die Möglichkeit, erste Fragen rund um das Forschungsdatenmanagement zu klären und sich über die Unterstützungsangebote der Hochschule zu informieren. Gemeinsam kann besprochen werden, welch",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-02-17|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-forschungsdatenmanagement-20270217",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Online-Informationsveranstaltung berufsbegleitender Master \"Systems and Project Management MBA \"",
+  "start": "2027-02-17",
+  "ende": "2027-02-17",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/online-und-praesenz-informationsveranstaltung-berufsbegleitender-master-systems-and-project-management-mba-1-1",
+  "veranstalter": "",
+  "kurz": "Online-Infoveranstaltung ",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-17|haw-landshut.de/veranstaltungen/termin/online-und-praesenz-informationsveranstaltung-berufsbegleitender-master-systems-and-project-management-mba-1-1",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "The Caravan, Camping and Motorhome Show 2027 - Day 2",
   "start": "2027-02-17",
   "ende": "2027-02-17",
@@ -8861,30 +8843,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "How to Start Selling in B2B: A Simp",
-  "start": "2027-02-18",
-  "ende": "2027-02-18",
-  "ort": "gate - Garchinger Technologie- und Gründerzentrum GmbH, Garching bei München",
-  "land": "",
-  "online": false,
-  "url": "https://www.gruenderland.bayern/veranstaltungen/event/how-to-start-selling-in-b2b-a-simp/",
-  "veranstalter": "",
-  "kurz": "live gate-Academy with Marc-David Wagner",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gruenderland-bayern",
-  "quelle_name": "Gründerland Bayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-02-18|gruenderland.bayern/veranstaltungen/event/how-to-start-selling-in-b2b-a-simp",
-  "quellen": [
-   "gruenderland-bayern"
-  ],
-  "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
  },
  {
   "titel": "IHK-Energie- und Ressourcen-Scouts - Qualifizierung für Auszubildende",
@@ -9038,6 +8996,30 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "elektrotechnik-dortmund-2027",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
+ },
+ {
+  "titel": "Online-Gruppenberatung für Berufliche Qualifizierung",
+  "start": "2027-02-19",
+  "ende": "2027-02-19",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/online-gruppenberatung-fuer-berufliche-qualifizierung-20270219",
+  "veranstalter": "",
+  "kurz": "Gruppenberatung Berufliche Qualifizierung ",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-19|haw-landshut.de/veranstaltungen/termin/online-gruppenberatung-fuer-berufliche-qualifizierung-20270219",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "The Caravan, Camping and Motorhome Show 2027 - Day 4",
@@ -9324,6 +9306,30 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
+  "titel": "13. Landshuter Leichtbau-Colloquium",
+  "start": "2027-02-24",
+  "ende": "2027-02-24",
+  "ort": "Landshut",
+  "land": "",
+  "online": true,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/13-landshuter-leichtbau-colloquium",
+  "veranstalter": "",
+  "kurz": "Das Leichtbau-Colloquium als angesehener Branchentreff - mit dem gleichzeitig 25 Jahre Leichtbau an der Hochschule Landshut gefeiert werden - lädt am 24./25. Februar 2027 wieder Experten/-innen zu einem umfangreichen Fac",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-24|haw-landshut.de/veranstaltungen/termin/13-landshuter-leichtbau-colloquium",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "BWP auf der geoTHERM 2027",
   "start": "2027-02-24",
   "ende": "2027-02-26",
@@ -9520,6 +9526,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Fördermittel kompakt: Forschungszulage II - Prüfung durch das Finanzamt",
+  "start": "2027-02-25",
+  "ende": "2027-02-25",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/25/2/2027/foerdermittel-kompakt-forschungszulage-ii-pruefung-durch-das-finanzamt",
+  "veranstalter": "",
+  "kurz": "15:00 – 16:15 Uhr, online",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-25|digitale-oberpfalz.de/news-events/termine/detail/25/2/2027/foerdermittel-kompakt-forschungszulage-ii-pruefung-durch-das-finanzamt",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Packaging Innovations & Empack - Day 2",
   "start": "2027-02-25",
   "ende": "2027-02-25",
@@ -9592,6 +9622,30 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "5 Jahre KJSG",
+  "start": "2027-02-26",
+  "ende": "2027-02-26",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/5-jahre-kjsg",
+  "veranstalter": "",
+  "kurz": "Stimmen stärken und Rechte sichern.\r\nUnabhängige Ombudschaft in der sozialpädagogischen Praxis in Bayern?!\r\n",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-26|haw-landshut.de/veranstaltungen/termin/5-jahre-kjsg",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Allianz für nachhaltige Medizintechnik: Eine Strategie für alle? Gemeinsam für ein nachhaltiges Gesundheitswesen!",
   "start": "2027-02-26",
   "ende": "2027-02-26",
@@ -9616,7 +9670,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Allianz für nachhaltige Medizintechnik: Eine Strategie für alle? Gemeinsam für ein nachhaltiges Gesundheitswesen!",
@@ -9643,7 +9697,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Recap 2026: Das hat die FusionX:Global bereits bewegt",
@@ -9975,8 +10029,8 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "digitale-kaffeepause-eye-tracking-meets-ux-was-augenbewegung-2027",
+  "entscheidung": "aufgenommen: digitale-kaffeepause-eye-tracking-meets-ux-was-augenbewegung-2027"
  },
  {
   "titel": "Feuerwerk der Turnkunst | on stage",
@@ -10364,8 +10418,8 @@
    "hwkno"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "lfa-finanzierungssprechtag-in-amberg-2027",
+  "entscheidung": "aufgenommen: lfa-finanzierungssprechtag-in-amberg-2027"
  },
  {
   "titel": "Cold Chain Hub 2027 - Day 1",
@@ -11081,8 +11135,8 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "was-sind-zukunftsbilder-und-wie-kann-ich-sie-fuer-mein-unter-2027",
+  "entscheidung": "aufgenommen: was-sind-zukunftsbilder-und-wie-kann-ich-sie-fuer-mein-unter-2027"
  },
  {
   "titel": "Legacy Cheer & Dance Show 2027 - Day 2",
@@ -11653,30 +11707,6 @@
   "entscheidung": "aufgenommen: seminar-von-der-idee-zum-produkt-2027"
  },
  {
-  "titel": "UnternehmerSchule Regensburg",
-  "start": "2027-03-16",
-  "ende": "2027-03-16",
-  "ort": "Landratsamt Regensburg, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.gruenderland.bayern/veranstaltungen/event/unternehmerschule-regensburg/",
-  "veranstalter": "",
-  "kurz": "Nimm an der kostenfreien, sechsteilige Seminarreihe teil!\r\n\r\n",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gruenderland-bayern",
-  "quelle_name": "Gründerland Bayern – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-16|gruenderland.bayern/veranstaltungen/event/unternehmerschule-regensburg",
-  "quellen": [
-   "gruenderland-bayern"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "XPONENTIAL Europe",
   "start": "2027-03-16",
   "ende": "2027-03-18",
@@ -11722,6 +11752,30 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "mipim-2027",
   "entscheidung": "aufgenommen: coiltech-deutschland-2027"
+ },
+ {
+  "titel": "Community Days",
+  "start": "2027-03-17",
+  "ende": "2027-03-17",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.eit.europa.eu/news-events/events/community-days",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "eit-manufacturing-events",
+  "quelle_name": "EIT (alle Innovationsgemeinschaften) – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-17|eit.europa.eu/news-events/events/community-days",
+  "quellen": [
+   "eit-manufacturing-events"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Digital Health Rewired 2027 - Day 2",
@@ -11793,6 +11847,32 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "intralogistex-2027",
   "entscheidung": "aufgenommen: intralogistex-2027"
+ },
+ {
+  "titel": "Offene Sprechstunde Forschungsdatenmanagement",
+  "start": "2027-03-17",
+  "ende": "2027-03-17",
+  "ort": "?",
+  "land": "",
+  "online": false,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-forschungsdatenmanagement-20270317",
+  "veranstalter": "",
+  "kurz": "Die offene Sprechstunde bietet die Möglichkeit, erste Fragen rund um das Forschungsdatenmanagement zu klären und sich über die Unterstützungsangebote der Hochschule zu informieren. Gemeinsam kann besprochen werden, welch",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-03-17|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-forschungsdatenmanagement-20270317",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Produkt-FMEA als Werkzeug für robuste Batteriesysteme – proaktive Risikoerkennung in der Transformation",
@@ -11892,7 +11972,7 @@
   ],
   "zuerst_gesehen": "2026-11-06",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
   "titel": "Gemeinschaftsstand auf der LogiMAT 2027",
@@ -12435,8 +12515,8 @@
    "ihk-nuernberg"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "workshop-nachhaltige-batterietechnik-2027",
+  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
   "titel": "Workshop \"Nachhaltige Batterietechnik\"",
@@ -12461,8 +12541,8 @@
    "ihk-nuernberg"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "workshop-nachhaltige-batterietechnik-2027",
+  "entscheidung": "aufgenommen: workshop-nachhaltige-batterietechnik-2027"
  },
  {
   "titel": "Care & Dementia - Day 2",
@@ -12535,8 +12615,8 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "innovation-coffee-mit-neue-materialien-bayreuth-gmbh-2027",
+  "entscheidung": "aufgenommen: innovation-coffee-mit-neue-materialien-bayreuth-gmbh-2027"
  },
  {
   "titel": "Naidex - Day 2",
@@ -13889,8 +13969,8 @@
    "techbase-events"
   ],
   "zuerst_gesehen": "2026-12-12",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "cybersecurity-kongress-2027",
+  "entscheidung": "aufgenommen: cybersecurity-kongress-2027"
  },
  {
   "titel": "EU Energy Summit 2027 (Brussels)",
@@ -13914,8 +13994,8 @@
    "ectp-events"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "eu-energy-summit-2027-brussels-2027",
+  "entscheidung": "aufgenommen: eu-energy-summit-2027-brussels-2027"
  },
  {
   "titel": "Fachforum Handwerk, Beratung und Planung",
@@ -14618,30 +14698,6 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "cwieme-berlin-2027",
   "entscheidung": "aufgenommen: cwieme-berlin-2027"
- },
- {
-  "titel": "Gemeinschaftsstand auf der transport logistic 2027",
-  "start": "2027-04-29",
-  "ende": "2027-04-29",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/26/4/2027/gemeinschaftsstand-auf-der-transport-logistic-2027",
-  "veranstalter": "",
-  "kurz": "Messe München, Halle C3, Stand 417/516, ganztags",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-04-29|digitale-oberpfalz.de/news-events/termine/detail/26/4/2027/gemeinschaftsstand-auf-der-transport-logistic-2027",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "changenow-2027",
-  "entscheidung": "aufgenommen: transport-logistic-2027"
  },
  {
   "titel": "National Cyber Security Show - Day 3",
@@ -15426,8 +15482,8 @@
    "messe-nec"
   ],
   "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "utility-week-live-2027",
+  "entscheidung": "aufgenommen: utility-week-live-2027"
  },
  {
   "titel": "CYBERSEC EUROPE - Brussels Expo",
@@ -15554,8 +15610,8 @@
    "hwkno"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "lfa-finanzierungssprechtag-in-regensburg-2027",
+  "entscheidung": "aufgenommen: lfa-finanzierungssprechtag-in-regensburg-2027-0601"
  },
  {
   "titel": "Startup Demo Night & Prämierung zur Phase 2 im Münchener Businessplan Wettbewerb 2027",
@@ -16748,7 +16804,7 @@
   ],
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
  },
  {
   "titel": "Samhällsbyggararenan 2027",
@@ -17631,7 +17687,7 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Übersichtsseite statt Termin"
  },
  {
   "titel": "CMS 2027 clean meets smart",
