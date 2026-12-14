@@ -66,17 +66,21 @@
   "land": "DE",
   "investoren_weitere": [],
   "investoren_alle": [
+   "Lazard Elaia Capital",
+   "Acton Capital",
+   "Rabo Investments",
    "Northzone",
    "Point Nine",
    "Puzzle Ventures"
   ],
   "runden_ids": [
+   "reonic-b-2026",
    "reonic-a-2024"
   ],
   "letzte_runde": {
-   "datum": "2024-09-05",
-   "runde": "Series A",
-   "betrag": "13 Mio. €"
+   "datum": "2026-12-01",
+   "runde": "Series B",
+   "betrag": "40 Mio. €"
   },
   "geo": [
    48.3705,
@@ -4714,6 +4718,51 @@
    "datum": "2026-11-17",
    "runde": "Seed",
    "betrag": "6 Mio. US-$"
+  }
+ },
+ {
+  "id": "now-vision",
+  "name": "Now Vision",
+  "sitz": "Pescara",
+  "region": "Europa",
+  "land": "IT",
+  "gruendung": "2025",
+  "loesung": "KI-gestützte Baustellenüberwachung, die 360-Grad- und Smartphone-Aufnahmen mit Plänen, Leistungsverzeichnis und Bauzeitenplan abgleicht und Abweichungen früh meldet.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "Pre-Seed 2 Mio. € (2026)",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "https://nowvision.ai/",
+  "investoren_weitere": [],
+  "quelle": "https://startupvalley.news/de/now-vision-2-mio-euro-pre-seed-ki-baustellenmonitoring/",
+  "geprueft": "2026-12-14",
+  "branchen": [
+   "Bau & Immobilien",
+   "Software, KI & Daten"
+  ],
+  "herkunft": "websuche",
+  "geo": [
+   42.4618,
+   14.2161
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [
+   "Techshop Capital",
+   "CDP Venture Capital"
+  ],
+  "runden_ids": [
+   "now-vision-preseed-2026"
+  ],
+  "letzte_runde": {
+   "datum": "2026-12-02",
+   "runde": "Pre-Seed",
+   "betrag": "2 Mio. €"
   }
  },
  {

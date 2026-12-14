@@ -1478,8 +1478,9 @@
    "region": "Europa",
    "typ": "Messegelände",
    "url": "https://pvaexpo.cz/en/fair-calendar",
-   "notiz": "Europa-Erweiterung: wichtige Messen; 2026-12-07 URL korrigiert (alte Kalenderseite 404)",
-   "folge": "/en/event/\\d+"
+   "notiz": "Kalender-URL liefert seit 29.11.2026 HTTP 404; Termine vorerst per Websuche abdecken.",
+   "folge": "/en/event/\\d+",
+   "aktiv": false
   },
   {
    "id": "messe-mtp-poznan",
