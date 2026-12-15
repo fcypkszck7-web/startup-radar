@@ -26354,7 +26354,7 @@
   "v": 2
  },
  "https://wrs.region-stuttgart.de/termine/kategorie/kommunen/": {
-  "geholt": "2026-11-05",
+  "geholt": "2026-12-15",
   "events": [],
   "v": 2
  },
@@ -48920,7 +48920,7 @@
   "v": 2
  },
  "https://www.gruenderland.bayern/veranstaltungen/event/gate-network-female-founders-break/": {
-  "geholt": "2026-11-22",
+  "geholt": "2026-12-15",
   "events": [
    {
     "titel": "gate-Network: Female Founders Breakfast",
@@ -55964,7 +55964,7 @@
   "v": 2
  },
  "https://www.gruenderkueche.de/news/events/termin-highlights-fuer-startups-und-gruendende-vom-30-november-bis-6-dezember-2026/": {
-  "geholt": "2026-11-30",
+  "geholt": "2026-12-15",
   "zeilen": []
  },
  "https://www.intersolar.de/konferenz/call-for-abstracts?ref=m5f53a666f3a2cb2fee160554-s648b1d3a246f8c29905bc943-t1796048576-c1a90b480": {
@@ -57768,7 +57768,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/pokémon-regional-championships-birmingham/": {
-  "geholt": "2026-12-14",
+  "geholt": "2026-12-15",
   "events": [],
   "fehler": "UnicodeEncodeError"
  },
@@ -62900,8 +62900,8 @@
      "gruenderland-bayern"
     ],
     "zuerst_gesehen": "2026-12-09",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "how-to-start-selling-in-b2b-a-simp-2027",
+    "entscheidung": "aufgenommen: how-to-start-selling-in-b2b-a-simp-2027"
    }
   ],
   "v": 2
@@ -64274,8 +64274,8 @@
      "gruenderland-bayern"
     ],
     "zuerst_gesehen": "2026-12-10",
-    "erfasst_als": null,
-    "entscheidung": ""
+    "erfasst_als": "unternehmerschule-regensburg-2027",
+    "entscheidung": "aufgenommen: unternehmerschule-regensburg-2027"
    }
   ],
   "v": 2
@@ -66973,6 +66973,1148 @@
      "eit-manufacturing-events"
     ],
     "zuerst_gesehen": "2026-12-14",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/24-12-2026_schliessung-der-universitaet-zum-jahreswechsel-2026-27": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Veranstaltung: Schließung der Universität zum Jahreswechsel 2026/27",
+    "start": "2026-12-24",
+    "ende": "2026-12-24",
+    "ort": "",
+    "land": "",
+    "online": false,
+    "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/24-12-2026_schliessung-der-universitaet-zum-jahreswechsel-2026-27",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-regensburg",
+    "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-24|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/24-12-2026_schliessung-der-universitaet-zum-jahreswechsel-2026-27",
+    "quellen": [
+     "uni-regensburg"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Weihnachtstheater: \"Adalbert, der 8. Zwerg\" für Klein und Groß!",
+    "start": "2026-12-19",
+    "ende": "2026-12-19",
+    "ort": "",
+    "land": "",
+    "online": false,
+    "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-passau",
+    "quelle_name": "Universität Passau – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-19|uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross",
+    "quellen": [
+     "uni-passau"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-18&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=next-level-master&cHash=3ebc7b41565edcf7982e18f5f6647fa3": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "NEXT LEVEL: MASTER",
+    "start": "2026-12-18",
+    "ende": "2026-12-18",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.haw-landshut.de/veranstaltungen/termin/next-level-master",
+    "veranstalter": "",
+    "kurz": "\r\nDer Bachelorabschluss rückt näher und Sie fragen sich, wie es danach weitergehen soll? Direkt ins Berufsleben einsteigen oder noch einen Master draufsetzen?\r\n",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "hs-landshut",
+    "quelle_name": "Hochschule Landshut – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-18|haw-landshut.de/veranstaltungen/termin/next-level-master",
+    "quellen": [
+     "hs-landshut"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/07-01-2027_terrains-kritische-perspektiven-und-methoden-in-geographie-anthropologie-und-geschichte-10": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Veranstaltung: Terrains: Kritische Perspektiven und Methoden in Geographie, Anthropologie und Geschichte",
+    "start": "2026-12-17",
+    "ende": "2026-12-17",
+    "ort": "H8",
+    "land": "",
+    "online": false,
+    "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/07-01-2027_terrains-kritische-perspektiven-und-methoden-in-geographie-anthropologie-und-geschichte-10",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-regensburg",
+    "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-17|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/07-01-2027_terrains-kritische-perspektiven-und-methoden-in-geographie-anthropologie-und-geschichte-10",
+    "quellen": [
+     "uni-regensburg"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-1": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Ringvorlesung Legal Tech WS 2026/27 - KI auf beiden Seiten des Richtertischs – der Zivilprozess im Zeitalter generierter Schriftsätze",
+    "start": "2026-12-22",
+    "ende": "2026-12-22",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-1",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-passau",
+    "quelle_name": "Universität Passau – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2026-12-22|uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-1",
+    "quellen": [
+     "uni-passau"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/09-01-2027_default-6b47f93f55edfedd233a418c9835c0fb": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.oth-regensburg.de/termine/detailansicht/online-info-termin-fuer-den-master-historische-bauforschung-mhb": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Online-Info-Termin für den Master Historische Bauforschung (MHB)",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.oth-regensburg.de/termine/detailansicht/online-info-termin-fuer-den-master-historische-bauforschung-mhb",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "oth-regensburg",
+    "quelle_name": "OTH Regensburg – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-16|oth-regensburg.de/termine/detailansicht/online-info-termin-fuer-den-master-historische-bauforschung-mhb",
+    "quellen": [
+     "oth-regensburg"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": "ki-workshop-fuer-den-mittelstand-2026",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-2": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Ringvorlesung Legal Tech WS 2026/27 - KI auf beiden Seiten des Richtertischs – der Zivilprozess im Zeitalter generierter Schriftsätze",
+    "start": "2027-01-12",
+    "ende": "2027-01-12",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-2",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-passau",
+    "quelle_name": "Universität Passau – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2027-01-12|uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-2",
+    "quellen": [
+     "uni-passau"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/10-01-2027_fuehrung-durch-die-ausstellung-human-nature-1": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Veranstaltung: Führung durch die Ausstellung HUMAN NATURE",
+    "start": "2027-01-17",
+    "ende": "2027-01-17",
+    "ort": "Städtische Galerie im Leeren Beutel, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/10-01-2027_fuehrung-durch-die-ausstellung-human-nature-1",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-regensburg",
+    "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-17|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/10-01-2027_fuehrung-durch-die-ausstellung-human-nature-1",
+    "quellen": [
+     "uni-regensburg"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.oth-regensburg.de/termine/detailansicht/weihnachtszauber-der-chemie": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Weihnachtszauber der Chemie",
+    "start": "2026-12-18",
+    "ende": "2026-12-18",
+    "ort": "Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.oth-regensburg.de/termine/detailansicht/weihnachtszauber-der-chemie",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "oth-regensburg",
+    "quelle_name": "OTH Regensburg – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-18|oth-regensburg.de/termine/detailansicht/weihnachtszauber-der-chemie",
+    "quellen": [
+     "oth-regensburg"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-passau.de/veranstaltungskalender/detail/event/effizient-recherchieren-fuer-die-seminar-und-bachelorarbeit-3": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Effizient recherchieren für die Seminar- und Bachelorarbeit",
+    "start": "2027-01-13",
+    "ende": "2027-01-13",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/effizient-recherchieren-fuer-die-seminar-und-bachelorarbeit-3",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-passau",
+    "quelle_name": "Universität Passau – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-13|uni-passau.de/veranstaltungskalender/detail/event/effizient-recherchieren-fuer-die-seminar-und-bachelorarbeit-3",
+    "quellen": [
+     "uni-passau"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/11-01-2027_lunchtime-talk-zum-thema-sozialer-druck-als-gruenderin-was-ihn-ausloest-und-wie-wir-uns-davon-befreien": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.oth-regensburg.de/termine/detailansicht/online-info-termin-fuer-den-master-historische-bauforschung-mhb-1": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Online-Info-Termin für den Master Historische Bauforschung (MHB)",
+    "start": "2027-01-13",
+    "ende": "2027-01-13",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.oth-regensburg.de/termine/detailansicht/online-info-termin-fuer-den-master-historische-bauforschung-mhb-1",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "oth-regensburg",
+    "quelle_name": "OTH Regensburg – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-13|oth-regensburg.de/termine/detailansicht/online-info-termin-fuer-den-master-historische-bauforschung-mhb-1",
+    "quellen": [
+     "oth-regensburg"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621144": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Handy-Hilfe",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "Zentralbücherei - Lesehalle, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/621144",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-16|regensburg.de/veranstaltungen/detail/621144",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-passau.de/veranstaltungskalender/detail/event/berufe-im-profil-teamplayerin-gestaltet-zukunft-leitung-der-koordinationsstelle-klimaschutz-der-stadt-koeln-65015": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Berufe im Profil: Teamplayerin gestaltet Zukunft: Leitung der Ko­or­dinationsstelle Klimaschutz der Stadt Köln (65015)",
+    "start": "2027-01-13",
+    "ende": "2027-01-13",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/berufe-im-profil-teamplayerin-gestaltet-zukunft-leitung-der-koordinationsstelle-klimaschutz-der-stadt-koeln-65015",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-passau",
+    "quelle_name": "Universität Passau – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [
+     "Energie & Solar"
+    ],
+    "schluessel": "2027-01-13|uni-passau.de/veranstaltungskalender/detail/event/berufe-im-profil-teamplayerin-gestaltet-zukunft-leitung-der-koordinationsstelle-klimaschutz-der-stadt-koeln-65015",
+    "quellen": [
+     "uni-passau"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.oth-regensburg.de/termine/detailansicht/default-e7474cc00be450ec3ddb74bc5aae8aa4": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Wissenschaft trifft Unterhaltung: Science Slam feiert Premiere in Regensburg",
+    "start": "2027-01-21",
+    "ende": "2027-01-21",
+    "ort": "",
+    "land": "",
+    "online": false,
+    "url": "https://www.oth-regensburg.de/termine/detailansicht/default-e7474cc00be450ec3ddb74bc5aae8aa4",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "oth-regensburg",
+    "quelle_name": "OTH Regensburg – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-21|oth-regensburg.de/termine/detailansicht/default-e7474cc00be450ec3ddb74bc5aae8aa4",
+    "quellen": [
+     "oth-regensburg"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/11-01-2027_ringvorlesung-mehrsprachigkeitsforschung-5-1-1": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622120": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Frischer Wind aus Breslau! Zusammen ist man weniger allein. Mittagsführung mit Dr. Mona Stocker",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "Kunstforum Ostdeutsche Galerie, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/622120",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [
+     "Energie & Solar"
+    ],
+    "schluessel": "2026-12-16|regensburg.de/veranstaltungen/detail/622120",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.bayern-innovativ.de/events-termine/material/detail/zukunftsworkshop-glas-gemeinsam-die-zukunft-der-glasbranche-bis-2047-gestalten/": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Zukunftsworkshop Glas: Gemeinsam die Zukunft der Glasbranche bis 2047 gestalten",
+    "start": "2027-02-15",
+    "ende": "2027-02-15",
+    "ort": "rkshop",
+    "land": "",
+    "online": false,
+    "url": "https://www.bayern-innovativ.de/events-termine/material/detail/zukunftsworkshop-glas-gemeinsam-die-zukunft-der-glasbranche-bis-2047-gestalten/",
+    "veranstalter": "",
+    "kurz": "Mit dem Zukunftsworkshop Glas lädt das Netzwerk Glas 2.0 Unternehmen, Forschung und weitere Akteure der Glasbranche dazu ein, den Blick bewusst 20 Jahre nach vorne zu richten.",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "bayern-innovativ",
+    "quelle_name": "Bayern Innovativ – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-15|bayern-innovativ.de/events-termine/material/detail/zukunftsworkshop-glas-gemeinsam-die-zukunft-der-glasbranche-bis-2047-gestalten",
+    "quellen": [
+     "bayern-innovativ"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/12-01-2027_ein-maere-ist-daz-novelllistisches-in-predigten-und-priester-in-versnovellen": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621145": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Erzähl mir keine Märchen! – Oder doch?",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "Zentralbücherei - Wohnzimmer (kleiner Veranstaltungsraum), Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/621145",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-16|regensburg.de/veranstaltungen/detail/621145",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/12-01-2027_wissen-schafft-zukunft-sozial-und-geisteswissenschaftliche-perspektiven-auf-nachhaltigen-konsum-9": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.bayern-innovativ.de/events-termine/produktion/detail/data-to-value-bessere-entscheidungen-fuer-agrartechnik-und-co/": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Data to Value: Bessere Entscheidungen für Agrartechnik und Co.",
+    "start": "2027-03-15",
+    "ende": "2027-03-15",
+    "ort": "RKSHOPS I Pragmatische Nutzung von Daten",
+    "land": "",
+    "online": false,
+    "url": "https://www.bayern-innovativ.de/events-termine/produktion/detail/data-to-value-bessere-entscheidungen-fuer-agrartechnik-und-co/",
+    "veranstalter": "",
+    "kurz": "Auf dieser bereichsübergreifenden Veranstaltung mit dem Projekt Data Innovation diskutieren Sie mit Akteuren aus der Industrie, Praxis und Forschung relevante Themen wie die Gestaltung anschlussfähiger, fairer und wirtsc",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "bayern-innovativ",
+    "quelle_name": "Bayern Innovativ – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Software, KI & Daten",
+     "Industrie & Fertigung",
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-03-15|bayern-innovativ.de/events-termine/produktion/detail/data-to-value-bessere-entscheidungen-fuer-agrartechnik-und-co",
+    "quellen": [
+     "bayern-innovativ"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/606116": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Handarbeitsnachmittag für Jung und Alt",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "Stadtteilbücherei Süd, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/606116",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-16|regensburg.de/veranstaltungen/detail/606116",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/12-01-2027_wissen-schafft-zukunft-nachhaltiges-wirtschaften-1-1-1-1-1-1-1": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.bayern-innovativ.de/events-termine/digitalisierung/detail/data-to-value-bessere-entscheidungen-fuer-agrartechnik-und-co/": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Data to Value: Bessere Entscheidungen für Agrartechnik und Co.",
+    "start": "2027-03-15",
+    "ende": "2027-03-15",
+    "ort": "RKSHOPS I Pragmatische Nutzung von Daten",
+    "land": "",
+    "online": false,
+    "url": "https://www.bayern-innovativ.de/events-termine/digitalisierung/detail/data-to-value-bessere-entscheidungen-fuer-agrartechnik-und-co/",
+    "veranstalter": "",
+    "kurz": "Auf dieser bereichsübergreifenden Veranstaltung mit dem Projekt Data Innovation diskutieren Sie mit Akteuren aus der Industrie, Praxis und Forschung relevante Themen wie die Gestaltung anschlussfähiger, fairer und wirtsc",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "bayern-innovativ",
+    "quelle_name": "Bayern Innovativ – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Software, KI & Daten",
+     "Industrie & Fertigung",
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-03-15|bayern-innovativ.de/events-termine/digitalisierung/detail/data-to-value-bessere-entscheidungen-fuer-agrartechnik-und-co",
+    "quellen": [
+     "bayern-innovativ"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/618739": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Buchclub Regensburg im AKUSO FORUM",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "AKUSO Regensburg, Regensburg",
+    "land": "",
+    "online": true,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/618739",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-16|regensburg.de/veranstaltungen/detail/618739",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/12-01-2027_yuval-dvoran-beethoven-haus-bonn-im-rahmen-der-vortragsreihe-berufsperspektiven-fuer-musikwissenschaftlerinnen": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620805": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Achtsam morden",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "Turmtheater Regensburg, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/620805",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-16|regensburg.de/veranstaltungen/detail/620805",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622976": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Der geheime Garten",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "Theater Regensburg - Theater am Bismarckplatz, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/622976",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-16|regensburg.de/veranstaltungen/detail/622976",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/617384": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Tineke Postma Group feat. Theo Bleckmann",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "Jazzclub im Leeren Beutel, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/617384",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-16|regensburg.de/veranstaltungen/detail/617384",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622756": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Peterlicht",
+    "start": "2026-12-16",
+    "ende": "2026-12-16",
+    "ort": "Ostentor-Kino, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/622756",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-16|regensburg.de/veranstaltungen/detail/622756",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.messeaugsburg.de/de/vielfalt-leben-und-erleben---orientierungsmesse/e125": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Vielfalt leben und erleben - Orientierungsmesse",
+    "start": "2027-02-06",
+    "ende": "2027-02-06",
+    "ort": "Halle 1",
+    "land": "",
+    "online": false,
+    "url": "https://www.messeaugsburg.de/de/vielfalt-leben-und-erleben---orientierungsmesse/e125",
+    "veranstalter": "",
+    "kurz": "Messen ✓ Kongresse ✓ Konzerte ✓ Events✓ 7 Hallen✓ 16 Konferenzräume✓ 420.000 Besucher pro Jahr✓ ",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "messe-augsburg",
+    "quelle_name": "Messe Augsburg – Messen und Events",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-06|messeaugsburg.de/de/vielfalt-leben-und-erleben---orientierungsmesse/e125",
+    "quellen": [
+     "messe-augsburg"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startup-region-stuttgart.de/termine/preisverleihung-landespreis-fuer-junge-unternehmen-2026-2/": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Preisverleihung Landespreis für junge Unternehmen 2026",
+    "start": "2027-01-21",
+    "ende": "1970-01-01",
+    "ort": "",
+    "land": "",
+    "online": false,
+    "url": "https://www.startup-region-stuttgart.de/termine/preisverleihung-landespreis-fuer-junge-unternehmen-2026-2/",
+    "veranstalter": "",
+    "kurz": "Am 21. Januar 2027 werden in Stuttgart die Gewinnerinnen und Gewinner des Landespreises für junge Unternehmen 2026 ausgezeichnet. Der Wettbewerb würdigt herausragende unternehmerische Leistungen und zählt zu den renommie",
+    "methode": "json-ld",
+    "quelle_id": "startup-region-stuttgart",
+    "quelle_name": "Start-up-Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-21|startup-region-stuttgart.de/termine/preisverleihung-landespreis-fuer-junge-unternehmen-2026-2",
+    "quellen": [
+     "startup-region-stuttgart"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startup-region-stuttgart.de/termine/informationsveranstaltung-kofinanzierungsprogramm-zukunftstechnologien/": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Informationsveranstaltung: Kofinanzierungsprogramm „Zukunftstechnologien“",
+    "start": "2027-01-22",
+    "ende": "2027-01-22",
+    "ort": "Innovations Campus, Stuttgart",
+    "land": "",
+    "online": false,
+    "url": "https://www.startup-region-stuttgart.de/termine/informationsveranstaltung-kofinanzierungsprogramm-zukunftstechnologien/",
+    "veranstalter": "",
+    "kurz": "Informationsveranstaltung zum neuen Kofinanzierungsprogramm für Gründer- und Innovationszentren zur Förderung von Zukunftstechnologien",
+    "methode": "json-ld",
+    "quelle_id": "startup-region-stuttgart",
+    "quelle_name": "Start-up-Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-01-22|startup-region-stuttgart.de/termine/informationsveranstaltung-kofinanzierungsprogramm-zukunftstechnologien",
+    "quellen": [
+     "startup-region-stuttgart"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": "informationsveranstaltung-kofinanzierungsprogramm-zukunftste-2027",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://events.gentner.de/de/aufzeichnung-arbeitsplatz-krankenhaus-kooperation-mit-der-dgaum": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Aufzeichnung: Arbeitsplatz Krankenhaus (in Kooperation mit der DGAUM)",
+    "start": "2027-01-13",
+    "ende": "2027-01-13",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://events.gentner.de/de/aufzeichnung-arbeitsplatz-krankenhaus-kooperation-mit-der-dgaum",
+    "veranstalter": "Gentner Events",
+    "kurz": "Sicher arbeiten im Krankenhaus: Erfahren Sie im Webinar, wie moderner Arbeitsschutz, Prävention und rechtliche Vorgaben optimal zusammenspielen.",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "gentner-events",
+    "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-13|events.gentner.de/de/aufzeichnung-arbeitsplatz-krankenhaus-kooperation-mit-der-dgaum",
+    "quellen": [
+     "gentner-events"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://events.gentner.de/de/aufzeichnung-hybride-heizsysteme-mit-waermepumpen": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Aufzeichnung: Hybride Heizsysteme mit Wärmepumpen",
+    "start": "2027-01-12",
+    "ende": "2027-01-12",
+    "ort": "rkshop bei Eisenkies in Tirol unter Leitung der Spenglermeister Friedrich ...",
+    "land": "",
+    "online": true,
+    "url": "https://events.gentner.de/de/aufzeichnung-hybride-heizsysteme-mit-waermepumpen",
+    "veranstalter": "Gentner Events",
+    "kurz": "Gesetzliche Vorgaben schreiben einen immer höheren Anteil erneuerbarer Energie beim Heizen vor. Ab 2024 müssen erneuerbare Energien bei neuen Heizungsanlagen 65 Prozent der Wärme decken. Um das Ziel zu erreichen, bieten ",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "gentner-events",
+    "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Energie & Solar",
+     "Gebäudetechnik"
+    ],
+    "schluessel": "2027-01-12|events.gentner.de/de/aufzeichnung-hybride-heizsysteme-mit-waermepumpen",
+    "quellen": [
+     "gentner-events"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://events.gentner.de/de/aufzeichnung-infrarotheizungen-als-hauptanlage-und-hybridsystemen": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Aufzeichnung: Infrarotheizungen als Hauptanlage und in Hybridsystemen",
+    "start": "2027-01-12",
+    "ende": "2027-01-12",
+    "ort": "rkshop bei Eisenkies in Tirol unter Leitung der Spenglermeister Friedrich ...",
+    "land": "",
+    "online": true,
+    "url": "https://events.gentner.de/de/aufzeichnung-infrarotheizungen-als-hauptanlage-und-hybridsystemen",
+    "veranstalter": "Gentner Events",
+    "kurz": "In dieser Webinar-Aufzeichnung lernen Sie die Infrarotheiztechnik, ihre Vorteile und Einsatzmöglichkeiten kennen. Sie erfahren, woran Sie qualitativ hochwertige Geräte erkennen und was bei der Planung und Installation zu",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "gentner-events",
+    "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Gebäudetechnik"
+    ],
+    "schluessel": "2027-01-12|events.gentner.de/de/aufzeichnung-infrarotheizungen-als-hauptanlage-und-hybridsystemen",
+    "quellen": [
+     "gentner-events"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://wrs.region-stuttgart.de/termine/europa-im-blick-rede-zur-lage-der-union-2025-2-2-2/": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Europa im Blick – Die EU-Ratspräsidentschaft Litauens 2027",
+    "start": "2027-01-14",
+    "ende": "2027-01-14",
+    "ort": "Landratsamt Böblingen (Großer Sitzungssaal, 5. Stock), Parkstraße 16, 71034 Böblingen",
+    "land": "",
+    "online": false,
+    "url": "https://wrs.region-stuttgart.de/termine/europa-im-blick-rede-zur-lage-der-union-2025-2-2-2/",
+    "veranstalter": "",
+    "kurz": "Ein europäischer Partner mit Potenzial für die Region?",
+    "methode": "json-ld",
+    "quelle_id": "wrs-termine",
+    "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-14|wrs.region-stuttgart.de/termine/europa-im-blick-rede-zur-lage-der-union-2025-2-2-2",
+    "quellen": [
+     "wrs-termine"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": "infratech-2027",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://it.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2-2-2/": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "STARTUP xpress CURRICULUM Advanced: Kunden mit Marketing überzeugen und Customer Journey",
+    "start": "2027-02-02",
+    "ende": "2027-02-02",
+    "ort": "AI xpress, 71032 Böblingen",
+    "land": "",
+    "online": false,
+    "url": "https://it.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2-2-2/",
+    "veranstalter": "IT Region Stuttgart",
+    "kurz": "Präsenz-Workshop für Startups",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "it-region-stuttgart",
+    "quelle_name": "IT-Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Gründung & Innovation",
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2027-02-02|it.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2-2-2",
+    "quellen": [
+     "it-region-stuttgart"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://it.region-stuttgart.de/termine/ki-schulungsprogramm-fuer-esg-professionals-2-2-2-2-2/": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "KI Schulungs­programm für ESG Professionals",
+    "start": "2027-02-04",
+    "ende": "2027-02-04",
+    "ort": "stuttgart.de/wirtschaft/wirtscha…",
+    "land": "",
+    "online": true,
+    "url": "https://it.region-stuttgart.de/termine/ki-schulungsprogramm-fuer-esg-professionals-2-2-2-2-2/",
+    "veranstalter": "IT Region Stuttgart",
+    "kurz": "KI Tools können die Aufgaben von Nachhaltigkeitsverantwortlichen unterstützen.",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "it-region-stuttgart",
+    "quelle_name": "IT-Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Software, KI & Daten",
+     "Material & Kreislauf"
+    ],
+    "schluessel": "2027-02-04|it.region-stuttgart.de/termine/ki-schulungsprogramm-fuer-esg-professionals-2-2-2-2-2",
+    "quellen": [
+     "it-region-stuttgart"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://wrs.region-stuttgart.de/termine/informationsveranstaltung-kofinanzierungsprogramm-zukunftstechnologien/": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Informationsveranstaltung: Kofinanzierungsprogramm „Zukunftstechnologien“",
+    "start": "2027-01-22",
+    "ende": "2027-01-22",
+    "ort": "Innovations Campus, Stuttgart",
+    "land": "",
+    "online": false,
+    "url": "https://wrs.region-stuttgart.de/termine/informationsveranstaltung-kofinanzierungsprogramm-zukunftstechnologien/",
+    "veranstalter": "",
+    "kurz": "Informationsveranstaltung zum neuen Kofinanzierungsprogramm für Gründer- und Innovationszentren zur Förderung von Zukunftstechnologien",
+    "methode": "json-ld",
+    "quelle_id": "wrs-termine",
+    "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-01-22|wrs.region-stuttgart.de/termine/informationsveranstaltung-kofinanzierungsprogramm-zukunftstechnologien",
+    "quellen": [
+     "wrs-termine"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": "informationsveranstaltung-kofinanzierungsprogramm-zukunftste-2027",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://een.ec.europa.eu/events/greek-multi-sectoral-mission-latin-america-brazil-argentina-chile-and-mexico-explore-new": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Greek multi-sectoral mission to Latin America (Brazil, Argentina, Chile and Mexico) to explore new markets and business opportunities",
+    "start": "2027-01-24",
+    "ende": "2027-01-24",
+    "ort": "",
+    "land": "",
+    "online": false,
+    "url": "https://een.ec.europa.eu/events/greek-multi-sectoral-mission-latin-america-brazil-argentina-chile-and-mexico-explore-new",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "een-events",
+    "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-24|een.ec.europa.eu/events/greek-multi-sectoral-mission-latin-america-brazil-argentina-chile-and-mexico-explore-new",
+    "quellen": [
+     "een-events"
+    ],
+    "zuerst_gesehen": "2026-12-15",
     "erfasst_als": null,
     "entscheidung": ""
    }
