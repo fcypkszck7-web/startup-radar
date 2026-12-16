@@ -194,6 +194,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "ROBERTA Auftaktevent Tirol",
+  "start": "2026-12-16",
+  "ende": "2026-12-16",
+  "ort": "Innsbruck",
+  "land": "",
+  "online": false,
+  "url": "https://www.biz-up.at/veranstaltung/roberta-auftaktevent-tirol-16-12-2026",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-16|biz-up.at/veranstaltung/roberta-auftaktevent-tirol-16-12-2026",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-04",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Tineke Postma Group feat. Theo Bleckmann",
   "start": "2026-12-16",
   "ende": "2026-12-16",
@@ -315,26 +339,26 @@
   "entscheidung": ""
  },
  {
-  "titel": "Weihnachtstheater: \"Adalbert, der 8. Zwerg\" für Klein und Groß!",
-  "start": "2026-12-19",
-  "ende": "2026-12-19",
-  "ort": "",
+  "titel": "IP Workshop: Patenting in Life Science",
+  "start": "2026-12-22",
+  "ende": "2026-12-22",
+  "ort": "Remote",
   "land": "",
-  "online": false,
-  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/ip-workshop-patenting-in-life-science-%2816%29",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "uni-passau",
-  "quelle_name": "Universität Passau – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
   "branchen_vorschlag": [],
-  "schluessel": "2026-12-19|uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross",
+  "schluessel": "2026-12-22|startupticker.ch/index.php/en/events/ip-workshop-patenting-in-life-science-%2816%29",
   "quellen": [
-   "uni-passau"
+   "startupticker"
   ],
-  "zuerst_gesehen": "2026-12-15",
+  "zuerst_gesehen": "2026-12-16",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -365,32 +389,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Ringvorlesung Legal Tech WS 2026/27 - KI auf beiden Seiten des Richtertischs – der Zivilprozess im Zeitalter generierter Schriftsätze",
-  "start": "2026-12-22",
-  "ende": "2026-12-22",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-1",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-passau",
-  "quelle_name": "Universität Passau – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2026-12-22|uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-1",
-  "quellen": [
-   "uni-passau"
-  ],
-  "zuerst_gesehen": "2026-12-15",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Veranstaltung: Schließung der Universität zum Jahreswechsel 2026/27",
   "start": "2026-12-24",
   "ende": "2026-12-24",
@@ -411,6 +409,31 @@
    "uni-regensburg"
   ],
   "zuerst_gesehen": "2026-12-15",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
+  "start": "2027-01-06",
+  "ende": "2027-01-06",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-316768905",
+  "veranstalter": "",
+  "kurz": "Startup meetup Online",
+  "methode": "json-ld",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-06|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-316768905",
+  "quellen": [
+   "dev-events-at"
+  ],
+  "zuerst_gesehen": "2026-12-16",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -547,28 +570,27 @@
   "entscheidung": ""
  },
  {
-  "titel": "Ringvorlesung Legal Tech WS 2026/27 - KI auf beiden Seiten des Richtertischs – der Zivilprozess im Zeitalter generierter Schriftsätze",
+  "titel": "Online-Infoveranstaltung zum Wärmepumpen Pre-Check",
   "start": "2027-01-12",
   "ende": "2027-01-12",
-  "ort": "",
+  "ort": "Online",
   "land": "",
-  "online": true,
-  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-2",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/online-infoveranstaltung-zum-waermepumpen-pre-check-2/",
   "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-passau",
-  "quelle_name": "Universität Passau – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
+  "kurz": "Eine interne Veranstaltung für GIH Mitglieder. Wir stellen Dir Details zum GIH NRW Wärmepumpen Pre-Check vor. Diese Infoveranstaltung führt dich in die […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
-   "Software, KI & Daten"
+   "Gebäudetechnik"
   ],
-  "schluessel": "2027-01-12|uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-2",
+  "schluessel": "2027-01-12|gih.de/veranstaltung/online-infoveranstaltung-zum-waermepumpen-pre-check-2",
   "quellen": [
-   "uni-passau"
+   "geb-energieberater"
   ],
-  "zuerst_gesehen": "2026-12-15",
+  "zuerst_gesehen": "2026-12-14",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -617,56 +639,6 @@
    "gentner-events"
   ],
   "zuerst_gesehen": "2026-12-14",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Berufe im Profil: Teamplayerin gestaltet Zukunft: Leitung der Ko­or­dinationsstelle Klimaschutz der Stadt Köln (65015)",
-  "start": "2027-01-13",
-  "ende": "2027-01-13",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/berufe-im-profil-teamplayerin-gestaltet-zukunft-leitung-der-koordinationsstelle-klimaschutz-der-stadt-koeln-65015",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-passau",
-  "quelle_name": "Universität Passau – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Energie & Solar"
-  ],
-  "schluessel": "2027-01-13|uni-passau.de/veranstaltungskalender/detail/event/berufe-im-profil-teamplayerin-gestaltet-zukunft-leitung-der-koordinationsstelle-klimaschutz-der-stadt-koeln-65015",
-  "quellen": [
-   "uni-passau"
-  ],
-  "zuerst_gesehen": "2026-12-15",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Effizient recherchieren für die Seminar- und Bachelorarbeit",
-  "start": "2027-01-13",
-  "ende": "2027-01-13",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/effizient-recherchieren-fuer-die-seminar-und-bachelorarbeit-3",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-passau",
-  "quelle_name": "Universität Passau – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-13|uni-passau.de/veranstaltungskalender/detail/event/effizient-recherchieren-fuer-die-seminar-und-bachelorarbeit-3",
-  "quellen": [
-   "uni-passau"
-  ],
-  "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -893,6 +865,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Fundraising & Investor Relations",
+  "start": "2027-01-25",
+  "ende": "2027-01-25",
+  "ort": "EPFL Innovation Park",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/fundraising-investor-relations-%284%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-25|startupticker.ch/index.php/en/events/fundraising-investor-relations-%284%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "KI Schulungs­programm für ESG Professionals",
   "start": "2027-01-26",
   "ende": "2027-01-26",
@@ -945,6 +943,54 @@
   "entscheidung": ""
  },
  {
+  "titel": "How to start a company",
+  "start": "2027-01-27",
+  "ende": "2027-01-27",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/how-to-start-a-company-%287%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-27|startupticker.ch/en/events/how-to-start-a-company-%287%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Deadline EIC STEP Scale Up",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "Startup Camp India",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/deadline-eic-step-scale-up",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-28|startupticker.ch/en/events/deadline-eic-step-scale-up",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Doppel-Meetup: KI Summit Stuttgart x Sustainable Industry 4.0 and IoT Community",
   "start": "2027-01-28",
   "ende": "2027-01-28",
@@ -969,6 +1015,56 @@
    "it-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Webinar: Hong Kong & Beyond – Growth Opportunities for Swiss Startups",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/webinar-hong-kong-beyond-growth-opportunities-for-swiss-startups",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-28|startupticker.ch/en/events/webinar-hong-kong-beyond-growth-opportunities-for-swiss-startups",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "From Learning to Green Careers: Turning Climate Concern into Action",
+  "start": "2027-01-29",
+  "ende": "2027-01-29",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.climate-kic.org/events/learning-planet-festival/",
+  "veranstalter": "Climate KIC",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "climate-kic-events",
+  "quelle_name": "EIT Climate-KIC – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-29|climate-kic.org/events/learning-planet-festival",
+  "quellen": [
+   "climate-kic-events"
+  ],
+  "zuerst_gesehen": "2026-12-16",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -1099,6 +1195,152 @@
   "entscheidung": ""
  },
  {
+  "titel": "EU-Förderlunch für Neueinsteiger - Inzersdorf",
+  "start": "2027-02-08",
+  "ende": "2027-02-08",
+  "ort": "Inzersdorf im Kremstal",
+  "land": "",
+  "online": true,
+  "url": "https://www.biz-up.at/veranstaltung/eu-foerderlunch-fuer-neueinsteiger-inzersdorf-08-02-2027",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-08|biz-up.at/veranstaltung/eu-foerderlunch-fuer-neueinsteiger-inzersdorf-08-02-2027",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Das 1x1 der Schutzrechte",
+  "start": "2027-02-11",
+  "ende": "2027-02-11",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.biz-up.at/veranstaltung/das-1x1-der-schutzrechte-11-02-2027",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-11|biz-up.at/veranstaltung/das-1x1-der-schutzrechte-11-02-2027",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Business Creation Engineering",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "startup space, Wiesenstrasse 10A, 8952 Schlieren",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/business-creation-engineering-%2855%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/business-creation-engineering-%2855%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Business Creation ICT",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "Unlimitrust, Lausanne",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/business-creation-ict-%2887%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/business-creation-ict-%2887%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "De l’innovation locale aux marchés internationaux",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "En ligne",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/de-l-innovation-locale-aux-marches-internationaux",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/de-l-innovation-locale-aux-marches-internationaux",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Introduction to trademark protection",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/introduction-to-trademark-protection-%2829%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/introduction-to-trademark-protection-%2829%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Zukunftsworkshop Glas: Gemeinsam die Zukunft der Glasbranche bis 2047 gestalten",
   "start": "2027-02-15",
   "ende": "2027-02-15",
@@ -1119,6 +1361,30 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-12-15",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Fördermittel kompakt: Forschungszulage I – Welche Projekte sind förderfähig?",
+  "start": "2027-02-17",
+  "ende": "2027-02-17",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/17/2/2027/foerdermittel-kompakt-forschungszulage-i-welche-projekte-sind-foerderfaehig",
+  "veranstalter": "",
+  "kurz": "online, 10:00 — 11:15 Uhr ",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-17|techbase.de/news-termine/events-termine/detail/17/2/2027/foerdermittel-kompakt-forschungszulage-i-welche-projekte-sind-foerderfaehig",
+  "quellen": [
+   "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-16",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -1169,6 +1435,33 @@
    "hs-landshut"
   ],
   "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Solarplaza Masterclass | Energy Storage",
+  "start": "2027-02-17",
+  "ende": "2027-02-17",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.solarplaza.com/event/masterclass-battery-storage/",
+  "veranstalter": "",
+  "kurz": "\n  \n    Looking for industry insights and exclusive content from expert speakers? Join our\n    upcoming\n    event Solarplaza Masterclass Energy Storage! Get ahead of the curve and reconnect with the industry's top leader",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "solarplaza-events",
+  "quelle_name": "Solarplaza – Konferenzen",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-02-17|solarplaza.com/event/masterclass-battery-storage",
+  "quellen": [
+   "solarplaza-events"
+  ],
+  "zuerst_gesehen": "2026-12-16",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -1397,6 +1690,144 @@
   "entscheidung": ""
  },
  {
+  "titel": "OutdoorXpo - Day 1",
+  "start": "2027-03-20",
+  "ende": "2027-03-20",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/outdoorxpo-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-20|thenec.co.uk/events/outdoorxpo-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "OutdoorXpo - Day 2",
+  "start": "2027-03-21",
+  "ende": "2027-03-21",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/outdoorxpo-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-21|thenec.co.uk/events/outdoorxpo-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 1",
+  "start": "2027-06-10",
+  "ende": "2027-06-10",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-10|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 2",
+  "start": "2027-06-11",
+  "ende": "2027-06-11",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-11|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 3",
+  "start": "2027-06-12",
+  "ende": "2027-06-12",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-12|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 4",
+  "start": "2027-06-13",
+  "ende": "2027-06-13",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-13|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "DROPZONEXPO",
   "start": "2027-07-04",
   "ende": "2027-07-04",
@@ -1419,6 +1850,77 @@
    "messe-berlin"
   ],
   "zuerst_gesehen": "2026-12-08",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "ESHRE 43rd Annual Meeting 2027",
+  "start": "2027-07-04",
+  "ende": "2027-07-07",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/eshre-43rd-annual-meeting-2027/",
+  "veranstalter": "European Society of Human Reproduction and Embryology",
+  "kurz": "ESHRE 2027 is the world's leading congress in reproductive science and medicine. Bringing more than 10,000 clinicians, scientists, embryologists, nurses and other reproductive health professionals to Stockholm. Over four",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-07-04|stockholmsmassan.se/en/calendar/eshre-43rd-annual-meeting-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "ESHRE 43rd Annual Meeting 2027",
+  "start": "2027-07-04",
+  "ende": "2027-07-07",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/eshre-43rd-annual-meeting-2027/",
+  "veranstalter": "",
+  "kurz": "ESHRE 2027 is the world’s leading congress in reproductive science and medicine. Bringing more than 10,000 clinicians, scientists, embryologists, nurses and other reproductive health professionals to Stockholm. Over four",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-07-04|stockholmsmassan.se/kalender/eshre-43rd-annual-meeting-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "TRA 2028 – Transport Research Arena (Milan)",
+  "start": "2028-06-05",
+  "ende": "2028-06-08",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://ectp.info/event/tra-2028-transport-research-arena-milan/",
+  "veranstalter": "",
+  "kurz": "The next Transport Research Arena (TRA), Europe’s foremost conference covering all transport modes and aspects of mobility, will take place in Milan, Italy, from 5 to 8 June 2028. It will bring together researchers, indu",
+  "methode": "ical",
+  "quelle_id": "ectp-events",
+  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2028-06-05|ectp.info/event/tra-2028-transport-research-arena-milan",
+  "quellen": [
+   "ectp-events"
+  ],
+  "zuerst_gesehen": "2026-12-16",
   "erfasst_als": null,
   "entscheidung": ""
  }

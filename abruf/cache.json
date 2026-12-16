@@ -49610,45 +49610,18 @@
   "v": 2
  },
  "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-16&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=offene-sprechstunde-forschungsdatenmanagement-20261216&cHash=2b4cd853b176fadd6efd12bbf9d6c3f9": {
-  "geholt": "2026-11-24",
-  "events": [
-   {
-    "titel": "Offene Sprechstunde Forschungsdatenmanagement",
-    "start": "2026-12-16",
-    "ende": "2026-12-16",
-    "ort": "?",
-    "land": "",
-    "online": false,
-    "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-forschungsdatenmanagement-20261216",
-    "veranstalter": "",
-    "kurz": "Die offene Sprechstunde bietet die Möglichkeit, erste Fragen rund um das Forschungsdatenmanagement zu klären und sich über die Unterstützungsangebote der Hochschule zu informieren. Gemeinsam kann besprochen werden, welch",
-    "methode": "detailseite-text",
-    "datum_aus_text": true,
-    "quelle_id": "hs-landshut",
-    "quelle_name": "Hochschule Landshut – Veranstaltungen",
-    "region_hinweis": "Ostbayern",
-    "branchen_vorschlag": [
-     "Software, KI & Daten"
-    ],
-    "schluessel": "2026-12-16|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-forschungsdatenmanagement-20261216",
-    "quellen": [
-     "hs-landshut"
-    ],
-    "zuerst_gesehen": "2026-11-24",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
-   }
-  ],
+  "geholt": "2026-12-16",
+  "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/mobilitaet/detail/dynamo-forum-fuer-fahrdynamik-antriebsstrang-und-motortechnik/": {
-  "geholt": "2026-11-24",
+  "geholt": "2026-12-16",
   "events": [
    {
-    "titel": "DYNAMO – Forum für FahrDYNamik, Antriebsstrang und MOtortechnik",
+    "titel": "DYNAMO",
     "start": "2027-03-03",
     "ende": "2027-03-03",
-    "ort": "Schlüsselfeld",
+    "ort": "ADAC Fahrsicherheitszentrum Schlüsselfeld, Schlüsselfeld",
     "land": "",
     "online": false,
     "url": "https://www.bayern-innovativ.de/events-termine/mobilitaet/detail/dynamo-forum-fuer-fahrdynamik-antriebsstrang-und-motortechnik/",
@@ -49710,7 +49683,7 @@
   "v": 2
  },
  "https://www.unternehmertum.de/events/forum-unternehmertum-2027/": {
-  "geholt": "2026-11-24",
+  "geholt": "2026-12-16",
   "events": [
    {
     "titel": "Forum UnternehmerTUM 2027",
@@ -49832,7 +49805,7 @@
   "v": 2
  },
  "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-17&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=online-informationsveranstaltung-berufsbegleitender-master-systems-and-project-management-mba&cHash=ed41c5ea3d63d1aad24ad131f5115b73": {
-  "geholt": "2026-11-24",
+  "geholt": "2026-12-16",
   "events": [
    {
     "titel": "Online-Informationsveranstaltung berufsbegleitender Master \"Systems and Project Management MBA \"",
@@ -49894,7 +49867,7 @@
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/energie-bau/detail/bayerischer-batteriekongress-2027/": {
-  "geholt": "2026-11-24",
+  "geholt": "2026-12-16",
   "events": [
    {
     "titel": "Bayerischer Batteriekongress 2027",
@@ -49992,7 +49965,7 @@
   "v": 2
  },
  "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-12-17&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=vaetercampus-lagerfeuer-im-november-1&cHash=5c73411a22404120726099abb6e4850e": {
-  "geholt": "2026-11-24",
+  "geholt": "2026-12-16",
   "events": [
    {
     "titel": "VäterCampus-Lagerfeuer im Dezember",
@@ -57768,7 +57741,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/pokémon-regional-championships-birmingham/": {
-  "geholt": "2026-12-15",
+  "geholt": "2026-12-16",
   "events": [],
   "fehler": "UnicodeEncodeError"
  },
@@ -68119,6 +68092,657 @@
     "entscheidung": ""
    }
   ],
+  "v": 2
+ },
+ "https://www.techbase.de/news-termine/events-termine/detail/17/2/2027/foerdermittel-kompakt-forschungszulage-i-welche-projekte-sind-foerderfaehig": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "Fördermittel kompakt: Forschungszulage I – Welche Projekte sind förderfähig?",
+    "start": "2027-02-17",
+    "ende": "2027-02-17",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.techbase.de/news-termine/events-termine/detail/17/2/2027/foerdermittel-kompakt-forschungszulage-i-welche-projekte-sind-foerderfaehig",
+    "veranstalter": "",
+    "kurz": "online, 10:00 — 11:15 Uhr ",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "techbase-events",
+    "quelle_name": "TechBase Regensburg – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-17|techbase.de/news-termine/events-termine/detail/17/2/2027/foerdermittel-kompakt-forschungszulage-i-welche-projekte-sind-foerderfaehig",
+    "quellen": [
+     "techbase-events"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.baystartup.de/termine/detailview/event-762916fc938844fd8b77dba4d8a7f7f5?no_cache=1": {
+  "geholt": "2026-12-16",
+  "events": [],
+  "v": 2
+ },
+ "https://www.baystartup.de/termine/detailview/event-1b852a51cf704538b487317f25c2109b?no_cache=1": {
+  "geholt": "2026-12-16",
+  "events": [],
+  "v": 2
+ },
+ "https://www.bayern-innovativ.de/events-termine/gesundheit/detail/digitaler-partnerstammtisch-partnernetzwerk-gesundheit-februar-2027/": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "Digitaler Partnerstammtisch Partnernetzwerk Gesundheit Februar 2027",
+    "start": "2027-02-04",
+    "ende": "2027-02-04",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.bayern-innovativ.de/events-termine/gesundheit/detail/digitaler-partnerstammtisch-partnernetzwerk-gesundheit-februar-2027/",
+    "veranstalter": "",
+    "kurz": "Der Digitale Partnerstammtisch bietet den Partnern des Partnernetzwerks Gesundheit eine exklusive Gelegenheit zum Austausch, zur Vernetzung und zur Entwicklung gemeinsamer Ideen für die Zukunft des Gesundheitswesens.",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "bayern-innovativ",
+    "quelle_name": "Bayern Innovativ – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2027-02-04|bayern-innovativ.de/events-termine/gesundheit/detail/digitaler-partnerstammtisch-partnernetzwerk-gesundheit-februar-2027",
+    "quellen": [
+     "bayern-innovativ"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": "bouwbeurs-2027",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.baystartup.de/termine/detailview/event-29e3385f9ce74bb6932111b98d5f22c0?no_cache=1": {
+  "geholt": "2026-12-16",
+  "events": [],
+  "v": 2
+ },
+ "https://www.startupticker.ch/index.php/en/events/ip-workshop-patenting-in-life-science-%2816%29": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "IP Workshop: Patenting in Life Science",
+    "start": "2026-12-22",
+    "ende": "2026-12-22",
+    "ort": "Remote",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/index.php/en/events/ip-workshop-patenting-in-life-science-%2816%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-22|startupticker.ch/index.php/en/events/ip-workshop-patenting-in-life-science-%2816%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.biz-up.at/veranstaltung/eu-foerderlunch-fuer-neueinsteiger-inzersdorf-08-02-2027": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "EU-Förderlunch für Neueinsteiger - Inzersdorf",
+    "start": "2027-02-08",
+    "ende": "2027-02-08",
+    "ort": "Inzersdorf im Kremstal",
+    "land": "",
+    "online": true,
+    "url": "https://www.biz-up.at/veranstaltung/eu-foerderlunch-fuer-neueinsteiger-inzersdorf-08-02-2027",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "business-upper-austria",
+    "quelle_name": "Business Upper Austria – Veranstaltungen",
+    "region_hinweis": "Österreich",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-08|biz-up.at/veranstaltung/eu-foerderlunch-fuer-neueinsteiger-inzersdorf-08-02-2027",
+    "quellen": [
+     "business-upper-austria"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/index.php/en/events/fundraising-investor-relations-%284%29": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "Fundraising & Investor Relations",
+    "start": "2027-01-25",
+    "ende": "2027-01-25",
+    "ort": "EPFL Innovation Park",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/index.php/en/events/fundraising-investor-relations-%284%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-01-25|startupticker.ch/index.php/en/events/fundraising-investor-relations-%284%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.biz-up.at/veranstaltung/das-1x1-der-schutzrechte-11-02-2027": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "Das 1x1 der Schutzrechte",
+    "start": "2027-02-11",
+    "ende": "2027-02-11",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.biz-up.at/veranstaltung/das-1x1-der-schutzrechte-11-02-2027",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "business-upper-austria",
+    "quelle_name": "Business Upper Austria – Veranstaltungen",
+    "region_hinweis": "Österreich",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-11|biz-up.at/veranstaltung/das-1x1-der-schutzrechte-11-02-2027",
+    "quellen": [
+     "business-upper-austria"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/de-l-innovation-locale-aux-marches-internationaux": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "De l’innovation locale aux marchés internationaux",
+    "start": "2027-02-13",
+    "ende": "2027-02-13",
+    "ort": "En ligne",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/de-l-innovation-locale-aux-marches-internationaux",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-02-13|startupticker.ch/en/events/de-l-innovation-locale-aux-marches-internationaux",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/how-to-start-a-company-%287%29": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "How to start a company",
+    "start": "2027-01-27",
+    "ende": "2027-01-27",
+    "ort": "Online",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/how-to-start-a-company-%287%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-27|startupticker.ch/en/events/how-to-start-a-company-%287%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/business-creation-engineering-%2855%29": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "Business Creation Engineering",
+    "start": "2027-02-13",
+    "ende": "2027-02-13",
+    "ort": "startup space, Wiesenstrasse 10A, 8952 Schlieren",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/business-creation-engineering-%2855%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-13|startupticker.ch/en/events/business-creation-engineering-%2855%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/business-creation-ict-%2887%29": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "Business Creation ICT",
+    "start": "2027-02-13",
+    "ende": "2027-02-13",
+    "ort": "Unlimitrust, Lausanne",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/business-creation-ict-%2887%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-13|startupticker.ch/en/events/business-creation-ict-%2887%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/introduction-to-trademark-protection-%2829%29": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "Introduction to trademark protection",
+    "start": "2027-02-13",
+    "ende": "2027-02-13",
+    "ort": "Online",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/introduction-to-trademark-protection-%2829%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-13|startupticker.ch/en/events/introduction-to-trademark-protection-%2829%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/deadline-eic-step-scale-up": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "Deadline EIC STEP Scale Up",
+    "start": "2027-01-28",
+    "ende": "2027-01-28",
+    "ort": "Startup Camp India",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/deadline-eic-step-scale-up",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-28|startupticker.ch/en/events/deadline-eic-step-scale-up",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/webinar-hong-kong-beyond-growth-opportunities-for-swiss-startups": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "Webinar: Hong Kong & Beyond – Growth Opportunities for Swiss Startups",
+    "start": "2027-01-28",
+    "ende": "2027-01-28",
+    "ort": "Online",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/webinar-hong-kong-beyond-growth-opportunities-for-swiss-startups",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-01-28|startupticker.ch/en/events/webinar-hong-kong-beyond-growth-opportunities-for-swiss-startups",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.thenec.co.uk/events/outdoorxpo-2027/": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "OutdoorXpo - Day 1",
+    "start": "2027-03-20",
+    "ende": "2027-03-20",
+    "ort": "The NEC",
+    "land": "",
+    "online": false,
+    "url": "https://www.thenec.co.uk/events/outdoorxpo-2027/",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "json-ld",
+    "quelle_id": "messe-nec",
+    "quelle_name": "NEC Birmingham – What's on",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-03-20|thenec.co.uk/events/outdoorxpo-2027",
+    "quellen": [
+     "messe-nec"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   },
+   {
+    "titel": "OutdoorXpo - Day 2",
+    "start": "2027-03-21",
+    "ende": "2027-03-21",
+    "ort": "The NEC",
+    "land": "",
+    "online": false,
+    "url": "https://www.thenec.co.uk/events/outdoorxpo-2027/",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "json-ld",
+    "quelle_id": "messe-nec",
+    "quelle_name": "NEC Birmingham – What's on",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-03-21|thenec.co.uk/events/outdoorxpo-2027",
+    "quellen": [
+     "messe-nec"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "Ideal Home Show Birmingham - Day 1",
+    "start": "2027-06-10",
+    "ende": "2027-06-10",
+    "ort": "The NEC",
+    "land": "",
+    "online": false,
+    "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "json-ld",
+    "quelle_id": "messe-nec",
+    "quelle_name": "NEC Birmingham – What's on",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-06-10|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+    "quellen": [
+     "messe-nec"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   },
+   {
+    "titel": "Ideal Home Show Birmingham - Day 2",
+    "start": "2027-06-11",
+    "ende": "2027-06-11",
+    "ort": "The NEC",
+    "land": "",
+    "online": false,
+    "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "json-ld",
+    "quelle_id": "messe-nec",
+    "quelle_name": "NEC Birmingham – What's on",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-06-11|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+    "quellen": [
+     "messe-nec"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   },
+   {
+    "titel": "Ideal Home Show Birmingham - Day 3",
+    "start": "2027-06-12",
+    "ende": "2027-06-12",
+    "ort": "The NEC",
+    "land": "",
+    "online": false,
+    "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "json-ld",
+    "quelle_id": "messe-nec",
+    "quelle_name": "NEC Birmingham – What's on",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-06-12|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+    "quellen": [
+     "messe-nec"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   },
+   {
+    "titel": "Ideal Home Show Birmingham - Day 4",
+    "start": "2027-06-13",
+    "ende": "2027-06-13",
+    "ort": "The NEC",
+    "land": "",
+    "online": false,
+    "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "json-ld",
+    "quelle_id": "messe-nec",
+    "quelle_name": "NEC Birmingham – What's on",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-06-13|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+    "quellen": [
+     "messe-nec"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.solarplaza.com/event/masterclass-battery-storage/": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "Solarplaza Masterclass | Energy Storage",
+    "start": "2027-02-17",
+    "ende": "2027-02-17",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.solarplaza.com/event/masterclass-battery-storage/",
+    "veranstalter": "",
+    "kurz": "\n  \n    Looking for industry insights and exclusive content from expert speakers? Join our\n    upcoming\n    event Solarplaza Masterclass Energy Storage! Get ahead of the curve and reconnect with the industry's top leader",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "solarplaza-events",
+    "quelle_name": "Solarplaza – Konferenzen",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [
+     "Energie & Solar",
+     "Industrie & Fertigung"
+    ],
+    "schluessel": "2027-02-17|solarplaza.com/event/masterclass-battery-storage",
+    "quellen": [
+     "solarplaza-events"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.climate-kic.org/events/learning-planet-festival/": {
+  "geholt": "2026-12-16",
+  "events": [
+   {
+    "titel": "From Learning to Green Careers: Turning Climate Concern into Action",
+    "start": "2027-01-29",
+    "ende": "2027-01-29",
+    "ort": "Online",
+    "land": "",
+    "online": true,
+    "url": "https://www.climate-kic.org/events/learning-planet-festival/",
+    "veranstalter": "Climate KIC",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "climate-kic-events",
+    "quelle_name": "EIT Climate-KIC – Events",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-29|climate-kic.org/events/learning-planet-festival",
+    "quellen": [
+     "climate-kic-events"
+    ],
+    "zuerst_gesehen": "2026-12-16",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.solarplaza.com/event/solarplaza-summit-bess-serbia/": {
+  "geholt": "2026-12-16",
+  "events": [],
+  "v": 2
+ },
+ "https://www.solarplaza.com/event/solarplaza-seminar-bess-albania/": {
+  "geholt": "2026-12-16",
+  "events": [],
+  "v": 2
+ },
+ "https://www.solarplaza.com/event/solarplaza-summit-energy-storage-turkiye/": {
+  "geholt": "2026-12-16",
+  "events": [],
+  "v": 2
+ },
+ "https://www.solarplaza.com/event/solarplaza-summit-energy-storage-indonesia/": {
+  "geholt": "2026-12-16",
+  "events": [],
+  "v": 2
+ },
+ "https://www.solarplaza.com/event/solarplaza-summit-energy-storage-philippines/": {
+  "geholt": "2026-12-16",
+  "events": [],
   "v": 2
  }
 }
