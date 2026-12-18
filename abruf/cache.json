@@ -742,12 +742,12 @@
   "v": 2
  },
  "https://www.werk1.com/events/kategorie/community-event/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "WERK1 Events",
-    "start": "2026-12-01",
-    "ende": "2026-12-01",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
     "ort": "",
     "land": "",
     "online": false,
@@ -760,13 +760,13 @@
     "quelle_name": "WERK1 München – Events",
     "region_hinweis": "Bayern",
     "branchen_vorschlag": [],
-    "schluessel": "2026-12-01|werk1.com/events/kategorie/community-event",
+    "schluessel": "2027-01-20|werk1.com/events/kategorie/community-event",
     "quellen": [
      "werk1"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Übersichtsseite statt Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
@@ -863,12 +863,12 @@
   "v": 2
  },
  "https://www.werk1.com/events/kategorie/partner-event/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "WERK1 Events",
-    "start": "2026-12-01",
-    "ende": "2026-12-01",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
     "ort": "",
     "land": "",
     "online": false,
@@ -881,19 +881,19 @@
     "quelle_name": "WERK1 München – Events",
     "region_hinweis": "Bayern",
     "branchen_vorschlag": [],
-    "schluessel": "2026-12-01|werk1.com/events/kategorie/partner-event",
+    "schluessel": "2027-01-20|werk1.com/events/kategorie/partner-event",
     "quellen": [
      "werk1"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Übersichtsseite statt Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/powering-the-future-tum-venture-labs-e-conversion-start-up-day/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -962,12 +962,12 @@
   "v": 2
  },
  "https://www.ihk.de/schwaben/service/veranstaltungen/bildergalerien": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/frontier-ai-builder-series-3/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1097,12 +1097,12 @@
   "v": 2
  },
  "https://www.ihk.de/schwaben/service/veranstaltungen/raumvermietung": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/frontier-ai-roundtable-munich/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1112,7 +1112,7 @@
   "v": 2
  },
  "https://www.solarwirtschaft.de/veranstaltungen/verbandstermine/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1180,49 +1180,22 @@
   "v": 2
  },
  "https://www.startup-region-stuttgart.de/termine/kategorie/allgemein/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/frontier-ai-builder-series-2/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://startupverband.de/events/fish&founders2026-01-12-2026": {
-  "geholt": "2026-11-26",
-  "events": [
-   {
-    "titel": "FISH & FOUNDERS 2026",
-    "start": "2026-12-01",
-    "ende": "2026-12-01",
-    "ort": "Digital Hub Logistics - Hamburg",
-    "land": "",
-    "online": false,
-    "url": "https://startupverband.de/events/fish&founders2026-01-12-2026",
-    "veranstalter": "",
-    "kurz": "Erfahren Sie mehr über FISH & FOUNDERS 2026",
-    "methode": "detailseite-text",
-    "datum_aus_text": true,
-    "quelle_id": "startupverband",
-    "quelle_name": "Startup-Verband – Events",
-    "region_hinweis": "Deutschland",
-    "branchen_vorschlag": [
-     "Gründung & Innovation"
-    ],
-    "schluessel": "2026-12-01|startupverband.de/events/fish&founders2026-01-12-2026",
-    "quellen": [
-     "startupverband"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "fish-founders-2026",
-    "entscheidung": "aufgenommen: fish-founders-2026"
-   }
-  ],
+  "geholt": "2026-12-18",
+  "events": [],
   "v": 2
  },
  "https://www.solarwirtschaft.de/veranstaltungen/branchentermine/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1291,12 +1264,12 @@
   "v": 2
  },
  "https://www.startup-region-stuttgart.de/termine/kategorie/vortrag/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/frontier-ai-builder-series/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1331,33 +1304,8 @@
   "v": 2
  },
  "https://startupverband.de/events/svontourhannover-09-12-2026": {
-  "geholt": "2026-11-26",
-  "events": [
-   {
-    "titel": "SV on Tour: Hannover",
-    "start": "2026-12-09",
-    "ende": "2026-12-09",
-    "ort": "Denkfabrik - Kreatives Seminar- und Innovationszentrum Hannover",
-    "land": "",
-    "online": false,
-    "url": "https://startupverband.de/events/svontourhannover-09-12-2026",
-    "veranstalter": "",
-    "kurz": "Erfahren Sie mehr über SV on Tour: Hannover",
-    "methode": "detailseite-text",
-    "datum_aus_text": true,
-    "quelle_id": "startupverband",
-    "quelle_name": "Startup-Verband – Events",
-    "region_hinweis": "Deutschland",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-09|startupverband.de/events/svontourhannover-09-12-2026",
-    "quellen": [
-     "startupverband"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "sv-on-tour-hannover-2026",
-    "entscheidung": "aufgenommen: sv-on-tour-hannover-2026"
-   }
-  ],
+  "geholt": "2026-12-18",
+  "events": [],
   "v": 2
  },
  "https://www.hwkno.de/termine/businessplan-so-gehst-du-richtig-vor-76,0,evedetail.html?eve=1766": {
@@ -1392,12 +1340,12 @@
   "v": 2
  },
  "https://www.startup-region-stuttgart.de/termine/kategorie/weiterbildung/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/biotech-ai-venture-forum/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1407,7 +1355,7 @@
   "v": 2
  },
  "https://www.bitkom.org/Termine/index.jsp": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1444,12 +1392,12 @@
   "v": 2
  },
  "https://www.startup-region-stuttgart.de/termine/kategorie/workshop/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/lab-to-market-challenge-2026-reginol-semi-finals/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1508,7 +1456,7 @@
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/frontier-ai-roundtable/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1518,7 +1466,7 @@
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/healthcare-happy-hour/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1554,7 +1502,7 @@
   "v": 2
  },
  "https://www.hwkno.de/termine/0-76,0,evelist.html?op=link&start=today": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1569,22 +1517,22 @@
   "fehler": "UnicodeEncodeError"
  },
  "https://www.tum-venture-labs.de/events/healthai-venture-forum/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.startup-region-stuttgart.de/termine/kategorie/netzwerktreffen/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://startupverband.de/events/startup!-eventbeihubspotberlin-02-12-2025": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/tum-sustainability-day-2026/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1594,12 +1542,12 @@
   "v": 2
  },
  "https://startupverband.de/events/foundersx-masget-together-03-12-2025": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/healthcare-innovation-program-hip-demo-day/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1635,27 +1583,27 @@
   "v": 2
  },
  "https://startupverband.de/events/foundersrealtalkbrandenburgimsapinnovationcenter-03-12-2025": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/13th-munich-ameetup-am-x-chemspace-3/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.startup-region-stuttgart.de/termine/kategorie/infoveranstaltung/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://startupverband.de/events/fish&founders2025-10-12-2025": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/13th-munich-ameetup-am-x-chemspace-2/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1692,17 +1640,17 @@
   "v": 2
  },
  "https://startupverband.de/events/founder'srealtalk-workshopstyle-11-12-2025": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/13th-munich-ameetup-am-x-chemspace/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.wko.at/veranstaltungen/kalender": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1739,7 +1687,7 @@
   "v": 2
  },
  "https://startupverband.de/events/ceoplaybook-fundraising-captablemastery-12-12-2025": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1749,7 +1697,7 @@
   "v": 2
  },
  "https://www.wko.at/oe/veranstaltungen/gruenden-und-nachfolgen": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1785,17 +1733,17 @@
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/intellectual-property-workshop-bridging-lab-and-market/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://startupverband.de/events/veroeffentlichung:nextgenerationstartup-neugruendungen2026-08-01-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.wko.at/oe/veranstaltungen/wirtschaft-und-branchen": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1836,12 +1784,12 @@
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/expert-coffee-motherhood/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://startupverband.de/events/roundtablestartupsxetablierte-20-01-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1875,12 +1823,12 @@
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/women-start-up-strengthen-be-resilient-to-transform-online-training/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://startupverband.de/events/founderstalkmiterikheinelt-21-01-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1951,12 +1899,12 @@
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/phd-breakfast-sept-2025/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://startupverband.de/events/legal-taxupdatei-28-01-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -1996,17 +1944,17 @@
   "v": 2
  },
  "https://www.wko.at/oe/veranstaltungen/aussenwirtschaft": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/meet-the-experts-advancing-rna-therapies-from-r-d-to-gmp/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://startupverband.de/events/legaltaxupdateii-30-01-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -2043,7 +1991,7 @@
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/from-science-to-start-up-biom-on-tour-at-tum-klinikum/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -2053,12 +2001,12 @@
   "v": 2
  },
  "https://startupverband.de/events/moneyhacks:dietop3foerderungenfuerstartups-11-02-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.wko.at/oe/veranstaltungen/finanzen": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -2095,28 +2043,28 @@
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/from-idea-to-patent-insights-from-the-pros/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://startupverband.de/events/investorreadyfinance:zahlen,dieueberzeugenmitlisaemme-25-02-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.wko.at/oe/veranstaltungen/online": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Webinare und Online Veranstaltungen Österreich",
-    "start": "2026-11-30",
-    "ende": "2026-11-30",
-    "ort": "Amstetten",
+    "start": "2026-12-21",
+    "ende": "2026-12-21",
+    "ort": "",
     "land": "",
     "online": true,
     "url": "https://www.wko.at/oe/veranstaltungen/online",
     "veranstalter": "wko.at",
-    "kurz": " Aktuelle Online-Seminare, digitale Vorträge und Infoveranstaltungen für Unternehmer:innen, Gründer:innen und Betriebe  - Event Übersicht Österreich",
+    "kurz": "Aktuelle Online-Seminare, digitale Vorträge und Infoveranstaltungen für Unternehmer:innen, Gründer:innen und Betriebe - Event Übersicht Österreich",
     "methode": "detailseite-text",
     "datum_aus_text": true,
     "quelle_id": "wko-veranstaltungen",
@@ -2126,13 +2074,13 @@
      "Software, KI & Daten",
      "Gründung & Innovation"
     ],
-    "schluessel": "2026-11-30|wko.at/oe/veranstaltungen/online",
+    "schluessel": "2026-12-21|wko.at/oe/veranstaltungen/online",
     "quellen": [
      "wko-veranstaltungen"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Übersichtsseite statt Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
@@ -2201,12 +2149,12 @@
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/aeco-hackathon-2025/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://startupverband.de/events/saarlandstartupmonitor-26-02-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -2243,7 +2191,7 @@
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/munich-impact-co-founder-matching/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -2278,7 +2226,7 @@
   "v": 2
  },
  "https://startupverband.de/events/founderrisk:organhaftungunddoversicherung-18-03-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -2313,7 +2261,7 @@
   "v": 2
  },
  "https://startupverband.de/events/derdeutschlandstack:infrastrukturfuerdasstartupoekosystem-19-03-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -2380,7 +2328,7 @@
   "v": 2
  },
  "https://startupverband.de/events/ki-call-06-06-2025": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -2987,7 +2935,7 @@
   "v": 2
  },
  "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/ausstellungen-an-der-ur": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Ausstellungen an der UR",
@@ -3124,7 +3072,7 @@
   "v": 2
  },
  "https://www.sensorik-bayern.de/fileadmin/Bilder/Seminare/Seminarreihen/Flyer_Co-Creation_April_Mai_2026.pdf": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -3332,7 +3280,7 @@
   "v": 2
  },
  "https://www.oth-aw.de/hochschule/aktuelles/veranstaltungen/veranstaltungsliste/das-liebe-geld-hat-es-ein-gewissen-1/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "„Das liebe Geld – hat es ein Gewissen?“",
@@ -3898,7 +3846,7 @@
   "v": 2
  },
  "https://startupverband.de/events/startupnationdeutschland-24-03-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -4216,7 +4164,7 @@
   "v": 2
  },
  "https://www.buildingsmart.de/termine/buildingsmart-deutschland-auf-der-digitalbau-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -4305,12 +4253,12 @@
   "v": 2
  },
  "https://www.zdh.de/presse/veranstaltungen/zdh-termine/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "ZDH-Termine",
-    "start": "2026-12-05",
-    "ende": "2026-12-05",
+    "start": "2027-03-10",
+    "ende": "2027-03-10",
     "ort": "",
     "land": "",
     "online": false,
@@ -4323,13 +4271,13 @@
     "quelle_name": "Zentralverband des Deutschen Handwerks – Termine",
     "region_hinweis": "Deutschland",
     "branchen_vorschlag": [],
-    "schluessel": "2026-12-05|zdh.de/presse/veranstaltungen/zdh-termine",
+    "schluessel": "2027-03-10|zdh.de/presse/veranstaltungen/zdh-termine",
     "quellen": [
      "zdh"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Übersichtsseite statt Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
@@ -4355,7 +4303,7 @@
   "v": 2
  },
  "https://www.bauindustrie.de/termine/termine-detail/fiec-conference-general-assembly-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "FIEC Conference & General Assembly 2027",
@@ -4623,7 +4571,7 @@
   "v": 2
  },
  "https://www.zvo.org/events/termine/detailansicht/zvo-oberflaechentage-2026-karlsruhe": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "ZVO-Oberflächentage 2027, Berlin (Hotel MOA)",
@@ -4700,7 +4648,7 @@
   "v": 2
  },
  "https://www.zdh.de/presse/veranstaltungen/veranstaltungsrueckblick/deutscher-handwerkstag-2025/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -4752,7 +4700,7 @@
   "v": 2
  },
  "https://www.zvo.org/events/termine/detailansicht/32-leipziger-fachseminar": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "32. Leipziger Fachseminar",
@@ -4895,7 +4843,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-3937f63f021d40ad8461ee14e2e14d28?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Businessplan Wettbewerb 2027 | Phase 1: Q&A-Session",
@@ -4937,7 +4885,7 @@
   "v": 2
  },
  "https://www.zdh.de/presse/veranstaltungen/veranstaltungsrueckblick/zdh-fachtagung-zur-nachhaltigkeitsberichterstattung/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -4972,7 +4920,7 @@
   "v": 2
  },
  "https://www.zvo.org/events/termine/detailansicht/zvo-seminar-grundlagen-der-galvano-und-oberflaechentechnik-2027-1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "ZVO-Seminar: Grundlagen der Galvano- und Oberflächentechnik 2027_1",
@@ -5034,7 +4982,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=orlando_advertising-industry-exhibition_232467": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "The ASI Show!",
@@ -5074,7 +5022,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-38115741ceb14fda8b2dea7be09c0acc?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -5159,7 +5107,7 @@
   "v": 2
  },
  "https://www.zvo.org/events/termine/detailansicht/24-norddeutscher-galvanotag": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "24. Norddeutscher Galvanotag",
@@ -5191,7 +5139,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-e54edcb3106d4714aefb868015728da3?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -5311,7 +5259,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-d73d706c8b3f4a4eaefd84a8fedd2e41?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -5346,7 +5294,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=antalya_international-trade-exhibition-for-food-an_230360": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "ANFAS Food Product",
@@ -5391,7 +5339,7 @@
   "v": 2
  },
  "https://www.zvo.org/events/termine/detailansicht/48-ulmer-gespraech-am-12-13-mai-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "48. Ulmer Gespräch",
@@ -5493,12 +5441,12 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-b51190d4fc1a4bfa9e51c027b7a032f2?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=orlando_watersports-and-coastal-lifestyle-tradesho_232123": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Surf Expo",
@@ -5632,12 +5580,39 @@
   "v": 2
  },
  "https://www.zvo.org/events/termine/detailansicht/surfacetechnology-germany-2024-1": {
-  "geholt": "2026-11-26",
-  "events": [],
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "SurfaceTechnology GERMANY 2028",
+    "start": "2028-06-20",
+    "ende": "2028-06-20",
+    "ort": "",
+    "land": "",
+    "online": false,
+    "url": "https://www.zvo.org/events/termine/detailansicht/surfacetechnology-germany-2024-1",
+    "veranstalter": "Zentralverband Oberflächentechnik e.V.",
+    "kurz": "20.-22. Juni 2028Messegelände StuttgartHalle 1",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "zvo",
+    "quelle_name": "Zentralverband Oberflächentechnik – Veranstaltungen",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Metall & Oberflächen"
+    ],
+    "schluessel": "2028-06-20|zvo.org/events/termine/detailansicht/surfacetechnology-germany-2024-1",
+    "quellen": [
+     "zvo"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-29de39ace8b34fa49b5567dd7e8515b5?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -5707,7 +5682,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=dusseldorf_psi_229475": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "PSI",
@@ -5742,7 +5717,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-e7414f7d5f354f4b8399e457275ac421?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -5787,7 +5762,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=anaheim_american-international-motorcycle-expo_232525": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "AIMEXPO",
@@ -5854,7 +5829,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-b505184a2a3c478c86927880a2de8ed6?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -5928,7 +5903,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=atlanta_atlanta-boat-show_229829": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Atlanta Boat Show",
@@ -5945,20 +5920,13 @@
     "quelle_id": "auma-bau",
     "quelle_name": "AUMA Messedatenbank – Messen finden",
     "region_hinweis": "Deutschland",
-    "branchen_vorschlag": [],
-    "schluessel": "2027-01-10|auma.de/messen-finden/details",
-    "quellen": [
-     "auma-bau"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+    "branchen_vorschlag": []
    }
   ],
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-210a11592c9e4ec7a1793612cd341491?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -6025,7 +5993,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=utrecht_touristik-und-freizeitmesse_231881": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "VAKANTIEBEURS",
@@ -6117,7 +6085,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-b14733ec0cc54ad3a9fc3b4f99195722?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Angel-Akademie 2027 - Track C: Der Expert-Track",
@@ -6271,7 +6239,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=chemnitz_reisen-caravaning-chemnitz_228839": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Reisen & Caravaning Chemnitz",
@@ -6294,7 +6262,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/global-forum-for-food-and-agriculture-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Global Forum for Food and Agriculture",
@@ -6356,7 +6324,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/grune-woche-2027-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Grüne Woche 2027",
@@ -6386,7 +6354,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=peking_the-leading-sports-business-platform-in-th_232126": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "ISPO Beijing",
@@ -6445,7 +6413,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/fruit-logistica-2027-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "FRUIT LOGISTICA 2027",
@@ -6519,7 +6487,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/sap-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "SAP",
@@ -6551,7 +6519,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=dortmund_interlook_229334": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "INTERLOOK",
@@ -6615,7 +6583,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/e-commerce-berlin-expo-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "E-COMMERCE Berlin Expo",
@@ -6681,7 +6649,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=bagdad_internationale-energieausstellung-und-konf_230181": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "IEE",
@@ -6781,7 +6749,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=kopenhagen_conference-trade-fair-for-winemakers-from_232434": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Cool Climate Wine Summit",
@@ -6811,7 +6779,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/regio-agrar-bayern-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Regio Agrar Bayern",
@@ -6881,7 +6849,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/itb-berlin-2027-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "ITB Berlin 2027",
@@ -6911,8 +6879,33 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=new-delhi_ndwbf-new-delhi-world-book-fair_229872": {
-  "geholt": "2026-11-26",
-  "events": [],
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "NDWBF - New Delhi World Book Fair",
+    "start": "2027-01-24",
+    "ende": "2027-01-24",
+    "ort": "_on",
+    "land": "",
+    "online": false,
+    "url": "https://www.auma.de/messen-finden/details/?tfd=new-delhi_ndwbf-new-delhi-world-book-fair_229872",
+    "veranstalter": "",
+    "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "auma-bau",
+    "quelle_name": "AUMA Messedatenbank – Messen finden",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-24|auma.de/messen-finden/details",
+    "quellen": [
+     "auma-bau"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
   "v": 2
  },
  "https://www.gruenderkueche.de/news/events/termin-highlights-fuer-startups-und-gruendende-vom-14-bis-20-september-2026/": {
@@ -6954,7 +6947,7 @@
   "zeilen": []
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/fibe-2027-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "FIBE 2027",
@@ -7024,7 +7017,7 @@
   "zeilen": []
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/nca-classic-berlin-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "NCA Classic Berlin",
@@ -7086,7 +7079,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=hamburg_nordstil-winter_229228": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Nordstil Winter",
@@ -7150,7 +7143,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=riva-del-garda_expo-riva-schuh_232017": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Expo Riva Schuh",
@@ -7244,7 +7237,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=harrogate_christmas-gift-show_232100": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Christmas & Gift Show",
@@ -7336,7 +7329,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=new-york_nrf-annual-convention-expo_231100": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Retail's BIG Show",
@@ -7426,7 +7419,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=san-diego_international-fancy-food-confection-show-w_230444": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Winter Fancy Food Show",
@@ -7509,12 +7502,12 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=kairo_internationale-fachmesse-fur-die-kunststof_226775": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=bozen_international-trade-show-for-snow-sports-a_232492": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "PROWINTER",
@@ -7531,20 +7524,13 @@
     "quelle_id": "auma-bau",
     "quelle_name": "AUMA Messedatenbank – Messen finden",
     "region_hinweis": "Deutschland",
-    "branchen_vorschlag": [],
-    "schluessel": "2027-01-12|auma.de/messen-finden/details",
-    "quellen": [
-     "auma-bau"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+    "branchen_vorschlag": []
    }
   ],
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=zurich_fachmesse-fur-neuheiten-und-trends_230936": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -8207,62 +8193,62 @@
   }
  },
  "https://www.bayern-innovativ.de/events-termine/alle-events/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/mobilitaet/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/material/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/produktion/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/digitalisierung/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/energie-bau/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/gesundheit/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/sicherheit/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/innovationsmanagement/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.messeaugsburg.de/de/anreise-aufenthalt/anreise": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/transformation/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -8297,7 +8283,7 @@
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/patente-ce/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -8365,7 +8351,7 @@
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/foerderung-beratung/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -8400,7 +8386,7 @@
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/bayern-innovativ/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -8475,12 +8461,12 @@
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/vergangene-termine/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Vergangene Termine",
-    "start": "2026-11-25",
-    "ende": "2026-11-25",
+    "start": "2026-12-17",
+    "ende": "2026-12-17",
     "ort": "lfsburg AG,",
     "land": "",
     "online": true,
@@ -8493,11 +8479,11 @@
     "quelle_name": "Bayern Innovativ – Veranstaltungen",
     "region_hinweis": "Bayern",
     "branchen_vorschlag": [],
-    "schluessel": "2026-11-25|bayern-innovativ.de/events-termine/vergangene-termine",
+    "schluessel": "2026-12-17|bayern-innovativ.de/events-termine/vergangene-termine",
     "quellen": [
      "bayern-innovativ"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
     "entscheidung": ""
    }
@@ -8601,7 +8587,7 @@
   "v": 2
  },
  "https://www.dgnb.de/de/events-und-termine/veranstaltungstipps": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Veranstaltungs­tipps aus dem DGNB Netzwerk",
@@ -8665,7 +8651,7 @@
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/mobilitaet/detail/produkt-fmea-als-werkzeug/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Produkt-FMEA als Werkzeug für robuste Batteriesysteme – proaktive Risikoerkennung in der Transformation",
@@ -8821,33 +8807,8 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/tatsachlich-liebe-in-concert---der-weihnachtsklassiker-mit-live-orchester/e96": {
-  "geholt": "2026-11-26",
-  "events": [
-   {
-    "titel": "Tatsächlich Liebe in Concert - Der Weihnachtsklassiker mit Live-Orchester",
-    "start": "2026-12-18",
-    "ende": "2026-12-18",
-    "ort": "Schwabenhalle | Halle 1",
-    "land": "",
-    "online": false,
-    "url": "https://www.messeaugsburg.de/de/tatsachlich-liebe-in-concert---der-weihnachtsklassiker-mit-live-orchester/e96",
-    "veranstalter": "",
-    "kurz": "Messen ✓ Kongresse ✓ Konzerte ✓ Events✓ 7 Hallen✓ 16 Konferenzräume✓ 420.000 Besucher pro Jahr✓ ",
-    "methode": "detailseite-text",
-    "datum_aus_text": true,
-    "quelle_id": "messe-augsburg",
-    "quelle_name": "Messe Augsburg – Messen und Events",
-    "region_hinweis": "Bayern",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-18|messeaugsburg.de/de/tatsachlich-liebe-in-concert---der-weihnachtsklassiker-mit-live-orchester/e96",
-    "quellen": [
-     "messe-augsburg"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
-   }
-  ],
+  "geholt": "2026-12-18",
+  "events": [],
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/mobilitaet/detail/helden-der-transformation-unternehmen-zeigen-wie-wandel-gelingt/": {
@@ -8883,7 +8844,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/jagen-und-fischen-2027/e183": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "JAGEN UND FISCHEN 2027",
@@ -8979,7 +8940,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/unternehmen/portfolio/jagen-und-fischen": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -9017,7 +8978,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/a-fair/e163": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "A\\FAIR",
@@ -9052,7 +9013,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/unternehmen/portfolio/AFAIR": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -9122,7 +9083,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/manowar-world-tour-2027/e95": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "MANOWAR WORLD TOUR 2027",
@@ -9246,7 +9207,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/one-vision-of-queen-feat-mark-martel/e28": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "ONE VISION OF QUEEN feat MARK MARTEL",
@@ -9276,7 +9237,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/regioagrar-bayern-2027/e91": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "RegioAgrar Bayern 2027",
@@ -9344,7 +9305,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/bos-expo-2027/e41": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "BOS:EXPO 2027",
@@ -9407,7 +9368,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/bulent-ceylan/e27": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Bülent Ceylan",
@@ -9437,7 +9398,7 @@
   "v": 2
  },
  "https://www.bayern-innovativ.de/events-termine/produktion/detail/grundlagen-zur-anwendung-der-neuen-maschinenverordnung-januar-2027/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Grundlagen zur Anwendung der neuen Maschinenverordnung (EU) 2023/1230",
@@ -9467,7 +9428,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/feuerwerk-der-turnkunst-on-stage/e176": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Feuerwerk der Turnkunst | on stage",
@@ -9497,7 +9458,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-026e28c184b346c2953b8b9f94ef73b5?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Angel-Akademie 2027 - Track B: Portfolio-Startups weiterentwickeln",
@@ -9561,7 +9522,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/monika-gruber---es-huift-ja-nix/e119": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Monika Gruber - Es huift ja nix",
@@ -9591,7 +9552,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/coiltech-deutschland-2027/e121": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Coiltech Deutschland 2027",
@@ -9654,7 +9615,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-1fa48f86cb86436bba7814b2220859ab?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -9691,7 +9652,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/ozcan-cosar---vip/e197": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Özcan Cosar - VIP",
@@ -9721,7 +9682,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-b200b3c47f8e44a1b7ff6040587bc654?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -9759,7 +9720,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/mario-barth/e154": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Mario Barth",
@@ -9789,7 +9750,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-011d776333854111b3c4ec5c5cb2b7f8?no_cache=1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -9827,7 +9788,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/martin-rutter-schluss-aus-/e36": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Martin Rütter \"Schluss aus!\"",
@@ -9892,7 +9853,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/deutsche-baumpflegetage/e40": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Deutsche Baumpflegetage",
@@ -9922,7 +9883,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/ralf-schmitz---schmitzman/e141": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Ralf Schmitz - Schmitzmän",
@@ -9991,7 +9952,7 @@
   "v": 2
  },
  "https://www.messeaugsburg.de/de/emmvee---ich-bitte-um-verzeihung/e29": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "EMMVEE - Ich bitte um Verzeihung",
@@ -10733,7 +10694,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/chefs-culinar-2027-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Chefs Culinar 2027",
@@ -10811,7 +10772,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/jahrestagung-der-deutschen-dermatologischen-gesellschaft-2027-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Jahrestagung der Deutschen Dermatologischen Gesellschaft 2027",
@@ -10890,7 +10851,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/ddg-diabetes-kongress-2027-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "DDG Diabetes Kongress 2027",
@@ -10940,7 +10901,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/maz-oldtimertage-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "MAZ Oldtimertage",
@@ -11090,7 +11051,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/cms-asia-2027-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "CMS Asia 2027",
@@ -11172,7 +11133,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/eular-2027-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "EULAR 2027",
@@ -11244,7 +11205,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/travel-meet-asia-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Travel Meet Asia",
@@ -11321,7 +11282,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/bio-cap-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "bio:cap",
@@ -11397,7 +11358,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/hauptstadtkongress-2027-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Hauptstadtkongress 2027",
@@ -11462,7 +11423,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/smart-health-asia-2027-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Smart Health Asia 2027",
@@ -12595,35 +12556,8 @@
   "v": 2
  },
  "https://it.region-stuttgart.de/termine/archiv/": {
-  "geholt": "2026-11-26",
-  "events": [
-   {
-    "titel": "Terminarchiv",
-    "start": "2026-11-25",
-    "ende": "2026-11-25",
-    "ort": "rld Usability Day Stuttgart 2026",
-    "land": "",
-    "online": false,
-    "url": "https://it.region-stuttgart.de/termine/archiv/",
-    "veranstalter": "IT Region Stuttgart",
-    "kurz": "",
-    "methode": "detailseite-text",
-    "datum_aus_text": true,
-    "quelle_id": "it-region-stuttgart",
-    "quelle_name": "IT-Region Stuttgart – Termine",
-    "region_hinweis": "Deutschland",
-    "branchen_vorschlag": [
-     "Software, KI & Daten"
-    ],
-    "schluessel": "2026-11-25|it.region-stuttgart.de/termine/archiv",
-    "quellen": [
-     "it-region-stuttgart"
-    ],
-    "zuerst_gesehen": "2026-11-26",
-    "erfasst_als": null,
-    "entscheidung": ""
-   }
-  ],
+  "geholt": "2026-12-18",
+  "events": [],
   "v": 2
  },
  "https://www.startbase.de/events/digital-health-conference-2026-2026-11-kosmos-berlin/": {
@@ -12690,7 +12624,7 @@
   "v": 2
  },
  "https://wrs.region-stuttgart.de/termine/kategorie/unternehmen/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -12758,7 +12692,7 @@
   "v": 2
  },
  "https://it.region-stuttgart.de/termine/page/1/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -12798,7 +12732,7 @@
   "v": 2
  },
  "https://www.startbase.de/events/sticks-stones-koeln-2027-01-palladium-koeln/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "STICKS & STONES Köln",
@@ -12889,7 +12823,7 @@
   "v": 2
  },
  "https://it.region-stuttgart.de/termine/page/2/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -12944,35 +12878,8 @@
   "v": 2
  },
  "https://www.startbase.de/events/rise-of-ai-conference-2027-2027-05-logenhaus/": {
-  "geholt": "2026-11-26",
-  "events": [
-   {
-    "titel": "Rise of AI Conference 2027",
-    "start": "2027-05-11",
-    "ende": "2027-05-12",
-    "ort": "Logenhaus, Berlin",
-    "land": "",
-    "online": false,
-    "url": "https://www.startbase.de/events/rise-of-ai-conference-2027-2027-05-logenhaus/",
-    "veranstalter": "",
-    "kurz": "Europe has excellent AI researchers and ambitious entrepreneurs. The key question now is whether this will result in the creation of scalable companies, industrial value and technological sovereignty. The Rise of AI Conf",
-    "methode": "json-ld",
-    "quelle_id": "startbase-events",
-    "quelle_name": "Startbase – Start-up-Events Deutschland",
-    "region_hinweis": "Deutschland",
-    "branchen_vorschlag": [
-     "Software, KI & Daten",
-     "Gründung & Innovation"
-    ],
-    "schluessel": "2027-05-11|startbase.de/events/rise-of-ai-conference-2027-2027-05-logenhaus",
-    "quellen": [
-     "startbase-events"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "ligna-2027",
-    "entscheidung": ""
-   }
-  ],
+  "geholt": "2026-12-18",
+  "events": [],
   "v": 2
  },
  "https://events.gentner.de/de/webinar-effizient-foerdern-richtig-beraten-die-neue-beg-im-ueberblick": {
@@ -13065,12 +12972,12 @@
   "v": 2
  },
  "https://it.region-stuttgart.de/termine/page/3/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.startbase.de/events/accelerate-tomorrow-ai-summit-2027-2027-06-estrel-berlin/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Accelerate Tomorrow AI Summit 2027",
@@ -13163,7 +13070,7 @@
   "v": 2
  },
  "https://www.startbase.de/events/itma-2027-2027-09-messegelaende-hannover/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "ITMA 2027",
@@ -13334,17 +13241,17 @@
   "v": 2
  },
  "https://wrs.region-stuttgart.de/termine/kategorie/unternehmen/informationstechnologie/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnung-bestehende-gruendaecher-mit-photovoltaik-richtig-kombinieren": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Aufzeichnung: Bestehende Gründächer mit Photovoltaik richtig kombinieren",
-    "start": "2026-12-10",
-    "ende": "2026-12-10",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
     "ort": "",
     "land": "",
     "online": true,
@@ -13362,13 +13269,13 @@
      "Gründung & Innovation",
      "Material & Kreislauf"
     ],
-    "schluessel": "2026-12-10|events.gentner.de/de/aufzeichnung-bestehende-gruendaecher-mit-photovoltaik-richtig-kombinieren",
+    "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-bestehende-gruendaecher-mit-photovoltaik-richtig-kombinieren",
     "quellen": [
      "gentner-events"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
@@ -13541,7 +13448,7 @@
   "v": 2
  },
  "https://wrs.region-stuttgart.de/termine/kategorie/gruenderinnen/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -13649,12 +13556,12 @@
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnungen-grossspeicher-als-geschaeftsmodell": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Aufzeichnungen: Großspeicher als Geschäftsmodell",
-    "start": "2026-12-10",
-    "ende": "2026-12-10",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
     "ort": "",
     "land": "",
     "online": true,
@@ -13669,13 +13576,13 @@
     "branchen_vorschlag": [
      "Energie & Solar"
     ],
-    "schluessel": "2026-12-10|events.gentner.de/de/aufzeichnungen-grossspeicher-als-geschaeftsmodell",
+    "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnungen-grossspeicher-als-geschaeftsmodell",
     "quellen": [
      "gentner-events"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
@@ -13867,17 +13774,17 @@
   "v": 2
  },
  "https://wrs.region-stuttgart.de/termine/kategorie/allgemein/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnungen-vom-kostenfaktor-zum-effizienztreiber-wie-intelligente-schnellladeloesungen-die": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Aufzeichnungen: Vom Kostenfaktor zum Effizienztreiber – wie intelligente Schnellladelösungen die Gesamtkosten Ihrer Flotte reduzieren",
-    "start": "2026-12-10",
-    "ende": "2026-12-10",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
     "ort": "",
     "land": "",
     "online": true,
@@ -13893,13 +13800,13 @@
      "Bau & Immobilien",
      "Energie & Solar"
     ],
-    "schluessel": "2026-12-10|events.gentner.de/de/aufzeichnungen-vom-kostenfaktor-zum-effizienztreiber-wie-intelligente-schnellladeloesungen-die",
+    "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnungen-vom-kostenfaktor-zum-effizienztreiber-wie-intelligente-schnellladeloesungen-die",
     "quellen": [
      "gentner-events"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
@@ -13968,12 +13875,12 @@
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnung-herausforderungen-loesungen-fuer-einen-effizienten-speicherbetrieb-gewerbe-und": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Aufzeichnung: Herausforderungen & Lösungen für einen effizienten Speicherbetrieb in Gewerbe- und Industrie",
-    "start": "2026-12-10",
-    "ende": "2026-12-10",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
     "ort": "",
     "land": "",
     "online": true,
@@ -13989,13 +13896,13 @@
      "Energie & Solar",
      "Industrie & Fertigung"
     ],
-    "schluessel": "2026-12-10|events.gentner.de/de/aufzeichnung-herausforderungen-loesungen-fuer-einen-effizienten-speicherbetrieb-gewerbe-und",
+    "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-herausforderungen-loesungen-fuer-einen-effizienten-speicherbetrieb-gewerbe-und",
     "quellen": [
      "gentner-events"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
@@ -14136,12 +14043,12 @@
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnung-wie-gelingt-die-optimale-nutzung-von-flachdachflaechen": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Aufzeichnung: Wie gelingt die optimale Nutzung von Flachdachflächen?",
-    "start": "2026-12-10",
-    "ende": "2026-12-10",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
     "ort": "",
     "land": "",
     "online": true,
@@ -14157,13 +14064,13 @@
      "Dach & Gebäudehülle",
      "Energie & Solar"
     ],
-    "schluessel": "2026-12-10|events.gentner.de/de/aufzeichnung-wie-gelingt-die-optimale-nutzung-von-flachdachflaechen",
+    "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-wie-gelingt-die-optimale-nutzung-von-flachdachflaechen",
     "quellen": [
      "gentner-events"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
@@ -14337,12 +14244,12 @@
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnung-kuenstliche-intelligenz-der-gebaeudetechnik-pre-event-zur-light-building": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Aufzeichnung: Künstliche Intelligenz in der Gebäudetechnik - Pre-Event zur Light + Building",
-    "start": "2026-12-10",
-    "ende": "2026-12-10",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
     "ort": "",
     "land": "",
     "online": true,
@@ -14360,24 +14267,24 @@
      "Energie & Solar",
      "Industrie & Fertigung"
     ],
-    "schluessel": "2026-12-10|events.gentner.de/de/aufzeichnung-kuenstliche-intelligenz-der-gebaeudetechnik-pre-event-zur-light-building",
+    "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-kuenstliche-intelligenz-der-gebaeudetechnik-pre-event-zur-light-building",
     "quellen": [
      "gentner-events"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnung-wie-lueftung-und-klima-zum-lohnenden-geschaeftsfeld-fuer-shk-handwerksbetriebe-werden": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnungen-medsach-forum-2026-gamechanger-kuenstliche-intelligenz": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Aufzeichnungen: MedSach Forum 2026 - Gamechanger Künstliche Intelligenz?",
@@ -14550,12 +14457,12 @@
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnung-intelligente-sektorenkopplung-thermische-pufferspeicher-zur-optimalen-nutzung-von": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Aufzeichnung: Intelligente Sektorenkopplung: thermische Pufferspeicher zur optimalen Nutzung von Strom, Wärme und Kälte",
-    "start": "2026-12-10",
-    "ende": "2026-12-10",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
     "ort": "",
     "land": "",
     "online": true,
@@ -14570,24 +14477,24 @@
     "branchen_vorschlag": [
      "Energie & Solar"
     ],
-    "schluessel": "2026-12-10|events.gentner.de/de/aufzeichnung-intelligente-sektorenkopplung-thermische-pufferspeicher-zur-optimalen-nutzung-von",
+    "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-intelligente-sektorenkopplung-thermische-pufferspeicher-zur-optimalen-nutzung-von",
     "quellen": [
      "gentner-events"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnung-solaranlagen-trapezblechfassaden-montieren": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Aufzeichnung: Solaranlagen an Trapezblechfassaden montieren",
-    "start": "2026-12-10",
-    "ende": "2026-12-10",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
     "ort": "",
     "land": "",
     "online": true,
@@ -14604,13 +14511,13 @@
      "Energie & Solar",
      "Metall & Oberflächen"
     ],
-    "schluessel": "2026-12-10|events.gentner.de/de/aufzeichnung-solaranlagen-trapezblechfassaden-montieren",
+    "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-solaranlagen-trapezblechfassaden-montieren",
     "quellen": [
      "gentner-events"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
@@ -15424,7 +15331,7 @@
   }
  },
  "https://www.brussels-expo.com/event/terminal-1/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -17553,7 +17460,7 @@
   "v": 2
  },
  "https://www.brussels-expo.com/event/harry-potter-the-exhibition/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -17849,7 +17756,7 @@
   "v": 2
  },
  "https://een.ec.europa.eu/events/greenenergycommunity": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -17940,7 +17847,7 @@
   "v": 2
  },
  "https://een.ec.europa.eu/events/nextchain-building-europes-future-value-chains": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "NEXTCHAIN - Building Europe's Future Value Chains",
@@ -17970,8 +17877,35 @@
   "v": 2
  },
  "https://www.solarplaza.com/events/past/": {
-  "geholt": "2026-11-26",
-  "events": [],
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Global Solar Events | Solarplaza Conferences Calendar",
+    "start": "2026-12-17",
+    "ende": "2026-12-17",
+    "ort": "Events",
+    "land": "",
+    "online": true,
+    "url": "https://www.solarplaza.com/events/past/",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "solarplaza-events",
+    "quelle_name": "Solarplaza – Konferenzen",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [
+     "Energie & Solar"
+    ],
+    "schluessel": "2026-12-17|solarplaza.com/events/past",
+    "quellen": [
+     "solarplaza-events"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
   "v": 2
  },
  "https://www.brussels-expo.com/event/salon-de-la-copropriete-4/": {
@@ -18036,7 +17970,7 @@
   "v": 2
  },
  "https://een.ec.europa.eu/events/edf-partner-pool": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "EDF Partner Pool",
@@ -18191,7 +18125,7 @@
   "v": 2
  },
  "https://een.ec.europa.eu/events/matchmaking-platform-driving-urban-transitions-dut-call-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Matchmaking platform for Driving Urban Transitions (DUT) Call 2026",
@@ -18498,7 +18432,7 @@
   "v": 2
  },
  "https://een.ec.europa.eu/events/eureka-globalstars-japan-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Eureka Globalstars Japan 2026",
@@ -18691,7 +18625,7 @@
   "v": 2
  },
  "https://www.brussels-expo.com/event/salon-de-lauto-2027/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "SALON DE L'AUTO 2027 - Brussels Expo",
@@ -18893,7 +18827,7 @@
   "v": 2
  },
  "https://www.brussels-expo.com/event/machineering-2027/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -18962,7 +18896,7 @@
   "v": 2
  },
  "https://www.brussels-expo.com/event/art-brussels-2027/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "ART BRUSSELS 2027 - Brussels Expo",
@@ -19116,7 +19050,7 @@
   "v": 2
  },
  "https://www.brussels-expo.com/event/transformit-europe-3/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -19229,7 +19163,7 @@
   "v": 2
  },
  "https://www.brussels-expo.com/event/cybersec-europe-4/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "CYBERSEC EUROPE - Brussels Expo",
@@ -19425,18 +19359,18 @@
   "v": 2
  },
  "https://www.solarpowereurope.org/events/solar-quality-summit-europe-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.solarplaza.com/event/networking-exclusive-the-netherlands/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Networking Exclusive The Netherlands",
     "start": "2027-02-04",
     "ende": "2027-02-04",
-    "ort": "Partners",
+    "ort": "_onVenue",
     "land": "",
     "online": false,
     "url": "https://www.solarplaza.com/event/networking-exclusive-the-netherlands/",
@@ -19514,7 +19448,7 @@
   "v": 2
  },
  "https://www.solarpowereurope.org/events/key-the-energy-transition-expo": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "KEY - The Energy Transition Expo",
@@ -19522,7 +19456,7 @@
     "ende": "2027-03-12",
     "ort": "Rimini- Italy",
     "land": "",
-    "online": false,
+    "online": true,
     "url": "https://www.solarpowereurope.org/events/key-the-energy-transition-expo",
     "veranstalter": "",
     "kurz": "",
@@ -19598,12 +19532,12 @@
   "v": 2
  },
  "https://www.solarplaza.com/event/solarplaza-battery-tour-china/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.solarpowereurope.org/events/battery-business-and-development-forum-2": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Battery Business & Development Forum 2027",
@@ -19611,7 +19545,7 @@
     "ende": "2027-04-07",
     "ort": "Frankfurt, Germany",
     "land": "",
-    "online": false,
+    "online": true,
     "url": "https://www.solarpowereurope.org/events/battery-business-and-development-forum-2",
     "veranstalter": "",
     "kurz": "",
@@ -19733,13 +19667,13 @@
   "v": 2
  },
  "https://www.solarplaza.com/event/solarplaza-summit-sweden/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Solarplaza Summit | Sweden",
     "start": "2027-03-08",
     "ende": "2027-03-08",
-    "ort": "Attendees",
+    "ort": "_onVenue",
     "land": "",
     "online": true,
     "url": "https://www.solarplaza.com/event/solarplaza-summit-sweden/",
@@ -19841,7 +19775,7 @@
   "v": 2
  },
  "https://www.solarpowereurope.org/events/intersolar-middle-east-2027": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Intersolar Middle East 2027",
@@ -19849,7 +19783,7 @@
     "ende": "2027-05-13",
     "ort": "Dubai, UAE",
     "land": "",
-    "online": false,
+    "online": true,
     "url": "https://www.solarpowereurope.org/events/intersolar-middle-east-2027",
     "veranstalter": "",
     "kurz": "",
@@ -20042,13 +19976,13 @@
   "v": 2
  },
  "https://www.solarplaza.com/event/solarplaza-summit-energy-storage-spain/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Solarplaza Summit | Energy Storage Spain",
     "start": "2027-03-14",
     "ende": "2027-03-14",
-    "ort": "Attendees",
+    "ort": "_onVenue",
     "land": "",
     "online": true,
     "url": "https://www.solarplaza.com/event/solarplaza-summit-energy-storage-spain/",
@@ -20127,13 +20061,13 @@
   "v": 2
  },
  "https://www.solarplaza.com/event/solarplaza-summit-baltics/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Solarplaza Summit | Baltics",
     "start": "2027-03-23",
     "ende": "2027-03-23",
-    "ort": "Attendees",
+    "ort": "_onVenue",
     "land": "",
     "online": false,
     "url": "https://www.solarplaza.com/event/solarplaza-summit-baltics/",
@@ -20264,13 +20198,13 @@
   "v": 2
  },
  "https://www.solarplaza.com/event/solarplaza-summit-asset-management-north-america/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Solarplaza Summit | Asset Management North America",
     "start": "2027-04-07",
     "ende": "2027-04-07",
-    "ort": "Attendees",
+    "ort": "_onVenue",
     "land": "",
     "online": true,
     "url": "https://www.solarplaza.com/event/solarplaza-summit-asset-management-north-america/",
@@ -20418,7 +20352,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/christmas-party-world-2026/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Christmas Party World 2026 - Day 1",
@@ -20430,18 +20364,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-11-27|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "bim-world-2026",
-    "entscheidung": ""
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 2",
@@ -20453,18 +20376,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-11-28|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "epfl-investor-day-2026",
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 3",
@@ -20476,18 +20388,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-11-29|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "open-link-day-wien-2026",
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 4",
@@ -20499,18 +20400,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-11-30|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "open-link-day-wien-2026",
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 5",
@@ -20522,18 +20412,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-01|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "open-link-day-wien-2026",
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 6",
@@ -20545,18 +20424,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-02|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "open-link-day-wien-2026",
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 7",
@@ -20568,18 +20436,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-03|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "open-link-day-wien-2026",
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 8",
@@ -20591,18 +20448,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-04|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "open-link-day-wien-2026",
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 9",
@@ -20614,18 +20460,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-05|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "open-link-day-wien-2026",
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 10",
@@ -20637,18 +20472,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-06|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 11",
@@ -20660,18 +20484,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-07|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "ultimate-demo-day-2026",
-    "entscheidung": ""
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 12",
@@ -20683,18 +20496,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-08|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "ultimate-demo-day-2026",
-    "entscheidung": ""
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 13",
@@ -20706,18 +20508,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-09|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "ultimate-demo-day-2026",
-    "entscheidung": ""
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 14",
@@ -20729,18 +20520,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-10|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "ultimate-demo-day-2026",
-    "entscheidung": ""
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 15",
@@ -20752,18 +20532,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-11|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "ultimate-demo-day-2026",
-    "entscheidung": ""
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 16",
@@ -20775,18 +20544,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-12|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "ultimate-demo-day-2026",
-    "entscheidung": ""
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 17",
@@ -20798,18 +20556,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-13|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": "ultimate-demo-day-2026",
-    "entscheidung": ""
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 18",
@@ -20821,18 +20568,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-14|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 19",
@@ -20844,18 +20580,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-15|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 20",
@@ -20867,18 +20592,7 @@
     "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-16|thenec.co.uk/events/christmas-party-world-2026",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Christmas Party World 2026 - Day 21",
@@ -20976,13 +20690,13 @@
   "v": 2
  },
  "https://www.solarplaza.com/event/solarplaza-summit-energy-storage-the-netherlands/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Solarplaza Summit | Energy Storage The Netherlands",
     "start": "2027-04-13",
     "ende": "2027-04-13",
-    "ort": "Attendees",
+    "ort": "_onVenue",
     "land": "",
     "online": false,
     "url": "https://www.solarplaza.com/event/solarplaza-summit-energy-storage-the-netherlands/",
@@ -21061,13 +20775,13 @@
   "v": 2
  },
  "https://www.solarplaza.com/event/solarplaza-summit-poland/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Solarplaza Summit | Poland",
     "start": "2027-05-25",
     "ende": "2027-05-25",
-    "ort": "Attendees",
+    "ort": "_onVenue",
     "land": "",
     "online": true,
     "url": "https://www.solarplaza.com/event/solarplaza-summit-poland/",
@@ -21094,7 +20808,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/winter-funland/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Winter Funland - Day 1",
@@ -21106,18 +20820,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-05|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 2",
@@ -21129,18 +20832,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-06|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 3",
@@ -21152,18 +20844,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-07|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 4",
@@ -21175,18 +20856,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-08|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 5",
@@ -21198,18 +20868,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-09|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 6",
@@ -21221,18 +20880,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-10|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 7",
@@ -21244,18 +20892,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-11|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 8",
@@ -21267,18 +20904,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-12|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 9",
@@ -21290,18 +20916,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-13|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 10",
@@ -21313,18 +20928,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-14|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 11",
@@ -21336,18 +20940,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-15|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 12",
@@ -21359,18 +20952,7 @@
     "url": "https://www.thenec.co.uk/events/winter-funland/",
     "veranstalter": "",
     "kurz": "",
-    "methode": "json-ld",
-    "quelle_id": "messe-nec",
-    "quelle_name": "NEC Birmingham – What's on",
-    "region_hinweis": "Europa",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-16|thenec.co.uk/events/winter-funland",
-    "quellen": [
-     "messe-nec"
-    ],
-    "zuerst_gesehen": "2026-11-04",
-    "erfasst_als": null,
-    "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+    "methode": "json-ld"
    },
    {
     "titel": "Winter Funland - Day 13",
@@ -21875,7 +21457,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/toy-collectors-fair/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Toy Collectors Fair - Day 1",
@@ -21904,13 +21486,13 @@
   "v": 2
  },
  "https://www.solarplaza.com/event/solarplaza-summit-italy/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Solarplaza Summit | Italy",
     "start": "2027-07-08",
     "ende": "2027-07-08",
-    "ort": "Attendees",
+    "ort": "_onVenue",
     "land": "",
     "online": true,
     "url": "https://www.solarplaza.com/event/solarplaza-summit-italy/",
@@ -21989,7 +21571,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/lamma/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "LAMMA - Day 1",
@@ -22041,7 +21623,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/low-carbon-agriculture/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Low Carbon Agriculture - Day 1",
@@ -22093,7 +21675,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/crop-tec/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Crop Tec - Day 1",
@@ -22145,7 +21727,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/january-furniture-show/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "January Furniture Show - Day 1",
@@ -22243,7 +21825,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/national-running-show-2027/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "National Running Show 2027 - Day 1",
@@ -22295,7 +21877,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/spring-fair-2027/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Spring Fair - Day 1",
@@ -22393,7 +21975,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/the-ice-cream-artisan-food-show-2027/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "The Ice Cream & Artisan Food Show 2027 - Day 1",
@@ -22670,7 +22252,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-industry-week/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -22805,7 +22387,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-toolshardware-show/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -22850,7 +22432,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-construction-machinery-exhibition/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -23015,7 +22597,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/solids-expo-poland/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -23115,7 +22697,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/fiwe-fitness-trade-show/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -23447,7 +23029,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/gastro-quickservice/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -23712,7 +23294,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/future-energy-week-poland/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -23842,7 +23424,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/fruit-poland/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -23877,7 +23459,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/poultry-tech/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -23942,17 +23524,17 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/bioagro-polska/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/agro-sourcing-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/precision-farming-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -23962,62 +23544,62 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/roof-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/facade-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/fireprotection-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/sakralia-expo-poland/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-security-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/emobility-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/medical-imaging-diagnostics-forum/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/fuel-station-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/audio-med-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/fintech-poland-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/car-wash-tech-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/real-estate-poland-expo/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -43750,7 +43332,7 @@
   "v": 2
  },
  "https://www.gruenderkueche.de/news/events/termin-highlights-fuer-startups-und-gruendende-vom-16-bis-22-november-2026/": {
-  "geholt": "2026-12-03",
+  "geholt": "2026-12-18",
   "zeilen": []
  },
  "https://events.gentner.de/de/webinar-gw-thementag-fenstersanierung-trifft-vakuumglas": {
@@ -51504,7 +51086,7 @@
   "v": 2
  },
  "https://www.oth-regensburg.de/termine/detailansicht/berufsbegleitendes-hochschulzertifikat-ki-tech-2": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
@@ -51629,7 +51211,7 @@
   "v": 2
  },
  "https://www.oth-regensburg.de/termine/detailansicht/informationsveranstaltung-2-zusatzstudien-an-der-oth-1": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Informationsveranstaltung 2 - Zusatzstudien an der OTH",
@@ -51709,7 +51291,7 @@
   "v": 2
  },
  "https://www.gruenderland.bayern/veranstaltungen/event/businessplan-wettbewerb-phase-1/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Bayerische Businessplan Wettbewerbe 2027 – Abgabe Phase 1",
@@ -51769,7 +51351,7 @@
   "v": 2
  },
  "https://www.gruenderland.bayern/veranstaltungen/event/how-to-boost-your-startups-value-w/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "How to Boost Your Startup’s Value with Patents",
@@ -51833,7 +51415,7 @@
   "v": 2
  },
  "https://www.nuernbergmesse.de/de-de/veranstaltungen/veranstaltungsportfolio/gefoerderte-gemeinschaftsstaende/whx-dubai-gemeinschaftsstand-nordrhein-westfalen": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
@@ -52397,12 +51979,12 @@
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnungen-waermepumpen-tag-2025-von-haustecde-und-sbz": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Aufzeichnungen: Wärmepumpen-Tag 2025 von haustec.de und SBZ",
-    "start": "2026-12-10",
-    "ende": "2026-12-10",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
     "ort": "",
     "land": "",
     "online": true,
@@ -52419,13 +52001,13 @@
      "Bau & Immobilien",
      "Handwerk"
     ],
-    "schluessel": "2026-12-10|events.gentner.de/de/aufzeichnungen-waermepumpen-tag-2025-von-haustecde-und-sbz",
+    "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnungen-waermepumpen-tag-2025-von-haustecde-und-sbz",
     "quellen": [
      "gentner-events"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
-    "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+    "entscheidung": ""
    }
   ],
   "v": 2
@@ -52685,12 +52267,12 @@
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnung-din-en-1717-neue-vorgaben-zum-schutz-des-trinkwassers": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Aufzeichnung: DIN EN 1717 – Neue Vorgaben zum Schutz des Trinkwassers",
-    "start": "2026-11-27",
-    "ende": "2026-11-27",
+    "start": "2027-01-21",
+    "ende": "2027-01-21",
     "ort": "",
     "land": "",
     "online": true,
@@ -52705,11 +52287,11 @@
     "branchen_vorschlag": [
      "Gebäudetechnik"
     ],
-    "schluessel": "2026-11-27|events.gentner.de/de/aufzeichnung-din-en-1717-neue-vorgaben-zum-schutz-des-trinkwassers",
+    "schluessel": "2027-01-21|events.gentner.de/de/aufzeichnung-din-en-1717-neue-vorgaben-zum-schutz-des-trinkwassers",
     "quellen": [
      "gentner-events"
     ],
-    "zuerst_gesehen": "2026-11-26",
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
     "entscheidung": ""
    }
@@ -52775,7 +52357,7 @@
   "v": 2
  },
  "https://www.rai.nl/agenda/holiday-on-ice-cinema-of-dreams-2026": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "Holiday on Ice - CINEMA OF DREAMS",
@@ -52805,12 +52387,12 @@
   "v": 2
  },
  "https://www.brussels-expo.com/event/estetika-2027/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [],
   "v": 2
  },
  "https://www.thenec.co.uk/events/british-tourism-and-travel-show/": {
-  "geholt": "2026-11-26",
+  "geholt": "2026-12-18",
   "events": [
    {
     "titel": "British Tourism & Travel Show 2027 - Day 1",
@@ -57714,7 +57296,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/pokémon-regional-championships-birmingham/": {
-  "geholt": "2026-12-17",
+  "geholt": "2026-12-18",
   "events": [],
   "fehler": "UnicodeEncodeError"
  },
@@ -69348,6 +68930,647 @@
      "solarplaza-events"
     ],
     "zuerst_gesehen": "2026-12-17",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.hwkno.de/termine/weiterbildungs-info-woche-zum-berufsbegleitenden-studium-und-berufsbegleitenden-weiterbildungsmoeglichkeiten-76,0,evedetail.html?eve=1865": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Weiterbildungs-Info-Woche zum berufsbegleitenden Studium und berufsbegleitenden Weiterbildungsmöglichkeiten",
+    "start": "2027-02-01",
+    "ende": "2027-02-05",
+    "ort": "Ostbayerische Technische Hochschule Regensburg, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.hwkno.de/termine/weiterbildungs-info-woche-zum-berufsbegleitenden-studium-und-berufsbegleitenden-weiterbildungsmoeglichkeiten-76,0,evedetail.html?eve=1865",
+    "veranstalter": "Ostbayerische Technische Hochschule Regensburg (OTH)",
+    "kurz": "",
+    "methode": "json-ld",
+    "quelle_id": "hwkno",
+    "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-01|hwkno.de/termine/weiterbildungs-info-woche-zum-berufsbegleitenden-studium-und-berufsbegleitenden-weiterbildungsmoeglichkeiten-76,0,evedetail.html",
+    "quellen": [
+     "hwkno"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_missbrauch-in-institutionen-sexuelle-spirituelle-systemische-komponenten-13": {
+  "geholt": "2026-12-18",
+  "events": [],
+  "v": 2
+ },
+ "https://www.uni-passau.de/veranstaltungskalender/detail/event/global-classrooms-educational-journeys-schooling-in-ghana-1": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Global Classrooms - educational journeys: Schooling in Ghana",
+    "start": "2027-01-13",
+    "ende": "2027-01-13",
+    "ort": "Digitale Veranstaltung",
+    "land": "",
+    "online": true,
+    "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/global-classrooms-educational-journeys-schooling-in-ghana-1",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-passau",
+    "quelle_name": "Universität Passau – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-13|uni-passau.de/veranstaltungskalender/detail/event/global-classrooms-educational-journeys-schooling-in-ghana-1",
+    "quellen": [
+     "uni-passau"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2027-01-19&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=offene-sprechstunde-landshut-graduate-center-20270119&cHash=18ff0939ad40339e78fac563e420755a": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Offene Sprechstunde Landshut Graduate Center",
+    "start": "2027-01-19",
+    "ende": "2027-01-19",
+    "ort": "N3 21",
+    "land": "",
+    "online": false,
+    "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270119",
+    "veranstalter": "",
+    "kurz": "Offene Sprechstunde des Graduate Centers",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "hs-landshut",
+    "quelle_name": "Hochschule Landshut – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-19|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270119",
+    "quellen": [
+     "hs-landshut"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_kritische-perspektiven-auf-bildung-fuer-nachhaltige-entwicklung-theoretische-grundlagen-und-praxisanwendungen-3-1": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Veranstaltung: Kritische Perspektiven auf Bildung für nachhaltige Entwicklung: Theoretische Grundlagen und Praxisanwendungen",
+    "start": "2027-01-13",
+    "ende": "2027-01-13",
+    "ort": "digital über Zoom",
+    "land": "",
+    "online": true,
+    "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_kritische-perspektiven-auf-bildung-fuer-nachhaltige-entwicklung-theoretische-grundlagen-und-praxisanwendungen-3-1",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-regensburg",
+    "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [
+     "Material & Kreislauf"
+    ],
+    "schluessel": "2027-01-13|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_kritische-perspektiven-auf-bildung-fuer-nachhaltige-entwicklung-theoretische-grundlagen-und-praxisanwendungen-3-1",
+    "quellen": [
+     "uni-regensburg"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-7-1": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Veranstaltung: Verfassungsdebatten: Antike Ursprünge, historische Wirkung, aktuelle Relevanz",
+    "start": "2027-01-13",
+    "ende": "2027-01-13",
+    "ort": "H22",
+    "land": "",
+    "online": false,
+    "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-7-1",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-regensburg",
+    "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-13|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-7-1",
+    "quellen": [
+     "uni-regensburg"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2027-02-16&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=offene-sprechstunde-landshut-graduate-center-20270216-1&cHash=5cac4e46ef85e4e1ced212bcc4a218d0": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Offene Sprechstunde Landshut Graduate Center",
+    "start": "2027-02-16",
+    "ende": "2027-02-16",
+    "ort": "N3 21",
+    "land": "",
+    "online": false,
+    "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270216-1",
+    "veranstalter": "",
+    "kurz": "Offene Sprechstunde des Graduate Centers",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "hs-landshut",
+    "quelle_name": "Hochschule Landshut – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-16|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-landshut-graduate-center-20270216-1",
+    "quellen": [
+     "hs-landshut"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621129": {
+  "geholt": "2026-12-18",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/617610": {
+  "geholt": "2026-12-18",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/606243": {
+  "geholt": "2026-12-18",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621676": {
+  "geholt": "2026-12-18",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621717": {
+  "geholt": "2026-12-18",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620807": {
+  "geholt": "2026-12-18",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621523": {
+  "geholt": "2026-12-18",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/623003": {
+  "geholt": "2026-12-18",
+  "events": [],
+  "v": 2
+ },
+ "https://www.gruenderland.bayern/veranstaltungen/event/zollhof-winter-pitch-2027/": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "ZOLLHOF Winter Pitch 2027",
+    "start": "2027-01-26",
+    "ende": "2027-01-26",
+    "ort": "ZOLLHOF - Tech Incubator, Nürnberg",
+    "land": "",
+    "online": false,
+    "url": "https://www.gruenderland.bayern/veranstaltungen/event/zollhof-winter-pitch-2027/",
+    "veranstalter": "",
+    "kurz": "We’re super excited to invite you to our annual Winter Pitch 2027!",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "gruenderland-bayern",
+    "quelle_name": "Gründerland Bayern – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Gründung & Innovation",
+     "Logistik & Handel"
+    ],
+    "schluessel": "2027-01-26|gruenderland.bayern/veranstaltungen/event/zollhof-winter-pitch-2027",
+    "quellen": [
+     "gruenderland-bayern"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": "budma-2027",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/608250": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Flohmarkt",
+    "start": "2026-12-19",
+    "ende": "2026-12-19",
+    "ort": "Zentralbücherei, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/608250",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-19|regensburg.de/veranstaltungen/detail/608250",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.messeaugsburg.de/de/zimzumfestival/e100": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "ZIMZUMFESTIVAL",
+    "start": "2027-01-08",
+    "ende": "2027-01-08",
+    "ort": "Schwabenhalle (Halle 1), Hallen 3, 5, 7 und TC",
+    "land": "",
+    "online": false,
+    "url": "https://www.messeaugsburg.de/de/zimzumfestival/e100",
+    "veranstalter": "",
+    "kurz": "Messen ✓ Kongresse ✓ Konzerte ✓ Events✓ 7 Hallen✓ 16 Konferenzräume✓ 420.000 Besucher pro Jahr✓ ",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "messe-augsburg",
+    "quelle_name": "Messe Augsburg – Messen und Events",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-08|messeaugsburg.de/de/zimzumfestival/e100",
+    "quellen": [
+     "messe-augsburg"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://messe-muenchen.de/de/veranstaltungen/munich-fabric-start/": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "MUNICH FABRIC START 2027",
+    "start": "2027-01-22",
+    "ende": "2027-01-22",
+    "ort": "München",
+    "land": "",
+    "online": false,
+    "url": "https://messe-muenchen.de/de/veranstaltungen/munich-fabric-start/",
+    "veranstalter": "Messe München GmbH",
+    "kurz": "Die MFS ist eine der führenden europäischen B2B-Textilfachmessen. Rund 600 internationale Anbieter präsentieren die neuesten Stoffe, Denim-Kollektionen und Sourcing-Innovationen der Textilindustrie.",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "messe-muenchen",
+    "quelle_name": "Messe München – Messekalender",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [
+     "Industrie & Fertigung",
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-01-22|messe-muenchen.de/de/veranstaltungen/munich-fabric-start",
+    "quellen": [
+     "messe-muenchen"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": "baumag-2027",
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startup-region-stuttgart.de/termine/ringvorlesung-entrepreneurship-ai-in-action-partnerships-for-innovation-gruendungserfahrungen/": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Ringvorlesung “Entrepreneurship” – AI in Action – Partnerships for Innovation & Gründungserfahrungen",
+    "start": "2027-01-27",
+    "ende": "2027-01-27",
+    "ort": "Hörsaal 57.02,",
+    "land": "",
+    "online": false,
+    "url": "https://www.startup-region-stuttgart.de/termine/ringvorlesung-entrepreneurship-ai-in-action-partnerships-for-innovation-gruendungserfahrungen/",
+    "veranstalter": "",
+    "kurz": "Am 27. Januar 2027 erfahren wir, wie etablierte Unternehmen durch Partnerschaften Innovationen mit Künstlicher Intelligenz voranbringen. Ergänzt wird die Unternehmensperspektive durch persönliche Einblicke in die Gründun",
+    "methode": "json-ld",
+    "quelle_id": "startup-region-stuttgart",
+    "quelle_name": "Start-up-Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Gründung & Innovation",
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2027-01-27|startup-region-stuttgart.de/termine/ringvorlesung-entrepreneurship-ai-in-action-partnerships-for-innovation-gruendungserfahrungen",
+    "quellen": [
+     "startup-region-stuttgart"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.bayern-innovativ.de/events-termine/material/detail/next-gen-manufacturing-2027/": {
+  "geholt": "2026-12-18",
+  "events": [],
+  "v": 2
+ },
+ "https://www.bayern-innovativ.de/events-termine/digitalisierung/detail/5-fachtagung-chip-entwicklung-resilience-made-in-europe/": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "5. Fachtagung Chip-Entwicklung - Resilience made in Europe",
+    "start": "2027-04-14",
+    "ende": "2027-04-14",
+    "ort": "Erlangen",
+    "land": "",
+    "online": false,
+    "url": "https://www.bayern-innovativ.de/events-termine/digitalisierung/detail/5-fachtagung-chip-entwicklung-resilience-made-in-europe/",
+    "veranstalter": "",
+    "kurz": "Das Bayerische Chip-Design-Center (BCDC) lädt herzlich ein zur 5. Fachtagung Chip-Entwicklung in Kooperation mit der Bavarian Chips Alliance.",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "bayern-innovativ",
+    "quelle_name": "Bayern Innovativ – Veranstaltungen",
+    "region_hinweis": "Bayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-04-14|bayern-innovativ.de/events-termine/digitalisierung/detail/5-fachtagung-chip-entwicklung-resilience-made-in-europe",
+    "quellen": [
+     "bayern-innovativ"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/index.php/en/events/founder-webinar-hardware-development-applied-ai-grant-funding": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Founder Webinar: Hardware Development, Applied AI & Grant Funding",
+    "start": "2026-12-21",
+    "ende": "2026-12-21",
+    "ort": "Microsoft Teams",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/index.php/en/events/founder-webinar-hardware-development-applied-ai-grant-funding",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Software, KI & Daten",
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2026-12-21|startupticker.ch/index.php/en/events/founder-webinar-hardware-development-applied-ai-grant-funding",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/deadline-innovation-basel": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Deadline INNOVATION BASEL",
+    "start": "2027-01-31",
+    "ende": "2027-01-31",
+    "ort": "Startup Camp India",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/deadline-innovation-basel",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-01-31|startupticker.ch/en/events/deadline-innovation-basel",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/deadline-launch-control-startup-incubator": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Deadline Launch Control - Startup Incubator",
+    "start": "2027-01-31",
+    "ende": "2027-01-31",
+    "ort": "Startup Camp India",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/deadline-launch-control-startup-incubator",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-01-31|startupticker.ch/en/events/deadline-launch-control-startup-incubator",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/racheter-structurer-tenir-construire-un-groupe-de-pme-en-partant-d-une-niche": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Racheter, structurer, tenir : construire un groupe de PME en partant d'une niche",
+    "start": "2027-02-13",
+    "ende": "2027-02-13",
+    "ort": "Chambre vaudoise du commerce et de l'industrie, Av. d'Ouchy 47, 1006 Lausanne",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/racheter-structurer-tenir-construire-un-groupe-de-pme-en-partant-d-une-niche",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-02-13|startupticker.ch/en/events/racheter-structurer-tenir-construire-un-groupe-de-pme-en-partant-d-une-niche",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://wrs.region-stuttgart.de/termine/about-pop-2027-pre-filmwinter/": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "About Pop Pre-Session x About Film: Best of Musikvideos – von den 1920er- bis 2000er-Jahren",
+    "start": "2027-01-15",
+    "ende": "1970-01-01",
+    "ort": "Delphi Arthaus Kino, Stuttgart",
+    "land": "",
+    "online": false,
+    "url": "https://wrs.region-stuttgart.de/termine/about-pop-2027-pre-filmwinter/",
+    "veranstalter": "",
+    "kurz": "Hier dreht sich alles um Musikvideos von gestern bis heute. Eintritt mit Festivalticket frei!",
+    "methode": "json-ld",
+    "quelle_id": "wrs-termine",
+    "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-15|wrs.region-stuttgart.de/termine/about-pop-2027-pre-filmwinter",
+    "quellen": [
+     "wrs-termine"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://wrs.region-stuttgart.de/termine/duernitz-night-call-8/": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "Dürnitz Night Call",
+    "start": "2027-01-21",
+    "ende": "1970-01-01",
+    "ort": "Altes Schloss, Stuttgart",
+    "land": "",
+    "online": false,
+    "url": "https://wrs.region-stuttgart.de/termine/duernitz-night-call-8/",
+    "veranstalter": "",
+    "kurz": "Der Dürnitz Night Call bringt Clubfeeling ins Landesmuseum – mit Beats, Drinks und überraschenden Perspektiven.",
+    "methode": "json-ld",
+    "quelle_id": "wrs-termine",
+    "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-21|wrs.region-stuttgart.de/termine/duernitz-night-call-8",
+    "quellen": [
+     "wrs-termine"
+    ],
+    "zuerst_gesehen": "2026-12-18",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://warsawexpo.eu/en/fair-calendar/fragrance-expo-poland/": {
+  "geholt": "2026-12-18",
+  "events": [],
+  "v": 2
+ },
+ "https://een.ec.europa.eu/events/h2-match-innovate-wallonia-hydrogen-matchmaking-hyvolution-paris-2027": {
+  "geholt": "2026-12-18",
+  "events": [
+   {
+    "titel": "H2 Match & Innovate with Wallonia | Hydrogen matchmaking at Hyvolution Paris 2027",
+    "start": "2026-12-17",
+    "ende": "2026-12-17",
+    "ort": "Paris",
+    "land": "",
+    "online": true,
+    "url": "https://een.ec.europa.eu/events/h2-match-innovate-wallonia-hydrogen-matchmaking-hyvolution-paris-2027",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "een-events",
+    "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [
+     "Energie & Solar"
+    ],
+    "schluessel": "2026-12-17|een.ec.europa.eu/events/h2-match-innovate-wallonia-hydrogen-matchmaking-hyvolution-paris-2027",
+    "quellen": [
+     "een-events"
+    ],
+    "zuerst_gesehen": "2026-12-18",
     "erfasst_als": null,
     "entscheidung": ""
    }
