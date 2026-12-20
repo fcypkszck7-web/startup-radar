@@ -1,76 +1,5 @@
 [
  {
-  "titel": "Flohmarkt",
-  "start": "2026-12-19",
-  "ende": "2026-12-19",
-  "ort": "Zentralbücherei, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/608250",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-19|regensburg.de/veranstaltungen/detail/608250",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "LA GRANDE VENTE DE NOEL DE MECENAT CHIRURGIE CARDIAQUE",
-  "start": "2026-12-19",
-  "ende": "2026-12-19",
-  "ort": "Espace Champerret, Paris",
-  "land": "FR",
-  "online": false,
-  "url": "https://www.viparis.com/en/news-events/events/la-grande-vente-de-noel-de-mecenat-chirurgie-cardiaque-2",
-  "veranstalter": "",
-  "kurz": "\"La Grande Vente de Noël\" is an iconic Christmas event of Mécénat Chirurgie Cardiaque which is a large-scale, pop-up charity market where new items, donated...",
-  "methode": "json-ld",
-  "quelle_id": "messe-viparis",
-  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-19|viparis.com/en/news-events/events/la-grande-vente-de-noel-de-mecenat-chirurgie-cardiaque-2",
-  "quellen": [
-   "messe-viparis"
-  ],
-  "zuerst_gesehen": "2026-12-19",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Weihnachtstheater: \"Adalbert, der 8. Zwerg\" für Klein und Groß!",
-  "start": "2026-12-19",
-  "ende": "2026-12-19",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-passau",
-  "quelle_name": "Universität Passau – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-19|uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross",
-  "quellen": [
-   "uni-passau"
-  ],
-  "zuerst_gesehen": "2026-12-15",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Founder Webinar: Hardware Development, Applied AI & Grant Funding",
   "start": "2026-12-21",
   "ende": "2026-12-21",
@@ -808,7 +737,30 @@
   "entscheidung": ""
  },
  {
-  "titel": "Fachveranstaltung zur aktuellen gesetzlichen Entwicklung und zur Lebenszyklusberechnung LCA mit ZEBAU und GIH-Nord",
+  "titel": "GIH NRW Stammtisch (Regio-Treff) Aachen",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "Exil Aachen. Schlossstraße 2, 52066 Aachen",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/gih-nrw-stammtisch-regio-treff-aachen/",
+  "veranstalter": "",
+  "kurz": "Stammtisch (Regio-Treff) in Aachen Thema: Netzwerken / fachlicher Austausch - Teilnahme kostenlos - Getränke und Speisen auf eigene Rechnung Veranstaltungsort: […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-14|gih.de/veranstaltung/gih-nrw-stammtisch-regio-treff-aachen",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Neujahrsfrühstück und Fachveranstaltung zur aktuellen gesetzlichen Entwicklung und zur Lebenszyklusberechnung LCA mit ZEBAU und GIH-Nord",
   "start": "2027-01-14",
   "ende": "2027-01-14",
   "ort": "Haus des Sports, Schäferkampsallee 1, 20357 Hamburg (Alexander-Otto-Saal, 1. OG)",
@@ -825,29 +777,6 @@
    "Material & Kreislauf"
   ],
   "schluessel": "2027-01-14|gih.de/veranstaltung/fachveranstaltung-zur-aktuellen-gesetzlichen-entwicklung-und-zur-lebenszyklusberechnung-lca-mit-zebau-und-gih-nord",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "GIH NRW Stammtisch (Regio-Treff) Aachen",
-  "start": "2027-01-14",
-  "ende": "2027-01-14",
-  "ort": "Exil Aachen. Schlossstraße 2, 52066 Aachen",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/gih-nrw-stammtisch-regio-treff-aachen/",
-  "veranstalter": "",
-  "kurz": "Stammtisch (Regio-Treff) in Aachen Thema: Netzwerken / fachlicher Austausch - Teilnahme kostenlos - Getränke und Speisen auf eigene Rechnung Veranstaltungsort: […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-14|gih.de/veranstaltung/gih-nrw-stammtisch-regio-treff-aachen",
   "quellen": [
    "geb-energieberater"
   ],
@@ -1375,6 +1304,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Aufzeichnungen: Sonnige Aussichten - Energetische Gewinnungsflächen auf Dächern planen und errichten",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnungen-sonnige-aussichten-energetische-gewinnungsflaechen-auf-daechern-planen-und-errichten",
+  "veranstalter": "Gentner Events",
+  "kurz": "Sonnige Dächer clever nutzen: Erfahren Sie, wie Sie energetische Gewinnungsflächen auf Flach- und Steildächern technisch fundiert planen, rechtssicher umsetzen und zukunftsfähig gestalten – von der Statik über die Ausfüh",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnungen-sonnige-aussichten-energetische-gewinnungsflaechen-auf-daechern-planen-und-errichten",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-20",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Aufzeichnungen: Vom Kostenfaktor zum Effizienztreiber – wie intelligente Schnellladelösungen die Gesamtkosten Ihrer Flotte reduzieren",
   "start": "2027-01-20",
   "ende": "2027-01-20",
@@ -1584,6 +1537,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Aufzeichnung: Raumklima- und Lüftungssysteme (IFH Intherm)",
+  "start": "2027-01-21",
+  "ende": "2027-01-21",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-raumklima-und-lueftungssysteme-ifh-intherm",
+  "veranstalter": "Gentner Events",
+  "kurz": "Vorab-Webinare zur IFH/Intherm 2026 vermitteln Trends und praxisnahe Lösungen für SHK-Betriebe.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gebäudetechnik"
+  ],
+  "schluessel": "2027-01-21|events.gentner.de/de/aufzeichnung-raumklima-und-lueftungssysteme-ifh-intherm",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-20",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Aufzeichnung: SHK+E Essen Badgestaltung",
   "start": "2027-01-21",
   "ende": "2027-01-21",
@@ -1607,6 +1586,33 @@
    "gentner-events"
   ],
   "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Aufzeichnung: SHK+E Essen Strom in der Gebäudetechnik",
+  "start": "2027-01-21",
+  "ende": "2027-01-21",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-shke-essen-strom-der-gebaeudetechnik",
+  "veranstalter": "Gentner Events",
+  "kurz": "PVT-Kollektoren im Check; Praxis: §14a EnWG – Vorgaben, Umsetzung & Chancen für Heizungsbauer.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gebäudetechnik",
+   "Energie & Solar"
+  ],
+  "schluessel": "2027-01-21|events.gentner.de/de/aufzeichnung-shke-essen-strom-der-gebaeudetechnik",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-20",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -2704,7 +2710,7 @@
   "titel": "Keramik für die Elektronik 2027",
   "start": "2027-02-22",
   "ende": "2027-02-22",
-  "ort": "wird Keramik in der Elektronik eingesetzt?",
+  "ort": "rkshop 1 – Keynote",
   "land": "",
   "online": false,
   "url": "https://www.bayern-innovativ.de/events-termine/digitalisierung/detail/keramik-fuer-die-elektronik-2027/",
@@ -2803,30 +2809,6 @@
   "ort": "",
   "land": "",
   "online": false,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
-  "veranstalter": "",
-  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-03|techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-19",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Spätschicht goes Ikea",
-  "start": "2027-03-03",
-  "ende": "2027-03-03",
-  "ort": "",
-  "land": "",
-  "online": false,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
   "veranstalter": "",
   "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
@@ -2839,6 +2821,30 @@
   "schluessel": "2027-03-03|digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
   "quellen": [
    "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Spätschicht goes Ikea",
+  "start": "2027-03-03",
+  "ende": "2027-03-03",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
+  "veranstalter": "",
+  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-03|techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
+  "quellen": [
+   "techbase-events"
   ],
   "zuerst_gesehen": "2026-12-19",
   "erfasst_als": null,
@@ -3131,6 +3137,98 @@
    "messe-nec"
   ],
   "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 1",
+  "start": "2027-06-10",
+  "ende": "2027-06-10",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-10|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 2",
+  "start": "2027-06-11",
+  "ende": "2027-06-11",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-11|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 3",
+  "start": "2027-06-12",
+  "ende": "2027-06-12",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-12|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 4",
+  "start": "2027-06-13",
+  "ende": "2027-06-13",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-13|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-16",
   "erfasst_als": null,
   "entscheidung": ""
  },
