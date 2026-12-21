@@ -1,51 +1,5 @@
 [
  {
-  "titel": "Christmas Party World 2026 - Day 23",
-  "start": "2026-12-19",
-  "ende": "2026-12-19",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-19|thenec.co.uk/events/christmas-party-world-2026",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "Winter Funland - Day 15",
-  "start": "2026-12-19",
-  "ende": "2026-12-19",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-19|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "Christmas Party World 2026 - Day 24",
   "start": "2026-12-20",
   "ende": "2026-12-20",
@@ -1388,6 +1342,54 @@
   "entscheidung": ""
  },
  {
+  "titel": "Bauzentrum München",
+  "start": "2027-01-11",
+  "ende": "2027-01-11",
+  "ort": "hnen, Sanieren und Bauen?",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/verbraucherzentrale-bayern-online-veranstaltung-energie-sparen-im-alltag-tipps-und-tricks-3/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-11|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/verbraucherzentrale-bayern-online-veranstaltung-energie-sparen-im-alltag-tipps-und-tricks-3",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Bauzentrum München",
+  "start": "2027-01-11",
+  "ende": "2027-01-11",
+  "ort": "hnen, Sanieren und Bauen?",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/verbraucherzentrale-bayern-online-veranstaltung-dynamische-stromtarife-wann-lohnen-sie-sich-5/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-11|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/verbraucherzentrale-bayern-online-veranstaltung-dynamische-stromtarife-wann-lohnen-sie-sich-5",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Nordstil Winter",
   "start": "2027-01-11",
   "ende": "2027-01-11",
@@ -1596,6 +1598,30 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "baumetall-workshop-flugzeugmodell-aus-titanzink-2027",
   "entscheidung": "aufgenommen: baumetall-workshop-flugzeugmodell-aus-titanzink-2027"
+ },
+ {
+  "titel": "Bauzentrum München",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "hnen, Sanieren und Bauen?",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-schimmel-vermeiden-und-beseitigen-wie-heize-und-luefte-ich-richtig-2/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-12|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-schimmel-vermeiden-und-beseitigen-wie-heize-und-luefte-ich-richtig-2",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Bayerische Businessplan Wettbewerbe 2027 – Abgabe Phase 1",
@@ -2000,6 +2026,31 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "Stammtisch #34",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "Danube Blockchain Hub, Linz",
+  "land": "Österreich",
+  "online": false,
+  "url": "https://startupsupperaustria.at/event/stammtisch-34/",
+  "veranstalter": "Blockpit",
+  "kurz": "Beim Stammtisch von Startups Upper Austria steht das Netzwerken und Austauschen in geselliger Runde im Vordergrund. Es ist die ideale Gelegenheit, sich mit anderen führenden Geschäftsleuten aus Oberösterreich zu vernetze",
+  "methode": "json-ld",
+  "quelle_id": "startups-upper-austria",
+  "quelle_name": "Startups Upper Austria – Events",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-12|startupsupperaustria.at/event/stammtisch-34",
+  "quellen": [
+   "startups-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Startup-Neugründungen 2027",
   "start": "2027-01-12",
   "ende": "2027-01-12",
@@ -2268,6 +2319,30 @@
   "zuerst_gesehen": "2026-11-26",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "Bauzentrum München",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "Münchner Volkshochschule West (Pasing), München",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-west-elektromobilitaet-in-wegs-sicher-laden-mit-der-norm-konform/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-13|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-west-elektromobilitaet-in-wegs-sicher-laden-mit-der-norm-konform",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Berufe im Profil: Teamplayerin gestaltet Zukunft: Leitung der Ko­or­dinationsstelle Klimaschutz der Stadt Köln (65015)",
@@ -3035,6 +3110,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Bauzentrum München",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "ort": "hnen, Sanieren und Bauen?",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/stammtisch-solar2030-e-v-2/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-15|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/stammtisch-solar2030-e-v-2",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
   "start": "2027-01-15",
   "ende": "2027-01-15",
@@ -3581,6 +3680,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Bauzentrum München",
+  "start": "2027-01-18",
+  "ende": "2027-01-18",
+  "ort": "hnen, Sanieren und Bauen?",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-vortrag-fuer-mvhs-ist-heizen-mit-holz-und-pellets-noch-zeitgemaess-2/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-18|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-vortrag-fuer-mvhs-ist-heizen-mit-holz-und-pellets-noch-zeitgemaess-2",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Cool Climate Wine Summit",
   "start": "2027-01-18",
   "ende": "2027-01-18",
@@ -3726,6 +3849,30 @@
    "austrianstartups"
   ],
   "zuerst_gesehen": "2026-12-15",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Bauzentrum München",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "hnen, Sanieren und Bauen?",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-gute-raumluft-im-gebaeude-schimmel-radon-und-andere-schadstoffe-2/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-19|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-gute-raumluft-im-gebaeude-schimmel-radon-und-andere-schadstoffe-2",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -4486,6 +4633,54 @@
    "gentner-events"
   ],
   "zuerst_gesehen": "2026-12-18",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Bauzentrum München",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "Ökologisches Bildungszentrum München (ÖBZ), München",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-im-oebz-speicherloesungen-fuer-strom-und-waerme-aktueller-stand-und-neue-entwicklungen/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-im-oebz-speicherloesungen-fuer-strom-und-waerme-aktueller-stand-und-neue-entwicklungen",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Bauzentrum München",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "Münchner Volkshochschule Ost (Bogenhausen)",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-ost-stadt-im-klimawandel-das-prinzip-schwammstadt-gebaeudebegruenung-gruenflaechen-und-wasserkreislaeufe/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-ost-stadt-im-klimawandel-das-prinzip-schwammstadt-gebaeudebegruenung-gruenflaechen-und-wasserkreislaeufe",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -6064,6 +6259,30 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
+  "titel": "Bauzentrum München",
+  "start": "2027-01-25",
+  "ende": "2027-01-25",
+  "ort": "hnen, Sanieren und Bauen?",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-live-talk-schimmel-vorbeugen-auch-bei-verringerten-raumtemperaturen-im-winter/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-25|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-live-talk-schimmel-vorbeugen-auch-bei-verringerten-raumtemperaturen-im-winter",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Fundraising & Investor Relations",
   "start": "2027-01-25",
   "ende": "2027-01-25",
@@ -6368,6 +6587,30 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
+ },
+ {
+  "titel": "Bauzentrum München",
+  "start": "2027-01-27",
+  "ende": "2027-01-27",
+  "ort": "hnen, Sanieren und Bauen?",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-elektromobile-marktueberblick-und-problematik-des-externen-ladens-in-der-stadt-2/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-27|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-elektromobile-marktueberblick-und-problematik-des-externen-ladens-in-der-stadt-2",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "How to start a company",
@@ -7178,6 +7421,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Bauzentrum München",
+  "start": "2027-02-02",
+  "ende": "2027-02-02",
+  "ort": "hnen, Sanieren und Bauen?",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-vhs-suedost-elektrosmog-in-wohngebaeuden-tipps-zur-minimierung-in-neubau-und-bestand/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-02|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-vhs-suedost-elektrosmog-in-wohngebaeuden-tipps-zur-minimierung-in-neubau-und-bestand",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "ISE Open Innovation Challenge 2027",
   "start": "2027-02-02",
   "ende": "2027-02-02",
@@ -7620,6 +7887,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Bauzentrum München",
+  "start": "2027-02-04",
+  "ende": "2027-02-04",
+  "ort": "Münchner Volkshochschule Ost (Obergiesing), München",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-ost-frei-von-schimmel-vorbeugen-und-sanieren-3/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-04|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-ost-frei-von-schimmel-vorbeugen-und-sanieren-3",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Bisutex",
   "start": "2027-02-04",
   "ende": "2027-02-06",
@@ -7981,6 +8272,31 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Stammtisch #35",
+  "start": "2027-02-09",
+  "ende": "2027-02-09",
+  "ort": "Danube Blockchain Hub, Linz",
+  "land": "Österreich",
+  "online": false,
+  "url": "https://startupsupperaustria.at/event/stammtisch-35/",
+  "veranstalter": "Blockpit",
+  "kurz": "Beim Stammtisch von Startups Upper Austria steht das Netzwerken und Austauschen in geselliger Runde im Vordergrund. Es ist die ideale Gelegenheit, sich mit anderen führenden Geschäftsleuten aus Oberösterreich zu vernetze",
+  "methode": "json-ld",
+  "quelle_id": "startups-upper-austria",
+  "quelle_name": "Startups Upper Austria – Events",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-09|startupsupperaustria.at/event/stammtisch-35",
+  "quellen": [
+   "startups-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Stockholm Furniture Fair 2027",
@@ -8709,6 +9025,30 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "Bauzentrum München",
+  "start": "2027-02-17",
+  "ende": "2027-02-17",
+  "ort": "Ökologisches Bildungszentrum München (ÖBZ), München",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-im-oebz-netzunabhaengigkeit-was-kostet-sie-und-ist-sie-sinnvoll/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-17|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-im-oebz-netzunabhaengigkeit-was-kostet-sie-und-ist-sie-sinnvoll",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Fördermittel kompakt: Forschungszulage I – Welche Projekte sind förderfähig?",
   "start": "2027-02-17",
   "ende": "2027-02-17",
@@ -8854,6 +9194,30 @@
   ],
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "r-t-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Bauzentrum München",
+  "start": "2027-02-18",
+  "ende": "2027-02-18",
+  "ort": "Münchner Volkshochschule Süd (Sendling), München",
+  "land": "",
+  "online": true,
+  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-sued-dachgeschossausbau-wohnraum-schaffen-im-bestand-2/",
+  "veranstalter": "",
+  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bauzentrum-muenchen",
+  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-18|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-sued-dachgeschossausbau-wohnraum-schaffen-im-bestand-2",
+  "quellen": [
+   "bauzentrum-muenchen"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
   "entscheidung": ""
  },
  {
@@ -9759,6 +10123,31 @@
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "Four Years Startups Upper Austria (inkl. Generalversammlung)",
+  "start": "2027-02-26",
+  "ende": "2027-02-26",
+  "ort": "Danube Blockchain Hub, Linz",
+  "land": "Österreich",
+  "online": false,
+  "url": "https://startupsupperaustria.at/event/four-years-startups-upper-austria/",
+  "veranstalter": "Blockpit",
+  "kurz": "Liebe Freunde von Startups Upper Austria! Wir laden euch herzlich ein, gemeinsam mit uns ein besonderes Ereignis zu feiern: Unser 4-jähriges Jubiläum von Startups Upper Austria. Dies ist eine wunderbare Gelegenheit, um a",
+  "methode": "json-ld",
+  "quelle_id": "startups-upper-austria",
+  "quelle_name": "Startups Upper Austria – Events",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-26|startupsupperaustria.at/event/four-years-startups-upper-austria",
+  "quellen": [
+   "startups-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Recap 2026: Das hat die FusionX:Global bereits bewegt",
@@ -12336,6 +12725,32 @@
   ],
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "logimat-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "One Upper Austria Summit",
+  "start": "2027-03-19",
+  "ende": "2027-03-19",
+  "ort": "Tabakfabrik, Linz",
+  "land": "Österreich",
+  "online": false,
+  "url": "https://startupsupperaustria.at/event/one-upper-austria-summit/",
+  "veranstalter": "",
+  "kurz": "Upper Austria\\'s startup and innovation summit – organised together by the region\\'s entire ecosystem. One day in Linz to meet founders, industry leaders, researchers and investors. For more information, click here. \\n",
+  "methode": "json-ld",
+  "quelle_id": "startups-upper-austria",
+  "quelle_name": "Startups Upper Austria – Events",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation",
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-03-19|startupsupperaustria.at/event/one-upper-austria-summit",
+  "quellen": [
+   "startups-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
   "entscheidung": ""
  },
  {

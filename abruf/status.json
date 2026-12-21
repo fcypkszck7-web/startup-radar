@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-20 09:47 UTC",
- "quellen_gesamt": 161,
- "quellen_ok": 158,
- "kandidaten": 800,
- "neu": 135,
+ "abgerufen": "2026-12-21 05:47 UTC",
+ "quellen_gesamt": 165,
+ "quellen_ok": 164,
+ "kandidaten": 817,
+ "neu": 154,
  "quellen": [
   {
    "id": "auma-bau",
@@ -58,6 +58,20 @@
    "fehler": "",
    "sekunden": 2.7,
    "zuletzt_ok": "2026-12-20"
+  },
+  {
+   "id": "bauzentrum-muenchen",
+   "name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+   "art": "events",
+   "url": "https://veranstaltungen.muenchen.de/bauzentrum/infoabende-vortraege-fuehrungen-infotage/",
+   "ok": true,
+   "methoden": [
+    "detailseiten:15"
+   ],
+   "anzahl": 15,
+   "fehler": "",
+   "sekunden": 27.9,
+   "zuletzt_ok": "2026-12-21"
   },
   {
    "id": "bayern-innovativ",
@@ -244,12 +258,15 @@
    "name": "dena – Veranstaltungen",
    "art": "events",
    "url": "https://www.dena.de/infocenter/alle-veranstaltungen/",
-   "ok": false,
-   "methoden": [],
+   "ok": true,
+   "methoden": [
+    "datumszeilen"
+   ],
    "anzahl": 0,
-   "fehler": "RuntimeError: Browser: navigating to \"https://www.dena.de/infocenter/alle-veranstaltungen/\", waiting until \"domcontentloaded\"",
-   "sekunden": 3.4,
-   "zuletzt_ok": "2026-12-14"
+   "fehler": "",
+   "zeilen": 8,
+   "sekunden": 7.2,
+   "zuletzt_ok": "2026-12-21"
   },
   {
    "id": "dev-events-at",
@@ -702,10 +719,10 @@
    "methoden": [
     "firmenprofile"
    ],
-   "anzahl": 33,
+   "anzahl": 35,
    "fehler": "",
-   "sekunden": 0.0,
-   "zuletzt_ok": "2026-12-20"
+   "sekunden": 3.8,
+   "zuletzt_ok": "2026-12-21"
   },
   {
    "id": "firmen-nachrecherche",
@@ -716,10 +733,10 @@
    "methoden": [
     "firmenprofile"
    ],
-   "anzahl": 28,
+   "anzahl": 29,
    "fehler": "",
-   "sekunden": 0.0,
-   "zuletzt_ok": "2026-12-20"
+   "sekunden": 9.3,
+   "zuletzt_ok": "2026-12-21"
   },
   {
    "id": "fuer-gruender-events",
@@ -822,6 +839,21 @@
    "zeilen": 55,
    "sekunden": 43.7,
    "zuletzt_ok": "2026-12-20"
+  },
+  {
+   "id": "hessendach",
+   "name": "Dachdecker-Zentrum Hessen / Landesinnungsverband – Termine und Seminare",
+   "art": "events",
+   "url": "https://www.hessendach.de/termine-seminare.html",
+   "ok": true,
+   "methoden": [
+    "datumszeilen"
+   ],
+   "anzahl": 0,
+   "fehler": "",
+   "zeilen": 78,
+   "sekunden": 3.4,
+   "zuletzt_ok": "2026-12-21"
   },
   {
    "id": "hm-sce",
@@ -1443,7 +1475,7 @@
    "methoden": [],
    "anzahl": 0,
    "fehler": "HTTP 403",
-   "sekunden": 1.9,
+   "sekunden": 1.7,
    "zuletzt_ok": "2026-12-15"
   },
   {
@@ -1519,12 +1551,12 @@
    "name": "MTP Poznań – Kalender",
    "art": "events",
    "url": "https://www.mtp.pl/en/calendar/",
-   "ok": false,
+   "ok": true,
    "methoden": [],
    "anzahl": 0,
-   "fehler": "RuntimeError: Browser: navigating to \"https://www.mtp.pl/en/calendar/\", waiting until \"domcontentloaded\"",
-   "sekunden": 47.1,
-   "zuletzt_ok": "2026-12-19"
+   "fehler": "",
+   "sekunden": 9.8,
+   "zuletzt_ok": "2026-12-21"
   },
   {
    "id": "messe-muenchen",
@@ -1990,6 +2022,21 @@
    "zuletzt_ok": "2026-12-20"
   },
   {
+   "id": "startups-upper-austria",
+   "name": "Startups Upper Austria – Events",
+   "art": "events",
+   "url": "https://startupsupperaustria.at/events/",
+   "ok": true,
+   "methoden": [
+    "json-ld",
+    "detailseiten:3"
+   ],
+   "anzahl": 4,
+   "fehler": "",
+   "sekunden": 2.9,
+   "zuletzt_ok": "2026-12-21"
+  },
+  {
    "id": "startupticker",
    "name": "Startupticker.ch – Events",
    "art": "events",
@@ -2227,6 +2274,20 @@
    "fehler": "",
    "sekunden": 17.6,
    "zuletzt_ok": "2026-12-20"
+  },
+  {
+   "id": "zebau",
+   "name": "ZEBAU Hamburg – Termine",
+   "art": "events",
+   "url": "https://www.zebau.de/termine/",
+   "ok": true,
+   "methoden": [
+    "detailseiten:6"
+   ],
+   "anzahl": 0,
+   "fehler": "",
+   "sekunden": 15.8,
+   "zuletzt_ok": "2026-12-21"
   },
   {
    "id": "zollhof",
