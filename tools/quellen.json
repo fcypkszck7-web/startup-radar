@@ -1318,7 +1318,8 @@
     "https://natstruct.de/",
     "https://3d-bautec.com/",
     "https://melt-ing.com/",
-    "https://nanolope.de/"
+    "https://nanolope.de/",
+    "https://morpheus-logistik.de/"
    ],
    "notiz": "Websites aus Listen und Berichten, deren Sitz und Kurzbeschreibung automatisch aus Website und Impressum gelesen werden."
   },
@@ -1509,7 +1510,7 @@
    "region": "Europa",
    "typ": "Messegelände",
    "url": "https://www.excel.london/visitor/whats-on",
-   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events; seit 16.12.2026 HTTP 403, letzte Ergebnisse vom 15.12.2026 – wichtige Messen per Websuche prüfen"
   },
   {
    "id": "messe-nec",
@@ -2113,7 +2114,9 @@
     "https://aiina-robotics.com/en",
     "https://planlabs.com/",
     "https://www.mosaico.dev",
-    "https://www.gradyent.ai/"
+    "https://www.gradyent.ai/",
+    "https://beebop.ai/",
+    "https://www.skaiy.ai/"
    ],
    "notiz": "Europa-Erweiterung: Websites aus Ranglisten; Sitz wird aus dem Impressum gelesen, vor Aufnahme prüfen, ob Website und Start-up zusammenpassen"
   },
@@ -2145,6 +2148,40 @@
     "https://carmen-ev.de/tag/workshop"
    ],
    "notiz": "neu 12/2026: Pflichtquelle C.A.R.M.E.N. (Straubing); erster Abruf ohne Treffer – URL prüfen"
+  },
+  {
+   "id": "hessendach",
+   "name": "Dachdecker-Zentrum Hessen / Landesinnungsverband – Termine und Seminare",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.hessendach.de/termine-seminare.html"
+  },
+  {
+   "id": "startups-upper-austria",
+   "name": "Startups Upper Austria – Events",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Plattform",
+   "url": "https://startupsupperaustria.at/events/",
+   "folge": "/event/[a-z0-9-]{4,}"
+  },
+  {
+   "id": "bauzentrum-muenchen",
+   "name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Beratungszentrum",
+   "url": "https://veranstaltungen.muenchen.de/bauzentrum/infoabende-vortraege-fuehrungen-infotage/"
+  },
+  {
+   "id": "zebau",
+   "name": "ZEBAU Hamburg – Termine",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Energieagentur",
+   "url": "https://www.zebau.de/termine/",
+   "folge": "/termine/[a-z0-9-]{4,}"
   }
  ]
 }
