@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-20 09:47 UTC",
- "quellen_gesamt": 161,
- "quellen_ok": 158,
- "kandidaten": 800,
- "neu": 135,
+ "abgerufen": "2026-12-21 05:47 UTC",
+ "quellen_gesamt": 165,
+ "quellen_ok": 164,
+ "kandidaten": 817,
+ "neu": 154,
  "quellen": [
   {
    "id": "auma-bau",
@@ -40,6 +40,16 @@
    "zuletzt_ok": "2026-12-20",
    "methoden": [
     "detailseiten:1"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "bauzentrum-muenchen",
+   "ok": true,
+   "anzahl": 15,
+   "zuletzt_ok": "2026-12-21",
+   "methoden": [
+    "detailseiten:15"
    ],
    "fehler": ""
   },
@@ -169,11 +179,13 @@
   },
   {
    "id": "dena",
-   "ok": false,
+   "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-12-14",
-   "methoden": [],
-   "fehler": "RuntimeError: Browser: navigating to \"https://www.dena.de/infocenter/alle-veranstaltungen/\", waiting until \"domcontentloaded\""
+   "zuletzt_ok": "2026-12-21",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
   },
   {
    "id": "dev-events-at",
@@ -478,8 +490,8 @@
   {
    "id": "firmen-europa",
    "ok": true,
-   "anzahl": 33,
-   "zuletzt_ok": "2026-12-20",
+   "anzahl": 35,
+   "zuletzt_ok": "2026-12-21",
    "methoden": [
     "firmenprofile"
    ],
@@ -488,8 +500,8 @@
   {
    "id": "firmen-nachrecherche",
    "ok": true,
-   "anzahl": 28,
-   "zuletzt_ok": "2026-12-20",
+   "anzahl": 29,
+   "zuletzt_ok": "2026-12-21",
    "methoden": [
     "firmenprofile"
    ],
@@ -562,6 +574,16 @@
    "zuletzt_ok": "2026-12-20",
    "methoden": [
     "detailseiten:64",
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "hessendach",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-21",
+   "methoden": [
     "datumszeilen"
    ],
    "fehler": ""
@@ -1049,11 +1071,11 @@
   },
   {
    "id": "messe-mtp-poznan",
-   "ok": false,
+   "ok": true,
    "anzahl": 0,
-   "zuletzt_ok": "2026-12-19",
+   "zuletzt_ok": "2026-12-21",
    "methoden": [],
-   "fehler": "RuntimeError: Browser: navigating to \"https://www.mtp.pl/en/calendar/\", waiting until \"domcontentloaded\""
+   "fehler": ""
   },
   {
    "id": "messe-muenchen",
@@ -1375,6 +1397,17 @@
    "fehler": ""
   },
   {
+   "id": "startups-upper-austria",
+   "ok": true,
+   "anzahl": 4,
+   "zuletzt_ok": "2026-12-21",
+   "methoden": [
+    "json-ld",
+    "detailseiten:3"
+   ],
+   "fehler": ""
+  },
+  {
    "id": "startupticker",
    "ok": true,
    "anzahl": 50,
@@ -1539,6 +1572,16 @@
    "zuletzt_ok": "2026-12-20",
    "methoden": [
     "detailseiten:12"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "zebau",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-21",
+   "methoden": [
+    "detailseiten:6"
    ],
    "fehler": ""
   },
