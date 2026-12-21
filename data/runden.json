@@ -1,5 +1,128 @@
 [
  {
+  "id": "beo-a-2026",
+  "datum": "2026-12-16",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "BEO",
+  "startup_id": "beo",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Batteriespeicher für die Industrie",
+  "betrag": "44 Mio. €",
+  "betrag_mio_eur": 44,
+  "lead": [
+   "QED Investors"
+  ],
+  "investoren": [
+   "QED Investors",
+   "Cherry Ventures",
+   "Aurum Capital"
+  ],
+  "kurz": "Series A für Batteriespeicher und Stromhandel an Industriestandorten.",
+  "quelle": "https://www.vc-magazin.de/blog/2026/12/16/energie-start-up-beo-stemmt-series-a-runde/",
+  "geprueft": "2026-12-21"
+ },
+ {
+  "id": "morpheus-logistik-seed-2026",
+  "datum": "2026-12-16",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "Morpheus Logistik",
+  "startup_id": "morpheus-logistik",
+  "sitz": "Dortmund",
+  "land": "DE",
+  "thema": "Drohnenlogistik",
+  "betrag": "4,4 Mio. € (zzgl. 6 Mio. € Darlehen)",
+  "betrag_mio_eur": 4.4,
+  "lead": [],
+  "investoren": [
+   "Rottmann Ventures",
+   "HUG Technik und Sicherheit",
+   "Eisen Fendt",
+   "Einkaufsbüro Deutscher Eisenhändler"
+  ],
+  "kurz": "Seed-Runde und landesverbürgtes Darlehen für den Ausbau des Drohnenbetriebs.",
+  "quelle": "https://tech.eu/2026/12/16/morpheus-logistik-takes-flight-with-eur104m-financing-package/",
+  "geprueft": "2026-12-21"
+ },
+ {
+  "id": "skaiy-2026",
+  "datum": "2026-12-16",
+  "art": "Finanzierungsrunde",
+  "runde": "k. A.",
+  "unternehmen": "SKAIY",
+  "startup_id": "skaiy",
+  "sitz": "Southampton",
+  "land": "GB",
+  "thema": "Solarprognosen",
+  "betrag": "2,4 Mio. £",
+  "betrag_mio_eur": null,
+  "lead": [],
+  "investoren": [
+   "Ascension Ventures",
+   "ACF Investors",
+   "Green Angel Ventures",
+   "Granpool Ventures",
+   "Low Carbon Innovation Fund",
+   "One Planet Capital",
+   "Climate VC"
+  ],
+  "kurz": "Kapital für den Einsatz KI-gestützter Solarprognosen.",
+  "quelle": "https://tech.eu/2026/12/16/skaiy-raises-ps24m-to-make-renewable-energy-more-predictable/",
+  "geprueft": "2026-12-21"
+ },
+ {
+  "id": "manugy-seed-2026",
+  "datum": "2026-12-11",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "Manugy",
+  "startup_id": "manugy",
+  "sitz": "Köln",
+  "land": "DE",
+  "thema": "Batteriezellproduktion",
+  "betrag": "2,5 Mio. € (zzgl. 3,5 Mio. € Landesförderung)",
+  "betrag_mio_eur": 2.5,
+  "lead": [
+   "neoteq ventures"
+  ],
+  "investoren": [
+   "neoteq ventures",
+   "NRW.BANK",
+   "KSK-Wagniskapital"
+  ],
+  "kurz": "Seed-Runde für flexible Anlagen zur Batteriezellfertigung.",
+  "quelle": "https://www.nrwbank.de/de/info-und-service/presseinformationen/2026/261211_PI_Manugy.html",
+  "geprueft": "2026-12-21"
+ },
+ {
+  "id": "beebop-a-2026",
+  "datum": "2026-12-10",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Beebop",
+  "startup_id": "beebop",
+  "sitz": "Antwerpen",
+  "land": "BE",
+  "thema": "Flexibilität im Stromnetz",
+  "betrag": "20 Mio. US-$",
+  "betrag_mio_eur": null,
+  "lead": [
+   "Left Lane Capital"
+  ],
+  "investoren": [
+   "Left Lane Capital",
+   "Acclimate Ventures",
+   "Susquehanna Sustainable Investments",
+   "Angular Ventures",
+   "Contrarian Ventures"
+  ],
+  "kurz": "Series A für die Bündelung dezentraler Energieanlagen.",
+  "quelle": "https://tech.eu/2026/12/10/left-lane-capital-leads-beebops-20m-series-a-to-unlock-distributed-energy-flexibility/",
+  "geprueft": "2026-12-21"
+ },
+ {
   "id": "now-vision-preseed-2026",
   "datum": "2026-12-02",
   "art": "Finanzierungsrunde",
@@ -655,7 +778,7 @@
   ],
   "kurz": "KI-Betriebssystem für mittelständische Bau- und Handwerksbetriebe: Projekte, Einkauf, Planung, Abrechnung.",
   "quelle": "https://thesaasnews.com/news/conmeet-raises-6m-seed",
-  "startup_id": null,
+  "startup_id": "conmeet",
   "geprueft": "2026-10-28"
  },
  {

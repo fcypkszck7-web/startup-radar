@@ -3763,6 +3763,42 @@
   }
  },
  {
+  "id": "aithon-robotics",
+  "name": "AITHON Robotics",
+  "sitz": "Dübendorf",
+  "region": "Europa",
+  "land": "CH",
+  "gruendung": "",
+  "loesung": "Flugroboter für Prüfungen und Arbeiten an Brücken und anderen Bauwerken in der Höhe.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "https://aithon-robotics.ch/",
+  "investoren_weitere": [],
+  "quelle": "https://www.venturekick.ch/aithon-robotics",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Bau & Immobilien",
+   "Industrie & Fertigung"
+  ],
+  "herkunft": "",
+  "geo": [
+   47.3972,
+   8.6187
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
   "id": "abnoba",
   "name": "Abnoba",
   "sitz": "Stuttgart",
@@ -3909,6 +3945,101 @@
   "letzte_runde": null
  },
  {
+  "id": "beo",
+  "name": "BEO",
+  "sitz": "München",
+  "region": "Bayern",
+  "land": "DE",
+  "gruendung": "",
+  "loesung": "Plant, finanziert und betreibt Batteriespeicher an Industriestandorten und senkt mit Software und Stromhandel die Stromkosten.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "",
+  "investoren_weitere": [],
+  "quelle": "https://www.vc-magazin.de/blog/2026/12/16/energie-start-up-beo-stemmt-series-a-runde/",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Energie & Solar",
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "herkunft": "",
+  "geo": [
+   48.1374,
+   11.5755
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [
+   "QED Investors",
+   "Cherry Ventures",
+   "Aurum Capital"
+  ],
+  "runden_ids": [
+   "beo-a-2026"
+  ],
+  "letzte_runde": {
+   "datum": "2026-12-16",
+   "runde": "Series A",
+   "betrag": "44 Mio. €"
+  }
+ },
+ {
+  "id": "beebop",
+  "name": "Beebop",
+  "sitz": "Antwerpen",
+  "region": "Europa",
+  "land": "BE",
+  "gruendung": "2023",
+  "loesung": "Plattform, die Batterien, Elektroautos und Solaranlagen zu steuerbarer Leistung für das Stromnetz bündelt.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "https://beebop.ai/",
+  "investoren_weitere": [],
+  "quelle": "https://dealroom.co/news/180591-beebop-raises-20m-to-turn-belgian-homes-into-grid-assets/",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Energie & Solar",
+   "Software, KI & Daten"
+  ],
+  "herkunft": "",
+  "geo": [
+   51.2194,
+   4.4025
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [
+   "Left Lane Capital",
+   "Acclimate Ventures",
+   "Susquehanna Sustainable Investments",
+   "Angular Ventures",
+   "Contrarian Ventures"
+  ],
+  "runden_ids": [
+   "beebop-a-2026"
+  ],
+  "letzte_runde": {
+   "datum": "2026-12-10",
+   "runde": "Series A",
+   "betrag": "20 Mio. US-$"
+  }
+ },
+ {
   "relevanz": 1,
   "aufwand": 3,
   "geprueft": "2026-11-23",
@@ -4028,6 +4159,53 @@
    "datum": "2026-11-03",
    "runde": "nicht angegeben",
    "betrag": "6,4 Mio. €"
+  }
+ },
+ {
+  "id": "conmeet",
+  "name": "Conmeet",
+  "sitz": "Borken",
+  "region": "Deutschland",
+  "land": "DE",
+  "gruendung": "",
+  "loesung": "Software für Betriebe aus Handwerk und Bauwirtschaft.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "",
+  "investoren_weitere": [],
+  "quelle": "https://deutsche-startup-zeitung.de/millionen-fuer-junge-unternehmen-zwoelf-startups-sichern-sich-mehr-als-70-millionen-euro/",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Handwerk",
+   "Bau & Immobilien",
+   "Software, KI & Daten"
+  ],
+  "herkunft": "",
+  "geo": [
+   51.8438,
+   6.8583
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [
+   "Reimann Investors",
+   "Smedvig Ventures",
+   "May Ventures"
+  ],
+  "runden_ids": [
+   "conmeet-2026"
+  ],
+  "letzte_runde": {
+   "datum": "2026-08-05",
+   "runde": "Seed",
+   "betrag": "6 Mio. €"
   }
  },
  {
@@ -4218,6 +4396,77 @@
    "Software, KI & Daten"
   ],
   "herkunft": "abruf:firmen-nachrecherche",
+  "geo": [
+   48.1374,
+   11.5755
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
+  "id": "foldcast",
+  "name": "Foldcast",
+  "sitz": "Lugano",
+  "region": "Europa",
+  "land": "CH",
+  "gruendung": "2024",
+  "loesung": "Recycelbare Papierschalungen für Betonbauteile, die Beton und CO2 einsparen.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "https://www.foldcast.com/",
+  "investoren_weitere": [],
+  "quelle": "https://www.startup.ch/foldcast",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Bau & Immobilien",
+   "Material & Kreislauf"
+  ],
+  "herkunft": "",
+  "geo": [
+   46.0037,
+   8.9511
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
+  "id": "furo",
+  "name": "Furo",
+  "sitz": "München",
+  "region": "Bayern",
+  "land": "DE",
+  "gruendung": "",
+  "loesung": "Lösungen rund um Batteriespeicher und Energie.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "",
+  "investoren_weitere": [],
+  "quelle": "https://deutsche-startup-zeitung.de/millionen-fuer-junge-unternehmen-zwoelf-startups-sichern-sich-mehr-als-70-millionen-euro/",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Energie & Solar"
+  ],
+  "herkunft": "",
   "geo": [
    48.1374,
    11.5755
@@ -4481,6 +4730,43 @@
   "letzte_runde": null
  },
  {
+  "id": "impact-build",
+  "name": "Impact Build",
+  "sitz": "Winterthur",
+  "region": "Europa",
+  "land": "CH",
+  "gruendung": "2025",
+  "loesung": "Robotischer 3D-Druck von Wänden aus Aushubmaterial, ohne Schalung.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "https://impactbuild.ch/",
+  "investoren_weitere": [],
+  "quelle": "https://www.venturekick.ch/impactbuild",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Bau & Immobilien",
+   "Material & Kreislauf",
+   "Industrie & Fertigung"
+  ],
+  "herkunft": "",
+  "geo": [
+   47.4988,
+   8.7237
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
   "relevanz": 1,
   "aufwand": 3,
   "geprueft": "2026-11-23",
@@ -4602,6 +4888,52 @@
   "letzte_runde": null
  },
  {
+  "id": "manugy",
+  "name": "Manugy",
+  "sitz": "Köln",
+  "region": "Deutschland",
+  "land": "DE",
+  "gruendung": "2024",
+  "loesung": "Modulare Produktionsanlagen für Batteriezellen, die sich schnell auf andere Zelltypen umrüsten lassen.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "",
+  "investoren_weitere": [],
+  "quelle": "https://www.nrwbank.de/de/info-und-service/presseinformationen/2026/261211_PI_Manugy.html",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Industrie & Fertigung",
+   "Energie & Solar"
+  ],
+  "herkunft": "",
+  "geo": [
+   50.947,
+   6.983
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [
+   "neoteq ventures",
+   "NRW.BANK",
+   "KSK-Wagniskapital"
+  ],
+  "runden_ids": [
+   "manugy-seed-2026"
+  ],
+  "letzte_runde": {
+   "datum": "2026-12-11",
+   "runde": "Seed",
+   "betrag": "2,5 Mio. € (zzgl. 3,5 Mio. € Landesförderung)"
+  }
+ },
+ {
   "id": "marvel-fusion",
   "name": "Marvel Fusion",
   "sitz": "München",
@@ -4628,6 +4960,125 @@
   "geo": [
    48.1374,
    11.5755
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
+  "id": "metroc",
+  "name": "Metroc",
+  "sitz": "Helsinki",
+  "region": "Europa",
+  "land": "FI",
+  "gruendung": "2019",
+  "loesung": "Marktdatenplattform, die Bauprojekte früh sichtbar macht und mit KI auswertet.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "https://metroc.ai/",
+  "investoren_weitere": [],
+  "quelle": "https://www.eu-startups.com/2023/08/helsinki-based-saas-startup-metroc-secures-e2-million-to-develop-ai-for-construction-industry/",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Bau & Immobilien",
+   "Software, KI & Daten"
+  ],
+  "herkunft": "",
+  "geo": [
+   60.201,
+   24.938
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
+ },
+ {
+  "id": "morpheus-logistik",
+  "name": "Morpheus Logistik",
+  "sitz": "Dortmund",
+  "region": "Deutschland",
+  "land": "DE",
+  "gruendung": "",
+  "loesung": "Betreibt Drohnenflüge für den Warentransport und bietet Flottensoftware, Beratung und Pilotenschulung.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "https://morpheus-logistik.de/",
+  "investoren_weitere": [],
+  "quelle": "https://tech.eu/2026/12/16/morpheus-logistik-takes-flight-with-eur104m-financing-package/",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Logistik & Handel",
+   "Software, KI & Daten"
+  ],
+  "herkunft": "",
+  "geo": [
+   51.5136,
+   7.4653
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [
+   "Rottmann Ventures",
+   "HUG Technik und Sicherheit",
+   "Eisen Fendt",
+   "Einkaufsbüro Deutscher Eisenhändler"
+  ],
+  "runden_ids": [
+   "morpheus-logistik-seed-2026"
+  ],
+  "letzte_runde": {
+   "datum": "2026-12-16",
+   "runde": "Seed",
+   "betrag": "4,4 Mio. € (zzgl. 6 Mio. € Darlehen)"
+  }
+ },
+ {
+  "id": "myceen",
+  "name": "Myceen",
+  "sitz": "Tallinn",
+  "region": "Europa",
+  "land": "EE",
+  "gruendung": "2021",
+  "loesung": "Dämm- und Akustikprodukte aus Pilzmyzel und industriellen Reststoffen.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "https://myceen.com/",
+  "investoren_weitere": [],
+  "quelle": "https://researchinestonia.eu/2024/11/27/myceen_sustainable_materials/",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Material & Kreislauf",
+   "Bau & Immobilien"
+  ],
+  "herkunft": "",
+  "geo": [
+   59.437,
+   24.7536
   ],
   "prioritaet": "C",
   "quickwin": false,
@@ -4984,6 +5435,56 @@
   "letzte_runde": null
  },
  {
+  "id": "skaiy",
+  "name": "SKAIY",
+  "sitz": "Southampton",
+  "region": "Europa",
+  "land": "GB",
+  "gruendung": "2025",
+  "loesung": "Kurzfristprognosen für die Solarstromerzeugung mit eigener Sensorik und KI direkt an der Anlage.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "https://www.skaiy.ai/",
+  "investoren_weitere": [],
+  "quelle": "https://businesscloud.co.uk/news/skaiy-raises-2-4m-to-forecast-solar-swings-with-ai/",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Energie & Solar",
+   "Software, KI & Daten"
+  ],
+  "herkunft": "",
+  "geo": [
+   50.9097,
+   -1.4044
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [
+   "Ascension Ventures",
+   "ACF Investors",
+   "Green Angel Ventures",
+   "Granpool Ventures",
+   "Low Carbon Innovation Fund",
+   "One Planet Capital",
+   "Climate VC"
+  ],
+  "runden_ids": [
+   "skaiy-2026"
+  ],
+  "letzte_runde": {
+   "datum": "2026-12-16",
+   "runde": "k. A.",
+   "betrag": "2,4 Mio. £"
+  }
+ },
+ {
   "id": "simscale",
   "name": "SimScale",
   "sitz": "München",
@@ -5097,6 +5598,42 @@
    "runde": "Pre-Seed",
    "betrag": "6,6 Mio. €"
   }
+ },
+ {
+  "id": "syte",
+  "name": "Syte",
+  "sitz": "Münster",
+  "region": "Deutschland",
+  "land": "DE",
+  "gruendung": "",
+  "loesung": "Software für die Immobilienwirtschaft.",
+  "suchfeld": "",
+  "mehrwert": "",
+  "reifegrad": "",
+  "finanzierung": "",
+  "anbindung": "",
+  "kooperation": "",
+  "relevanz": 1,
+  "aufwand": 3,
+  "website": "",
+  "investoren_weitere": [],
+  "quelle": "https://deutsche-startup-zeitung.de/millionen-fuer-junge-unternehmen-zwoelf-startups-sichern-sich-mehr-als-70-millionen-euro/",
+  "geprueft": "2026-12-21",
+  "branchen": [
+   "Bau & Immobilien",
+   "Software, KI & Daten"
+  ],
+  "herkunft": "",
+  "geo": [
+   51.9607,
+   7.6261
+  ],
+  "prioritaet": "C",
+  "quickwin": false,
+  "fokus": false,
+  "investoren_alle": [],
+  "runden_ids": [],
+  "letzte_runde": null
  },
  {
   "id": "timber-carbon",
