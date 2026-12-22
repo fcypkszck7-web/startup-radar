@@ -1,53 +1,5 @@
 [
  {
-  "titel": "Der Weihnachtsapfel",
-  "start": "2026-12-20",
-  "ende": "2026-12-20",
-  "ort": "Treffpunkt: Stadtamhof, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/621640",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-20|regensburg.de/veranstaltungen/detail/621640",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Kunstausstellung 'Touché'",
-  "start": "2026-12-20",
-  "ende": "2026-12-20",
-  "ort": "Thon-Dittmer-Palais, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/570686",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-20|regensburg.de/veranstaltungen/detail/570686",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Lucrezia-Markt 2026",
   "start": "2026-12-23",
   "ende": "2026-12-23",
@@ -68,6 +20,33 @@
    "regensburg-wirtschaft"
   ],
   "zuerst_gesehen": "2026-12-07",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Build Your AI Startup in 2027: Ask Founder Institute Anything",
+  "start": "2026-12-29",
+  "ende": "2026-12-29",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://dev.events/conferences/build-your-ai-startup-in-2027-ask-founder-institute-anything-317907367",
+  "veranstalter": "",
+  "kurz": "Startup meetup Online",
+  "methode": "json-ld",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation",
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2026-12-29|dev.events/conferences/build-your-ai-startup-in-2027-ask-founder-institute-anything-317907367",
+  "quellen": [
+   "dev-events-de",
+   "dev-events-at"
+  ],
+  "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -144,26 +123,75 @@
   "entscheidung": ""
  },
  {
-  "titel": "Island in Bewegung: Wie Vulkane und ein resilienter Geist eine weltweit erfolgreiche Tourismusdestination formen",
-  "start": "2027-01-11",
-  "ende": "2027-01-11",
-  "ort": "Innstraße 31, Audimax (AM), HS 9",
+  "titel": "Masterpieces - immersive Licht- und Videoshow",
+  "start": "2027-01-10",
+  "ende": "2027-01-10",
+  "ort": "llwirkergasse 4, Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/island-in-bewegung-wie-vulkane-und-ein-resilienter-geist-eine-weltweit-erfolgreiche-tourismusdestination-formen",
+  "url": "https://www.regensburg.de/veranstaltungen/detail/616267",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "uni-passau",
-  "quelle_name": "Universität Passau – Veranstaltungen",
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-11|uni-passau.de/veranstaltungskalender/detail/event/island-in-bewegung-wie-vulkane-und-ein-resilienter-geist-eine-weltweit-erfolgreiche-tourismusdestination-formen",
+  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616267",
   "quellen": [
-   "uni-passau"
+   "regensburg-wirtschaft"
   ],
-  "zuerst_gesehen": "2026-12-21",
+  "zuerst_gesehen": "2026-11-24",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Pixel Zoo Ocean - eine immersive Reise durch den Ozean",
+  "start": "2027-01-10",
+  "ende": "2027-01-10",
+  "ort": "llwirkergasse 4, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/616265",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616265",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "COSMET'AGORA",
+  "start": "2027-01-12",
+  "ende": "2027-01-13",
+  "ort": "Espace Champerret, Paris",
+  "land": "FR",
+  "online": false,
+  "url": "https://www.viparis.com/en/news-events/events/cosmet-agora-7",
+  "veranstalter": "",
+  "kurz": "Organized by the French Society of Cosmetology, Cosmet’Agora has in 19 years become an essential event in terms of cosmetic formulation. It offers its visit...",
+  "methode": "json-ld",
+  "quelle_id": "messe-viparis",
+  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-12|viparis.com/en/news-events/events/cosmet-agora-7",
+  "quellen": [
+   "messe-viparis"
+  ],
+  "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -178,16 +206,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-12|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbqb",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
@@ -219,6 +247,126 @@
   "entscheidung": ""
  },
  {
+  "titel": "Veranstaltung: Autobiografischer Vortrag zum Thema \"Autismus-Spektrum\"",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "H6 & via Zoom",
+  "land": "",
+  "online": true,
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_autobiografischer-vortrag-zum-thema-autismus-spektrum",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-regensburg",
+  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-13|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_autobiografischer-vortrag-zum-thema-autismus-spektrum",
+  "quellen": [
+   "uni-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Veranstaltung: Verfassungsdebatten: Antike Ursprünge, historische Wirkung, aktuelle Relevanz",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "H22",
+  "land": "",
+  "online": false,
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-7-1",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-regensburg",
+  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-13|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-7-1",
+  "quellen": [
+   "uni-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-18",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Networking Café+Croissant",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "FONGIT HQ, Route de la Galaise 34, 6th floor, 1228 Plan-les-Ouates",
+  "land": "",
+  "online": false,
+  "url": "https://www.startupticker.ch/en/events/networking-cafe-croissant",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-14|startupticker.ch/en/events/networking-cafe-croissant",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Online-Infoveranstaltung Master Wirtschaftsinformatik",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/online-infoveranstaltung-master-wirtschaftsinformatik",
+  "veranstalter": "",
+  "kurz": "Online-Infoveranstaltung Master Wirtschaftsinformatik (Fr. 15. Januar 2027 von 12:00 - 12:30 Uhr via Zoom)\r\nIn unserem nach dem 4-Säulen-Modell der Gesellschaft für Informatik neu akkreditierten Masterstudiengang \"Wirtsc",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-15|haw-landshut.de/veranstaltungen/termin/online-infoveranstaltung-master-wirtschaftsinformatik",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Veranstaltung: Finissage mit Lesungen der Young Writers",
+  "start": "2027-01-17",
+  "ende": "2027-01-17",
+  "ort": "Kunsthalle im Audimax",
+  "land": "",
+  "online": false,
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_finissage-mit-lesungen-der-young-writers",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-regensburg",
+  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-17|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_finissage-mit-lesungen-der-young-writers",
+  "quellen": [
+   "uni-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
   "start": "2027-01-19",
   "ende": "2027-01-19",
@@ -229,18 +377,44 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-19|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbzb",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Lessons Learned from Coaching 250+ Life Sciences Startups",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "Campus Biotech, Ch. des Mines 9, 1202 Genève",
+  "land": "",
+  "online": false,
+  "url": "https://www.startupticker.ch/en/events/lessons-learned-from-coaching-250-life-sciences-startups",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-19|startupticker.ch/en/events/lessons-learned-from-coaching-250-life-sciences-startups",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -270,6 +444,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Ausstellung \"gefährdet leben. Queere Menschen 1933-1945\"",
+  "start": "2027-01-24",
+  "ende": "2027-01-24",
+  "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622569",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622569",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Ringvorlesung “Entrepreneurship” – AI in Action – Partnerships for Innovation & Gründungserfahrungen",
   "start": "2027-01-27",
   "ende": "2027-01-27",
@@ -292,6 +490,134 @@
    "startup-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-18",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Connect & Convince: Essential Communication Tools for the Startup Professional",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "FONGIT HQ, Route de la Galaise 34, 6th floor, 1228 Plan-les-Ouates",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/connect-convince-essential-communication-tools-for-the-startup-professional",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-28|startupticker.ch/en/events/connect-convince-essential-communication-tools-for-the-startup-professional",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "CO₂-Transportinfrastrukturbedarf in Bayern: Einblicke in die Planungen für Deutschland und Bayern",
+  "start": "2027-02-04",
+  "ende": "2027-02-04",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastrukturbedarf-in-bayern-teil2/",
+  "veranstalter": "",
+  "kurz": "O₂-Abscheidung kann bei schwer oder nicht vermeidbaren Emissionen sowie an biogenen oder atmosphärischen Quellen einen wichtigen Beitrag zum Klimaschutz leisten. Damit abgeschiedenes CO₂ genutzt oder dauerhaft gespeicher",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bayern-innovativ",
+  "quelle_name": "Bayern Innovativ – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Material & Kreislauf",
+   "Energie & Solar",
+   "Bau & Immobilien"
+  ],
+  "schluessel": "2027-02-04|bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastrukturbedarf-in-bayern-teil2",
+  "quellen": [
+   "bayern-innovativ"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "IdeenPitch Mittelfranken - IHK Nürnberg und ANDERS GRÜNDEN",
+  "start": "2027-02-10",
+  "ende": "2027-02-10",
+  "ort": "Marktvorstehersaal, Nürnberg",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-7a4f64f371c74c3a8cdd35f5ad37b1d4?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-10|baystartup.de/termine/detailview/event-7a4f64f371c74c3a8cdd35f5ad37b1d4",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Das 1x1 der EU-Förderungen",
+  "start": "2027-02-11",
+  "ende": "2027-02-11",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.biz-up.at/veranstaltung/das-1x1-der-eu-foerderungen-11-02-2027",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-11|biz-up.at/veranstaltung/das-1x1-der-eu-foerderungen-11-02-2027",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Créer son entreprise",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/creer-son-entreprise-%28114%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/creer-son-entreprise-%28114%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -340,30 +666,6 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-11-28",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Das 1x1 der Schutzrechte",
-  "start": "2027-02-25",
-  "ende": "2027-02-25",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.biz-up.at/veranstaltung/das-1x1-der-schutzrechte-25-02-2027",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "business-upper-austria",
-  "quelle_name": "Business Upper Austria – Veranstaltungen",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-02-25|biz-up.at/veranstaltung/das-1x1-der-schutzrechte-25-02-2027",
-  "quellen": [
-   "business-upper-austria"
-  ],
-  "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
   "entscheidung": ""
  },

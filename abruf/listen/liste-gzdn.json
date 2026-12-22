@@ -2,7 +2,7 @@
  "quelle": "liste-gzdn",
  "name": "GZDN – Start-ups",
  "url": "https://gzdn.de/startups/",
- "abgerufen": "2026-12-21",
+ "abgerufen": "2026-12-22",
  "koepfe": [
   "Die digitalen Vorreiter von morgen hier in Niederbayern",
   "Blockchain Academy",
@@ -14,6 +14,7 @@
   "CS Management & IT-Beratung GmbH",
   "Andreas Dadlhuber - Steuerkanzlei",
   "Danjanovic Andelija & Gruber Sofie",
+  "dufteon",
   "EasyFunding",
   "FÜNFPLUSZWEI Consulting",
   "FIS - Financial Intelligence Software",
@@ -30,7 +31,6 @@
   "Klugidu",
   "KulturCart",
   "KriyaFX GmbH",
-  "Lesson Organizer",
   "Linked Engineering",
   "Lions Share GmbH",
   "malmachen GbR",
@@ -46,6 +46,7 @@
   "pyCANdo",
   "Quimedo GmbH i. G.",
   "Revery UG",
+  "sixcorners GmbH",
   "Synapze",
   "synsugar",
   "TechNurse",
@@ -106,6 +107,11 @@
   {
    "text": "Danjanovic Andelija & Gruber SofieSteckbrief",
    "url": "https://www.gzdn.de/founder/danjanovic-andelija-gruber-sofie/",
+   "extern": false
+  },
+  {
+   "text": "dufteonWir machen Gerüche messbar.Steckbrief",
+   "url": "https://www.gzdn.de/founder/dufteon/",
    "extern": false
   },
   {
@@ -186,11 +192,6 @@
   {
    "text": "KriyaFX GmbHEmpowering retail traders with tools, methods, and education to master futures and options.Steckbrief",
    "url": "https://www.gzdn.de/founder/kriya-luis-caballero/",
-   "extern": false
-  },
-  {
-   "text": "Lesson OrganizerPlane deinen Unterricht smarter, kooperativer und kreativer! Steckbrief",
-   "url": "https://www.gzdn.de/founder/lesson-organizer/",
    "extern": false
   },
   {
@@ -276,6 +277,11 @@
   {
    "text": "Revery UGSteckbrief",
    "url": "https://www.gzdn.de/founder/revery-ug/",
+   "extern": false
+  },
+  {
+   "text": "sixcorners GmbHÜber sechs Ecken kennt jeder die ganze Welt. Kennen Sie uns? Steckbrief",
+   "url": "https://www.gzdn.de/founder/lesson-organizer/",
    "extern": false
   },
   {

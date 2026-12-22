@@ -2,13 +2,16 @@
  "quelle": "liste-contech-report",
  "name": "starting-up.de – ConTech-Start-up-Report 2026",
  "url": "https://www.starting-up.de/geschaeftsideen/trends/contech-start-up-report-2026.html",
- "abgerufen": "2026-12-21",
+ "abgerufen": "2026-12-22",
  "koepfe": [
   "Highlights des Jahres",
   "Zum Newsletter per QR-Code",
   "Frage des Monats",
   "22.06.2026",
-  "Jack Ma: Der Mann hinter Alibaba"
+  "Jack Ma: Der Mann hinter Alibaba",
+  "Drei klassische Fehler begünstigen den Wildwuchs",
+  "To-Dos für Gründer*innen: So gelingt der strukturierte Rollout",
+  "Fazit"
  ],
  "links": [
   {
@@ -267,33 +270,18 @@
    "extern": false
   },
   {
-   "text": "professionelle Universalreiniger",
-   "url": "https://www.sandoro.de/products/winterhalter-f-8500-universalreiniger",
-   "extern": true
-  },
-  {
-   "text": "HACCP-Konzept",
-   "url": "https://www.bvl.bund.de/DE/Arbeitsbereiche/01_Lebensmittel/01_Aufgaben/09_BELA/BELA_node.html",
-   "extern": true
-  },
-  {
-   "text": "Starttipps Gastronomie von StartingUp",
-   "url": "https://www.starting-up.de/gruenden/checklisten/starttipps-gastronomie.html",
-   "extern": false
-  },
-  {
-   "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/ideen/gastronomie-und-tourismus/unsichtbar-aber-entscheidend-warum-hygiene-in-der-gastronomie-ueber-vertrauen-entscheidet.html",
-   "extern": false
-  },
-  {
-   "text": "HARTLICH Steuerberatung",
-   "url": "https://www.hartlich-steuerberatung.de/index.html",
+   "text": "Impacc",
+   "url": "https://impacc.org/de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/ideen/unternehmer-typen/fabian-hartlich-vom-start-up-zur-kanzlei-der-zukunft.html",
+   "url": "https://www.starting-up.de/ideen/unternehmer-typen/interview-wenn-der-purpose-toxisch-wird.html",
+   "extern": false
+  },
+  {
+   "text": "Weiterlesen",
+   "url": "https://www.starting-up.de/geschaeftsideen/trends/richtigstellung.html",
    "extern": false
   },
   {
@@ -302,18 +290,43 @@
    "extern": false
   },
   {
-   "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/travis-kalanick-und-die-uber-story.html",
-   "extern": false
-  },
-  {
-   "text": "Spark e-Fuels",
-   "url": "https://www.sparkefuels.com/",
+   "text": "digitalen",
+   "url": "https://www.leovegas.de/de-de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/spark-e-fuels-vom-labor-pitch-zum-e-kerosin-hoffnungstraeger.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/daniel-ek-und-die-spotify-story.html",
+   "extern": false
+  },
+  {
+   "text": "BobDaHacker",
+   "url": "https://bobdahacker.com/blog/tldv-hack",
+   "extern": true
+  },
+  {
+   "text": "Neurawork",
+   "url": "https://www.google.com/search?q=https://neurawork.de/",
+   "extern": true
+  },
+  {
+   "text": "Gartner",
+   "url": "https://www.gartner.com/en/information-technology",
+   "extern": true
+  },
+  {
+   "text": "IBM Cost of a Data Breach Report",
+   "url": "https://www.ibm.com/reports/data-breach",
+   "extern": true
+  },
+  {
+   "text": "EU AI Act",
+   "url": "https://artificialintelligenceact.eu/de/das-gesetz/",
+   "extern": true
+  },
+  {
+   "text": "Weiterlesen",
+   "url": "https://www.starting-up.de/geschaeftsideen/ki/shadow-ki-alarmstufe-rot-fuer-start-ups.html",
    "extern": false
   },
   {
@@ -322,108 +335,68 @@
    "extern": false
   },
   {
-   "text": "Order Right",
-   "url": "https://orderright.de/",
+   "text": "Karevo",
+   "url": "https://www.karevo.de/de",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wie-order-right-mit-ki-das-gastro-sterben-bekaempft.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/karevo-der-125000-euro-befreiungsschlag-von-der-knochenarbeit.html",
    "extern": false
   },
   {
-   "text": "Tanso",
-   "url": "https://www.tanso.de/",
-   "extern": true
-  },
-  {
-   "text": "Atlas Metrics",
-   "url": "https://www.atlasmetrics.io/",
-   "extern": true
-  },
-  {
-   "text": "Kertos",
-   "url": "https://kertos.io/",
-   "extern": true
-  },
-  {
-   "text": "Kodex AI",
-   "url": "https://www.kodex-ai.com/",
-   "extern": true
-  },
-  {
-   "text": "Sunhat",
-   "url": "https://www.getsunhat.com/de",
-   "extern": true
-  },
-  {
-   "text": "Fides-Technology",
-   "url": "https://fides.technology/de",
-   "extern": true
-  },
-  {
-   "text": "Briink",
-   "url": "https://www.briink.com/",
-   "extern": true
-  },
-  {
-   "text": "ContractHero",
-   "url": "https://www.contracthero.com/",
+   "text": "Biodiversity Credits",
+   "url": "https://initiatives.weforum.org/financing-for-nature/biodiversitycreditsinitiative",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/trends/regtech-start-up-report-2026.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/trends/naturetech-start-ups-und-die-messbarkeits-illusion.html",
    "extern": false
   },
   {
-   "text": "Sheap",
-   "url": "https://www.sheap.app/",
+   "text": "LYBS",
+   "url": "https://lybs.eu/",
+   "extern": true
+  },
+  {
+   "text": "Sonica",
+   "url": "https://www.sonica.studio/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/sheap-wie-roman-wolf-15-den-prospekt-dschungel-digitalisiert.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/sonica-ki-sound-ohne-abmahnrisiko.html",
    "extern": false
   },
   {
-   "text": "Nomado24",
-   "url": "https://www.nomado24.de/de",
+   "text": "MeNotPause",
+   "url": "https://www.menotpause.com/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/nomado24-ki-gegen-fake-remote.html",
+   "url": "https://www.starting-up.de/ideen/unternehmer-typen/dr-saskia-appelhoff-reichweite-ist-nicht-wachstum.html",
    "extern": false
   },
   {
-   "text": "QOODA",
-   "url": "https://www.qooda.io/",
-   "extern": true
-  },
-  {
-   "text": "BayStartUP-Wettbewerb",
-   "url": "https://www.baystartup.de/businessplan-wettbewerbe",
+   "text": "exist women",
+   "url": "https://exist.de/programm/women/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/qooda-satelliten-blackout-als-geschaeftsmodell.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/drik-17-smartes-gadget-skalierbares-business.html",
    "extern": false
   },
   {
-   "text": "ScanlyAI",
-   "url": "https://www.scanlyai.de/login",
-   "extern": true
-  },
-  {
-   "text": "SFP-IT",
-   "url": "https://www.sfp-it.de/",
+   "text": "Pfandpirat",
+   "url": "https://pfandpirat.com/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/scanlyai-produkt-listings-neu-gedacht.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/pfandpirat-bootstrapping-auf-der-strasse.html",
    "extern": false
   },
   {
