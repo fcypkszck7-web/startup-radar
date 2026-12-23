@@ -1,5 +1,29 @@
 [
  {
+  "titel": "Het Amsterdamse Winterparadijs",
+  "start": "2026-12-22",
+  "ende": "2026-12-22",
+  "ort": "ensdag 16 december 2026 - gesloten",
+  "land": "",
+  "online": false,
+  "url": "https://www.rai.nl/agenda/amsterdamse-winterparadijs-2026",
+  "veranstalter": "",
+  "kurz": "Het Amsterdamse Winterparadijs keert terug naar de RAI Amsterdam. Van 17 dec t/m 2 jan beleef je het grootste winterevenement van Nederland: 55.000 m² vol winterse activiteiten, attracties, shows en ijspret voor jong en ",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "messe-rai",
+  "quelle_name": "RAI Amsterdam – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-22|rai.nl/agenda/amsterdamse-winterparadijs-2026",
+  "quellen": [
+   "messe-rai"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Lucrezia-Markt 2026",
   "start": "2026-12-23",
   "ende": "2026-12-23",
@@ -34,17 +58,17 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation",
    "Software, KI & Daten"
   ],
   "schluessel": "2026-12-29|dev.events/conferences/build-your-ai-startup-in-2027-ask-founder-institute-anything-317907367",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
@@ -206,16 +230,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-12|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbqb",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
@@ -367,6 +391,29 @@
   "entscheidung": ""
  },
  {
+  "titel": "FAQs zu Aufenthalt und Arbeitserlaubnis",
+  "start": "2027-01-18",
+  "ende": "2027-01-18",
+  "ort": "Welcome Center Stuttgart, Stuttgart",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/faqs-zu-aufenthalt-und-arbeitserlaubnis/",
+  "veranstalter": "",
+  "kurz": "Sprechstunde im Welcome Center Stuttgart und online (auf Englisch)",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-18|wrs.region-stuttgart.de/termine/faqs-zu-aufenthalt-und-arbeitserlaubnis",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
   "start": "2027-01-19",
   "ende": "2027-01-19",
@@ -377,16 +424,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-19|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbzb",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
@@ -520,13 +567,63 @@
   "entscheidung": ""
  },
  {
-  "titel": "CO₂-Transportinfrastrukturbedarf in Bayern: Einblicke in die Planungen für Deutschland und Bayern",
+  "titel": "Nice Product, aber wer solls kaufen? Sales-Session mit Robert Schlesiger",
+  "start": "2027-01-29",
+  "ende": "2027-01-29",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://startupverband.de/events/niceproduct,aberwersollskaufensalessessionmitrobertschlesiger-29-01-2027",
+  "veranstalter": "",
+  "kurz": "Erfahren Sie mehr über Nice Product, aber wer solls kaufen? Sales-Session mit Robert Schlesiger",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupverband",
+  "quelle_name": "Startup-Verband – Events",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-29|startupverband.de/events/niceproduct,aberwersollskaufensalessessionmitrobertschlesiger-29-01-2027",
+  "quellen": [
+   "startupverband"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Online-Infoabend zum berufsbegleitenden Hochschulzertifikat Innovations-Coaching",
+  "start": "2027-02-02",
+  "ende": "2027-02-02",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-innovations-coaching",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "oth-regensburg",
+  "quelle_name": "OTH Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-02|oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-innovations-coaching",
+  "quellen": [
+   "oth-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "CO₂-Transportinfrastruktur in Bayern: Einblicke in die Planungen für Deutschland und Bayern",
   "start": "2027-02-04",
   "ende": "2027-02-04",
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastrukturbedarf-in-bayern-teil2/",
+  "url": "https://www.bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastruktur-in-bayern-einblicke-in-die-planungen-fuer-deutschland-und-bayern/",
   "veranstalter": "",
   "kurz": "O₂-Abscheidung kann bei schwer oder nicht vermeidbaren Emissionen sowie an biogenen oder atmosphärischen Quellen einen wichtigen Beitrag zum Klimaschutz leisten. Damit abgeschiedenes CO₂ genutzt oder dauerhaft gespeicher",
   "methode": "detailseite-text",
@@ -539,11 +636,37 @@
    "Energie & Solar",
    "Bau & Immobilien"
   ],
-  "schluessel": "2027-02-04|bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastrukturbedarf-in-bayern-teil2",
+  "schluessel": "2027-02-04|bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastruktur-in-bayern-einblicke-in-die-planungen-fuer-deutschland-und-bayern",
   "quellen": [
    "bayern-innovativ"
   ],
-  "zuerst_gesehen": "2026-12-22",
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Founders Circle \"Next-Gen Industrial Tech\"",
+  "start": "2027-02-04",
+  "ende": "2027-02-04",
+  "ort": "Experience Center || Friedenstraße 22b, 81671 Munich (Werksviertel)",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-04|baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -622,6 +745,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "IP Workshop: Searching with The Lens",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "Remote",
+  "land": "",
+  "online": false,
+  "url": "https://www.startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2811%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2811%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Zukunftsworkshop Glas: Gemeinsam die Zukunft der Glasbranche bis 2047 gestalten",
   "start": "2027-02-15",
   "ende": "2027-02-15",
@@ -666,6 +813,81 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-11-28",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Founders Circle \"Tissue Restoration\" (MedTech)",
+  "start": "2027-03-01",
+  "ende": "2027-03-01",
+  "ort": "BayStartUP Eventspace, Agnes-Pockels-Bogen 1, 80992 München-Moosach",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-a31355bae1a2438da08a8dfbde059f60?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-03-01|baystartup.de/termine/detailview/event-a31355bae1a2438da08a8dfbde059f60",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Trade Secrets safe: Verträge, die dein Know-how schützen",
+  "start": "2027-03-05",
+  "ende": "2027-03-05",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://startupverband.de/events/tradesecretssafevertraege,diedeinknowhowschuetzen-09-09-2026",
+  "veranstalter": "",
+  "kurz": "Erfahren Sie mehr über Trade Secrets safe: Verträge, die dein Know-how schützen",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupverband",
+  "quelle_name": "Startup-Verband – Events",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-05|startupverband.de/events/tradesecretssafevertraege,diedeinknowhowschuetzen-09-09-2026",
+  "quellen": [
+   "startupverband"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "From Idea to Impact: Explore Emerging Ventures",
+  "start": "2027-03-11",
+  "ende": "2027-03-11",
+  "ort": "men Start-up",
+  "land": "",
+  "online": false,
+  "url": "https://www.unternehmertum.de/events/from-idea-to-impact-explore-emerging-ventures/",
+  "veranstalter": "UnternehmerTUM",
+  "kurz": "At this project showcase, the teams of the Executive MBA in Innovation & Business Creation will present their startup projects live! Join us to experience…",
+  "methode": "json-ld",
+  "quelle_id": "unternehmertum",
+  "quelle_name": "UnternehmerTUM – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-03-11|unternehmertum.de/events/from-idea-to-impact-explore-emerging-ventures",
+  "quellen": [
+   "unternehmertum"
+  ],
+  "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -794,6 +1016,52 @@
    "messe-augsburg"
   ],
   "zuerst_gesehen": "2026-12-21",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "PadelXpo - Day 1",
+  "start": "2027-06-05",
+  "ende": "2027-06-05",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/padelxpo-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-05|thenec.co.uk/events/padelxpo-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "PadelXpo - Day 2",
+  "start": "2027-06-06",
+  "ende": "2027-06-06",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/padelxpo-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-06|thenec.co.uk/events/padelxpo-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
   "entscheidung": ""
  }

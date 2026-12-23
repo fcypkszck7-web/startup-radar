@@ -1,103 +1,27 @@
 [
  {
-  "titel": "Webinare und Online Veranstaltungen Österreich",
-  "start": "2026-12-21",
-  "ende": "2026-12-21",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.wko.at/oe/veranstaltungen/online",
-  "veranstalter": "wko.at",
-  "kurz": "Aktuelle Online-Seminare, digitale Vorträge und Infoveranstaltungen für Unternehmer:innen, Gründer:innen und Betriebe - Event Übersicht Österreich",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "wko-veranstaltungen",
-  "quelle_name": "WKO – Veranstaltungen",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [
-   "Software, KI & Daten",
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-21|wko.at/oe/veranstaltungen/online",
-  "quellen": [
-   "wko-veranstaltungen"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Übersichtsseite, kein einzelner Termin"
- },
- {
-  "titel": "Winter Funland - Day 17",
-  "start": "2026-12-21",
-  "ende": "2026-12-21",
-  "ort": "The NEC",
+  "titel": "Het Amsterdamse Winterparadijs",
+  "start": "2026-12-22",
+  "ende": "2026-12-22",
+  "ort": "ensdag 16 december 2026 - gesloten",
   "land": "",
   "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
+  "url": "https://www.rai.nl/agenda/amsterdamse-winterparadijs-2026",
   "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-21|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
-  "start": "2026-12-22",
-  "ende": "2026-12-22",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-317675656",
-  "veranstalter": "",
-  "kurz": "Startup meetup Online",
-  "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-22|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-317675656",
-  "quellen": [
-   "dev-events-de",
-   "dev-events-at"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
- },
- {
-  "titel": "IP Workshop: Patenting in Life Science",
-  "start": "2026-12-22",
-  "ende": "2026-12-22",
-  "ort": "Remote",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/index.php/en/events/ip-workshop-patenting-in-life-science-%2816%29",
-  "veranstalter": "",
-  "kurz": "",
+  "kurz": "Het Amsterdamse Winterparadijs keert terug naar de RAI Amsterdam. Van 17 dec t/m 2 jan beleef je het grootste winterevenement van Nederland: 55.000 m² vol winterse activiteiten, attracties, shows en ijspret voor jong en ",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
+  "quelle_id": "messe-rai",
+  "quelle_name": "RAI Amsterdam – Agenda",
+  "region_hinweis": "Europa",
   "branchen_vorschlag": [],
-  "schluessel": "2026-12-22|startupticker.ch/index.php/en/events/ip-workshop-patenting-in-life-science-%2816%29",
+  "schluessel": "2026-12-22|rai.nl/agenda/amsterdamse-winterparadijs-2026",
   "quellen": [
-   "startupticker"
+   "messe-rai"
   ],
-  "zuerst_gesehen": "2026-12-16",
+  "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
+  "entscheidung": ""
  },
  {
   "titel": "PREMIERE VISION PARIS",
@@ -147,30 +71,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "IP Workshop: Searching with The Lens",
-  "start": "2026-12-23",
-  "ende": "2026-12-23",
-  "ort": "Remote",
-  "land": "",
-  "online": false,
-  "url": "https://www.startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2811%29",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-23|startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2811%29",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
   "titel": "Lucrezia-Markt 2026",
@@ -230,17 +130,17 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Software, KI & Daten",
    "Gründung & Innovation"
   ],
   "schluessel": "2026-12-24|dev.events/conferences/ai-professional-certification-summit-317704066",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
@@ -491,17 +391,17 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation",
    "Software, KI & Daten"
   ],
   "schluessel": "2026-12-29|dev.events/conferences/build-your-ai-startup-in-2027-ask-founder-institute-anything-317907367",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
@@ -518,16 +418,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2026-12-29|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvyjcqbmc",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
@@ -590,17 +490,17 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Software, KI & Daten",
    "Gründung & Innovation"
   ],
   "schluessel": "2026-12-31|dev.events/conferences/ai-unleashed-summit-whgxztyjcqbpc",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
@@ -855,16 +755,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-05|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbhb",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
@@ -929,16 +829,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-06|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-316768905",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-16",
   "erfasst_als": null,
@@ -1053,16 +953,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-08|dev.events/conferences/find-a-cofounder-help-or-join-a-tech-startup-317827917",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
@@ -1829,16 +1729,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-12|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbqb",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
@@ -2100,31 +2000,6 @@
   "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
   "start": "2027-01-12",
   "ende": "2027-01-12",
-  "ort": "AI xpress",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2/",
-  "veranstalter": "",
-  "kurz": "Präsenz-Workshop für Startups",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-12|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
   "ort": "AI xpress, 71032 Böblingen",
   "land": "",
   "online": false,
@@ -2147,6 +2022,31 @@
   "zuerst_gesehen": "2026-12-05",
   "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
   "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027"
+ },
+ {
+  "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "AI xpress",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2/",
+  "veranstalter": "",
+  "kurz": "Präsenz-Workshop für Startups",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-12|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
+  "entscheidung": ""
  },
  {
   "titel": "Selbstführung first: Dein wichtigster Mitarbeiter bist Du selbst",
@@ -2522,31 +2422,6 @@
   "ort": "IHK Stuttgart, Stuttgart",
   "land": "",
   "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
-  "veranstalter": "",
-  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-13|wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027",
-  "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027"
- },
- {
-  "titel": "Cybersecurity Region Stuttgart Meetup bei der IHK Stuttgart",
-  "start": "2027-01-13",
-  "ende": "2027-01-13",
-  "ort": "IHK Stuttgart, Stuttgart",
-  "land": "",
-  "online": false,
   "url": "https://it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
   "veranstalter": "IT Region Stuttgart",
   "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
@@ -2565,6 +2440,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
+ },
+ {
+  "titel": "Cybersecurity Region Stuttgart Meetup bei der IHK Stuttgart",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "IHK Stuttgart, Stuttgart",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
+  "veranstalter": "",
+  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-13|wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027",
+  "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027"
  },
  {
   "titel": "Digitale Medien – Fluch oder Segen? Haltung finden statt Verbote erteilen!",
@@ -2676,16 +2576,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-13|dev.events/conferences/sibb-incubator-2027-info-session-and-ama-on-the-berlin-startup-stipendium-event-317845951",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "hardware-luzern-2027",
@@ -3923,6 +3823,29 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "FAQs zu Aufenthalt und Arbeitserlaubnis",
+  "start": "2027-01-18",
+  "ende": "2027-01-18",
+  "ort": "Welcome Center Stuttgart, Stuttgart",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/faqs-zu-aufenthalt-und-arbeitserlaubnis/",
+  "veranstalter": "",
+  "kurz": "Sprechstunde im Welcome Center Stuttgart und online (auf Englisch)",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-18|wrs.region-stuttgart.de/termine/faqs-zu-aufenthalt-und-arbeitserlaubnis",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Global Innovation Week 2027 Zurich",
   "start": "2027-01-18",
   "ende": "2027-01-18",
@@ -4023,7 +3946,7 @@
   "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
  },
  {
-  "titel": "#154 AustrianStartups Stammtisch - Regulated, Not Stuck - Save the Date",
+  "titel": "#154 AustrianStartups Community Night - Regulated, Not Stuck - Save the Date",
   "start": "2027-01-19",
   "ende": "2027-01-19",
   "ort": "Stella-Klein-Löw-Weg 8, 1020 Wien, Austria Stella-Klein-Löw-Weg 8, 1020 Wien, Austria",
@@ -4154,16 +4077,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-19|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbzb",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
@@ -4300,31 +4223,6 @@
   "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
   "start": "2027-01-19",
   "ende": "2027-01-19",
-  "ort": "AI xpress",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2/",
-  "veranstalter": "",
-  "kurz": "Präsenz-Workshop für Startups",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
-  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
- },
- {
-  "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
-  "start": "2027-01-19",
-  "ende": "2027-01-19",
   "ort": "AI xpress, 71032 Böblingen",
   "land": "",
   "online": false,
@@ -4347,6 +4245,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
   "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027"
+ },
+ {
+  "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "AI xpress",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2/",
+  "veranstalter": "",
+  "kurz": "Präsenz-Workshop für Startups",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
+  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
   "titel": "Steuerfragen – Roundtable – STARTUP xpress CURRICULUM Advanced",
@@ -4377,31 +4300,6 @@
   "titel": "Women of Tech im Ländle @ Thieme Verlag",
   "start": "2027-01-19",
   "ende": "2027-01-19",
-  "ort": "men of Tech im Ländle @ Thieme Verlag",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027/",
-  "veranstalter": "",
-  "kurz": "Regionales Netzwerkformat für Frauen im IT-Umfeld in der Region Stuttgart",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
-  "entscheidung": "aufgenommen: women-of-tech-im-laendle-thieme-verlag-2027"
- },
- {
-  "titel": "Women of Tech im Ländle @ Thieme Verlag",
-  "start": "2027-01-19",
-  "ende": "2027-01-19",
   "ort": "men of Tech im ...Women ...",
   "land": "",
   "online": false,
@@ -4423,6 +4321,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
+ },
+ {
+  "titel": "Women of Tech im Ländle @ Thieme Verlag",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "men of Tech im Ländle @ Thieme Verlag",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027/",
+  "veranstalter": "",
+  "kurz": "Regionales Netzwerkformat für Frauen im IT-Umfeld in der Region Stuttgart",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
+  "entscheidung": "aufgenommen: women-of-tech-im-laendle-thieme-verlag-2027"
  },
  {
   "titel": "AI IS CHANGING STARTUPS. WHAT ABOUT THEIR BOARDS?",
@@ -5134,17 +5057,17 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation",
    "Software, KI & Daten"
   ],
   "schluessel": "2027-01-20|dev.events/conferences/launch-your-startup-with-ai-agents-from-idea-to-first-traction-fast-317845898",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-18",
   "erfasst_als": null,
@@ -5797,29 +5720,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "Dürnitz Night Call",
-  "start": "2027-01-21",
-  "ende": "1970-01-01",
-  "ort": "Altes Schloss, Stuttgart",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/duernitz-night-call-8/",
-  "veranstalter": "",
-  "kurz": "Der Dürnitz Night Call bringt Clubfeeling ins Landesmuseum – mit Beats, Drinks und überraschenden Perspektiven.",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-21|wrs.region-stuttgart.de/termine/duernitz-night-call-8",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
  },
  {
   "titel": "Geberit Web-Seminare - 1. Jahreshälfte 2027",
@@ -7576,6 +7476,30 @@
   "entscheidung": "abgelehnt: kleineres Online-Format außerhalb DACH"
  },
  {
+  "titel": "Nice Product, aber wer solls kaufen? Sales-Session mit Robert Schlesiger",
+  "start": "2027-01-29",
+  "ende": "2027-01-29",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://startupverband.de/events/niceproduct,aberwersollskaufensalessessionmitrobertschlesiger-29-01-2027",
+  "veranstalter": "",
+  "kurz": "Erfahren Sie mehr über Nice Product, aber wer solls kaufen? Sales-Session mit Robert Schlesiger",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupverband",
+  "quelle_name": "Startup-Verband – Events",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-29|startupverband.de/events/niceproduct,aberwersollskaufensalessessionmitrobertschlesiger-29-01-2027",
+  "quellen": [
+   "startupverband"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Collected Card Show NEC Edition - Day 1",
   "start": "2027-01-30",
   "ende": "2027-01-30",
@@ -7686,6 +7610,32 @@
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-31|startupticker.ch/en/events/deadline-innovation-basel",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-18",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
+ },
+ {
+  "titel": "Deadline Launch Control - Startup Incubator",
+  "start": "2027-01-31",
+  "ende": "2027-01-31",
+  "ort": "Startup Camp India",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/deadline-launch-control-startup-incubator",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-31|startupticker.ch/en/events/deadline-launch-control-startup-incubator",
   "quellen": [
    "startupticker"
   ],
@@ -7886,6 +7836,32 @@
   "zuerst_gesehen": "2026-12-03",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
+ },
+ {
+  "titel": "Online-Infoabend zum berufsbegleitenden Hochschulzertifikat Innovations-Coaching",
+  "start": "2027-02-02",
+  "ende": "2027-02-02",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-innovations-coaching",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "oth-regensburg",
+  "quelle_name": "OTH Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-02|oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-innovations-coaching",
+  "quellen": [
+   "oth-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Online-Infoabend zum berufsbegleitenden Master Leitung und Kommunikationsmanagement (M.A.)",
@@ -8178,30 +8154,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Online-Infoabend zum berufsbegleitenden Master Informationstechnologie (M.Eng.)",
-  "start": "2027-02-03",
-  "ende": "2027-02-03",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-master-informationstechnologie",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "oth-regensburg",
-  "quelle_name": "OTH Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-02-03|oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-master-informationstechnologie",
-  "quellen": [
-   "oth-regensburg"
-  ],
-  "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "Tiger der TechBase – Winter 2027",
   "start": "2027-02-03",
   "ende": "2027-02-03",
@@ -8301,13 +8253,13 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
-  "titel": "CO₂-Transportinfrastrukturbedarf in Bayern: Einblicke in die Planungen für Deutschland und Bayern",
+  "titel": "CO₂-Transportinfrastruktur in Bayern: Einblicke in die Planungen für Deutschland und Bayern",
   "start": "2027-02-04",
   "ende": "2027-02-04",
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastrukturbedarf-in-bayern-teil2/",
+  "url": "https://www.bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastruktur-in-bayern-einblicke-in-die-planungen-fuer-deutschland-und-bayern/",
   "veranstalter": "",
   "kurz": "O₂-Abscheidung kann bei schwer oder nicht vermeidbaren Emissionen sowie an biogenen oder atmosphärischen Quellen einen wichtigen Beitrag zum Klimaschutz leisten. Damit abgeschiedenes CO₂ genutzt oder dauerhaft gespeicher",
   "methode": "detailseite-text",
@@ -8320,11 +8272,11 @@
    "Energie & Solar",
    "Bau & Immobilien"
   ],
-  "schluessel": "2027-02-04|bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastrukturbedarf-in-bayern-teil2",
+  "schluessel": "2027-02-04|bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastruktur-in-bayern-einblicke-in-die-planungen-fuer-deutschland-und-bayern",
   "quellen": [
    "bayern-innovativ"
   ],
-  "zuerst_gesehen": "2026-12-22",
+  "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -8352,6 +8304,32 @@
   ],
   "zuerst_gesehen": "2026-12-16",
   "erfasst_als": "bouwbeurs-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Founders Circle \"Next-Gen Industrial Tech\"",
+  "start": "2027-02-04",
+  "ende": "2027-02-04",
+  "ort": "Experience Center || Friedenstraße 22b, 81671 Munich (Werksviertel)",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-04|baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
   "entscheidung": ""
  },
  {
@@ -9074,6 +9052,30 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
+ },
+ {
+  "titel": "IP Workshop: Searching with The Lens",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "Remote",
+  "land": "",
+  "online": false,
+  "url": "https://www.startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2811%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2811%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Insurance & provision for your company and yourself (EN)",
@@ -10883,6 +10885,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Founders Circle \"Tissue Restoration\" (MedTech)",
+  "start": "2027-03-01",
+  "ende": "2027-03-01",
+  "ort": "BayStartUP Eventspace, Agnes-Pockels-Bogen 1, 80992 München-Moosach",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-a31355bae1a2438da08a8dfbde059f60?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-03-01|baystartup.de/termine/detailview/event-a31355bae1a2438da08a8dfbde059f60",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "HIP - Horeca Profesional Expo",
   "start": "2027-03-01",
   "ende": "2027-03-03",
@@ -11268,6 +11296,30 @@
   ],
   "zuerst_gesehen": "2026-11-18",
   "erfasst_als": "grindtec-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Trade Secrets safe: Verträge, die dein Know-how schützen",
+  "start": "2027-03-05",
+  "ende": "2027-03-05",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://startupverband.de/events/tradesecretssafevertraege,diedeinknowhowschuetzen-09-09-2026",
+  "veranstalter": "",
+  "kurz": "Erfahren Sie mehr über Trade Secrets safe: Verträge, die dein Know-how schützen",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupverband",
+  "quelle_name": "Startup-Verband – Events",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-05|startupverband.de/events/tradesecretssafevertraege,diedeinknowhowschuetzen-09-09-2026",
+  "quellen": [
+   "startupverband"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
   "entscheidung": ""
  },
  {
@@ -11841,6 +11893,57 @@
   "zuerst_gesehen": "2026-12-01",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
+ },
+ {
+  "titel": "From Idea to Impact: Explore Emerging Ventures",
+  "start": "2027-03-11",
+  "ende": "2027-03-11",
+  "ort": "men Start-up",
+  "land": "",
+  "online": false,
+  "url": "https://www.unternehmertum.de/events/from-idea-to-impact-explore-emerging-ventures/",
+  "veranstalter": "UnternehmerTUM",
+  "kurz": "At this project showcase, the teams of the Executive MBA in Innovation & Business Creation will present their startup projects live! Join us to experience…",
+  "methode": "json-ld",
+  "quelle_id": "unternehmertum",
+  "quelle_name": "UnternehmerTUM – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-03-11|unternehmertum.de/events/from-idea-to-impact-explore-emerging-ventures",
+  "quellen": [
+   "unternehmertum"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Funding Insights 2027",
+  "start": "2027-03-11",
+  "ende": "2027-03-11",
+  "ort": "men Start-up",
+  "land": "",
+  "online": false,
+  "url": "https://www.unternehmertum.de/events/funding-insights-2027/",
+  "veranstalter": "UnternehmerTUM",
+  "kurz": "Wie schätzen Gründerinnen den Wert ihres Unternehmens ein und verhandeln selbstbewusst? Keynote, Panel und Networking zum Weltfrauentag 2027.",
+  "methode": "json-ld",
+  "quelle_id": "unternehmertum",
+  "quelle_name": "UnternehmerTUM – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Logistik & Handel",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-03-11|unternehmertum.de/events/funding-insights-2027",
+  "quellen": [
+   "unternehmertum"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": "h2-forum-2027",
+  "entscheidung": ""
  },
  {
   "titel": "MedtecSUMMIT 2027 For Innovators. For Leaders. For You.",
@@ -16495,16 +16598,16 @@
   "veranstalter": "",
   "kurz": "Startup masterclass Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-de",
-  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-05-20|dev.events/conferences/principal-developer-online-5-2022",
   "quellen": [
-   "dev-events-de",
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-01",
   "erfasst_als": null,
@@ -16814,6 +16917,29 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
+  "titel": "PadelXpo - Day 1",
+  "start": "2027-06-05",
+  "ende": "2027-06-05",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/padelxpo-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-05|thenec.co.uk/events/padelxpo-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Mary Jane Berlin",
   "start": "2027-06-06",
   "ende": "2027-06-06",
@@ -16836,6 +16962,29 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
+ },
+ {
+  "titel": "PadelXpo - Day 2",
+  "start": "2027-06-06",
+  "ende": "2027-06-06",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/padelxpo-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-06|thenec.co.uk/events/padelxpo-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Automechanika Birmingham - Day 1",
@@ -18828,6 +18977,29 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "Med-Tech Expo 2027 - Day 1",
+  "start": "2027-09-15",
+  "ende": "2027-09-15",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/med-tech-expo-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-09-15|thenec.co.uk/events/med-tech-expo-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": "imhx-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "REHACARE INTERNATIONAL",
   "start": "2027-09-15",
   "ende": "2027-09-18",
@@ -18874,6 +19046,29 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "husum-wind-2027",
   "entscheidung": "aufgenommen: itma-2027"
+ },
+ {
+  "titel": "Med-Tech Expo 2027 - Day 2",
+  "start": "2027-09-16",
+  "ende": "2027-09-16",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/med-tech-expo-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-09-16|thenec.co.uk/events/med-tech-expo-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": "imhx-2027",
+  "entscheidung": ""
  },
  {
   "titel": "ZVO-Oberflächentage 2027, Berlin (Hotel MOA)",
