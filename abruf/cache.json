@@ -33766,7 +33766,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/grind-tech-expo/": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-24",
   "events": [],
   "v": 2
  },
@@ -49809,7 +49809,7 @@
   "v": 2
  },
  "https://www.gruenderkueche.de/news/events/termin-highlights-fuer-startups-und-gruendende-vom-23-bis-29-november-2026/": {
-  "geholt": "2026-12-09",
+  "geholt": "2026-12-24",
   "zeilen": []
  },
  "https://www.intersolar.de/konferenz/call-for-abstracts?ref=m5f53a666f3a2cb2fee160554-s648b1d3a246f8c29905bc943-t1795495294-c78f804d9": {
@@ -57253,7 +57253,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/pokémon-regional-championships-birmingham/": {
-  "geholt": "2026-12-23",
+  "geholt": "2026-12-24",
   "events": [],
   "fehler": "UnicodeEncodeError"
  },
@@ -71706,6 +71706,389 @@
  "https://warsawexpo.eu/en/fair-calendar/mice-travel-poland/": {
   "geholt": "2026-12-23",
   "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/619462": {
+  "geholt": "2026-12-24",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/619463": {
+  "geholt": "2026-12-24",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620748": {
+  "geholt": "2026-12-24",
+  "events": [
+   {
+    "titel": "Jasmin Schmidt: One door opens",
+    "start": "2027-01-05",
+    "ende": "2027-01-05",
+    "ort": "Schaulager Erdel, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/620748",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-05|regensburg.de/veranstaltungen/detail/620748",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/599483": {
+  "geholt": "2026-12-24",
+  "events": [
+   {
+    "titel": "Ökumenischer Krippenweg",
+    "start": "2027-01-06",
+    "ende": "2027-01-06",
+    "ort": "Altstadt, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/599483",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-06|regensburg.de/veranstaltungen/detail/599483",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/616229": {
+  "geholt": "2026-12-24",
+  "events": [
+   {
+    "titel": "Masterpieces - immersive Licht- und Videoshow",
+    "start": "2027-01-10",
+    "ende": "2027-01-10",
+    "ort": "llwirkergasse 4, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/616229",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616229",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.tum-venture-labs.de/events/frontier-ai-roundtable-heilbronn/": {
+  "geholt": "2026-12-24",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/616228": {
+  "geholt": "2026-12-24",
+  "events": [
+   {
+    "titel": "Pixel Zoo Ocean - eine immersive Reise durch den Ozean",
+    "start": "2027-01-10",
+    "ende": "2027-01-10",
+    "ort": "llwirkergasse 4, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/616228",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616228",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.tum-venture-labs.de/events/frontier-ai-roundtable-munich-2/": {
+  "geholt": "2026-12-24",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622576": {
+  "geholt": "2026-12-24",
+  "events": [
+   {
+    "titel": "Ausstellung \"gefährdet leben. Queere Menschen 1933-1945\"",
+    "start": "2027-01-24",
+    "ende": "2027-01-24",
+    "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/622576",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622576",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.tum-venture-labs.de/events/founder-legal-boot-camp-2027-southwest-edition/": {
+  "geholt": "2026-12-24",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622130": {
+  "geholt": "2026-12-24",
+  "events": [
+   {
+    "titel": "Gefährdet leben. Queere Menschen 1933–1945",
+    "start": "2027-01-24",
+    "ende": "2027-01-24",
+    "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/622130",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622130",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/deep-tech-investor-summit-beyond-the-inflection-point": {
+  "geholt": "2026-12-24",
+  "events": [
+   {
+    "titel": "Deep Tech Investor Summit: Beyond the inflection point",
+    "start": "2027-01-26",
+    "ende": "2027-01-26",
+    "ort": "ETH Zurich",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/deep-tech-investor-summit-beyond-the-inflection-point",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-01-26|startupticker.ch/en/events/deep-tech-investor-summit-beyond-the-inflection-point",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.thenec.co.uk/events/the-baby-show-2027/": {
+  "geholt": "2026-12-24",
+  "events": [
+   {
+    "titel": "The Baby Show - Day 1",
+    "start": "2027-05-07",
+    "ende": "2027-05-07",
+    "ort": "The NEC",
+    "land": "",
+    "online": false,
+    "url": "https://www.thenec.co.uk/events/the-baby-show-2027/",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "json-ld",
+    "quelle_id": "messe-nec",
+    "quelle_name": "NEC Birmingham – What's on",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-05-07|thenec.co.uk/events/the-baby-show-2027",
+    "quellen": [
+     "messe-nec"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   },
+   {
+    "titel": "The Baby Show - Day 2",
+    "start": "2027-05-08",
+    "ende": "2027-05-08",
+    "ort": "The NEC",
+    "land": "",
+    "online": false,
+    "url": "https://www.thenec.co.uk/events/the-baby-show-2027/",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "json-ld",
+    "quelle_id": "messe-nec",
+    "quelle_name": "NEC Birmingham – What's on",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-05-08|thenec.co.uk/events/the-baby-show-2027",
+    "quellen": [
+     "messe-nec"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   },
+   {
+    "titel": "The Baby Show - Day 3",
+    "start": "2027-05-09",
+    "ende": "2027-05-09",
+    "ort": "The NEC",
+    "land": "",
+    "online": false,
+    "url": "https://www.thenec.co.uk/events/the-baby-show-2027/",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "json-ld",
+    "quelle_id": "messe-nec",
+    "quelle_name": "NEC Birmingham – What's on",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-05-09|thenec.co.uk/events/the-baby-show-2027",
+    "quellen": [
+     "messe-nec"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.solarplaza.com/event/solarplaza-summit-energy-storage-morocco/": {
+  "geholt": "2026-12-24",
+  "events": [],
+  "v": 2
+ },
+ "https://www.solarplaza.com/event/solarplaza-summit-nordics/": {
+  "geholt": "2026-12-24",
+  "events": [
+   {
+    "titel": "Solarplaza Summit | Nordics PV & Storage",
+    "start": "2027-10-01",
+    "ende": "2027-10-01",
+    "ort": "_onVenue",
+    "land": "",
+    "online": true,
+    "url": "https://www.solarplaza.com/event/solarplaza-summit-nordics/",
+    "veranstalter": "",
+    "kurz": "\n  \n    Looking for industry insights and exclusive content from expert speakers? Join our\n    upcoming\n    event Solarplaza Summit Nordics PV & Storage! Get ahead of the curve and reconnect with the industry's top leade",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "solarplaza-events",
+    "quelle_name": "Solarplaza – Konferenzen",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [
+     "Energie & Solar",
+     "Industrie & Fertigung"
+    ],
+    "schluessel": "2027-10-01|solarplaza.com/event/solarplaza-summit-nordics",
+    "quellen": [
+     "solarplaza-events"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.solarplaza.com/event/solarplaza-summit-bulgaria-2027/": {
+  "geholt": "2026-12-24",
+  "events": [
+   {
+    "titel": "Solarplaza Summit | Bulgaria",
+    "start": "2027-10-12",
+    "ende": "2027-10-12",
+    "ort": "_onVenue",
+    "land": "",
+    "online": false,
+    "url": "https://www.solarplaza.com/event/solarplaza-summit-bulgaria-2027/",
+    "veranstalter": "",
+    "kurz": "\n  \n    Looking for industry insights and exclusive content from expert speakers? Join our\n    upcoming\n    event Solarplaza Summit Bulgaria! Get ahead of the curve and reconnect with the industry's top leaders. Don't mi",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "solarplaza-events",
+    "quelle_name": "Solarplaza – Konferenzen",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [
+     "Energie & Solar",
+     "Industrie & Fertigung"
+    ],
+    "schluessel": "2027-10-12|solarplaza.com/event/solarplaza-summit-bulgaria-2027",
+    "quellen": [
+     "solarplaza-events"
+    ],
+    "zuerst_gesehen": "2026-12-24",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
   "v": 2
  }
 }
