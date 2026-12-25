@@ -1,127 +1,5 @@
 [
  {
-  "titel": "Lucrezia-Markt 2026",
-  "start": "2026-12-23",
-  "ende": "2026-12-23",
-  "ort": "Haidplatz, Kohlenmarkt, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/544318",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-23|regensburg.de/veranstaltungen/detail/544318",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Winter Funland - Day 19",
-  "start": "2026-12-23",
-  "ende": "2026-12-23",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-23|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "AI Professional Certification Summit!",
-  "start": "2026-12-24",
-  "ende": "2026-12-24",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://dev.events/conferences/ai-professional-certification-summit-317704066",
-  "veranstalter": "",
-  "kurz": "Startup meetup Online",
-  "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [
-   "Software, KI & Daten",
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-24|dev.events/conferences/ai-professional-certification-summit-317704066",
-  "quellen": [
-   "dev-events-at",
-   "dev-events-de"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
- },
- {
-  "titel": "Hillsong Christmas Eve Spectacular",
-  "start": "2026-12-24",
-  "ende": "2026-12-24",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.rai.nl/agenda/hillsong-christmas-eve-spectacular",
-  "veranstalter": "",
-  "kurz": "Hillsong Church nodigt je uit om Kerst op spectaculaire wijze te vieren tijdens de Christmas Eve Spectacular op 24 december 2026.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "messe-rai",
-  "quelle_name": "RAI Amsterdam – Agenda",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-24|rai.nl/agenda/hillsong-christmas-eve-spectacular",
-  "quellen": [
-   "messe-rai"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "Veranstaltung: Schließung der Universität zum Jahreswechsel 2026/27",
-  "start": "2026-12-24",
-  "ende": "2026-12-24",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/24-12-2026_schliessung-der-universitaet-zum-jahreswechsel-2026-27",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-regensburg",
-  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-24|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/24-12-2026_schliessung-der-universitaet-zum-jahreswechsel-2026-27",
-  "quellen": [
-   "uni-regensburg"
-  ],
-  "zuerst_gesehen": "2026-12-15",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
- },
- {
   "titel": "Winter Funland - Day 20",
   "start": "2026-12-24",
   "ende": "2026-12-24",
@@ -803,7 +681,7 @@
   "ende": "2027-01-08",
   "ort": "Startup Camp India",
   "land": "",
-  "online": false,
+  "online": true,
   "url": "https://www.startupticker.ch/en/events/deadline-baselaunch-%281%29",
   "veranstalter": "",
   "kurz": "",
@@ -950,7 +828,7 @@
   "ende": "2027-01-09",
   "ort": "Las Vegas USA",
   "land": "",
-  "online": false,
+  "online": true,
   "url": "https://www.startupticker.ch/en/events/swiss-pavilion-ces-2027",
   "veranstalter": "",
   "kurz": "",
@@ -2645,6 +2523,32 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
  },
  {
+  "titel": "Veranstaltung: Regensburg Lectures in Sustainability mit Dr. Volker Wissing, Bundesminister a.D.",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "H24",
+  "land": "",
+  "online": false,
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_default-684f8bd80080dd1ff98ee6038e3c5aa3",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-regensburg",
+  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-01-13|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_default-684f8bd80080dd1ff98ee6038e3c5aa3",
+  "quellen": [
+   "uni-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-25",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Veranstaltung: Verfassungsdebatten: Antike Ursprünge, historische Wirkung, aktuelle Relevanz",
   "start": "2027-01-13",
   "ende": "2027-01-13",
@@ -2985,6 +2889,29 @@
   "zuerst_gesehen": "2026-12-17",
   "erfasst_als": "neujahrsfruehstueck-und-fachveranstaltung-zur-aktuellen-gese-2027",
   "entscheidung": "aufgenommen: neujahrsfruehstueck-und-fachveranstaltung-zur-aktuellen-gese-2027"
+ },
+ {
+  "titel": "PARIS INTERNATIONAL DIVE SHOW",
+  "start": "2027-01-14",
+  "ende": "2027-01-17",
+  "ort": "Paris Expo Porte de Versailles, Paris",
+  "land": "FR",
+  "online": false,
+  "url": "https://www.viparis.com/en/news-events/events/paris-international-dive-show-2",
+  "veranstalter": "",
+  "kurz": "For more than 25 years, the Paris International Dive Show has been the unmissable gathering for the entire underwater community.A major event at the start o...",
+  "methode": "json-ld",
+  "quelle_id": "messe-viparis",
+  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-14|viparis.com/en/news-events/events/paris-international-dive-show-2",
+  "quellen": [
+   "messe-viparis"
+  ],
+  "zuerst_gesehen": "2026-12-25",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "PSI",
@@ -3656,30 +3583,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "PARIS INTERNATIONAL DIVE SHOW",
-  "start": "2027-01-17",
-  "ende": "2027-01-17",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.viparis.com/en/news-events/events/paris-international-dive-show-2",
-  "veranstalter": "PARIS INTERNATIONAL DIVE SHOW",
-  "kurz": "For more than 25 years, the Paris International Dive Show has been the unmissable gathering for the entire underwater community.A major event at the start o...",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "messe-viparis",
-  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-17|viparis.com/en/news-events/events/paris-international-dive-show-2",
-  "quellen": [
-   "messe-viparis"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikumsmesse ohne Branchenbezug"
  },
  {
   "titel": "SALON DE L'AUTO 2027 - Brussels Expo",
@@ -7548,6 +7451,30 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
+ },
+ {
+  "titel": "Ursula Bolck-Jopp: Imagine",
+  "start": "2027-01-30",
+  "ende": "2027-01-30",
+  "ort": "artspace Erdel, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/624109",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-30|regensburg.de/veranstaltungen/detail/624109",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-25",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Collected Card Show NEC Edition - Day 2",
@@ -16298,7 +16225,7 @@
   "titel": "Solarplaza Summit | Romania",
   "start": "2027-05-11",
   "ende": "2027-05-11",
-  "ort": "Attendees",
+  "ort": "_onVenue",
   "land": "",
   "online": true,
   "url": "https://www.solarplaza.com/event/solarplaza-summit-romania/",
@@ -18075,7 +18002,7 @@
   "titel": "Solarplaza Summit | France",
   "start": "2027-06-24",
   "ende": "2027-06-24",
-  "ort": "Attendees",
+  "ort": "_onVenue",
   "land": "",
   "online": true,
   "url": "https://www.solarplaza.com/event/solarplaza-summit-france/",

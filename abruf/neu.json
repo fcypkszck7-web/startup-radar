@@ -1,29 +1,5 @@
 [
  {
-  "titel": "Lucrezia-Markt 2026",
-  "start": "2026-12-23",
-  "ende": "2026-12-23",
-  "ort": "Haidplatz, Kohlenmarkt, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/544318",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-23|regensburg.de/veranstaltungen/detail/544318",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Build Your AI Startup in 2027: Ask Founder Institute Anything",
   "start": "2026-12-29",
   "ende": "2026-12-29",
@@ -271,6 +247,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Veranstaltung: Regensburg Lectures in Sustainability mit Dr. Volker Wissing, Bundesminister a.D.",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "H24",
+  "land": "",
+  "online": false,
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_default-684f8bd80080dd1ff98ee6038e3c5aa3",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-regensburg",
+  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-01-13|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_default-684f8bd80080dd1ff98ee6038e3c5aa3",
+  "quellen": [
+   "uni-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-25",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Veranstaltung: Verfassungsdebatten: Antike Ursprünge, historische Wirkung, aktuelle Relevanz",
   "start": "2027-01-13",
   "ende": "2027-01-13",
@@ -315,6 +317,29 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "PARIS INTERNATIONAL DIVE SHOW",
+  "start": "2027-01-14",
+  "ende": "2027-01-17",
+  "ort": "Paris Expo Porte de Versailles, Paris",
+  "land": "FR",
+  "online": false,
+  "url": "https://www.viparis.com/en/news-events/events/paris-international-dive-show-2",
+  "veranstalter": "",
+  "kurz": "For more than 25 years, the Paris International Dive Show has been the unmissable gathering for the entire underwater community.A major event at the start o...",
+  "methode": "json-ld",
+  "quelle_id": "messe-viparis",
+  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-14|viparis.com/en/news-events/events/paris-international-dive-show-2",
+  "quellen": [
+   "messe-viparis"
+  ],
+  "zuerst_gesehen": "2026-12-25",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -613,6 +638,30 @@
    "startupverband"
   ],
   "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ursula Bolck-Jopp: Imagine",
+  "start": "2027-01-30",
+  "ende": "2027-01-30",
+  "ort": "artspace Erdel, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/624109",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-30|regensburg.de/veranstaltungen/detail/624109",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-25",
   "erfasst_als": null,
   "entscheidung": ""
  },
