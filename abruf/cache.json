@@ -29536,7 +29536,7 @@
   "v": 2
  },
  "https://www.techbase.de/news-termine/events-termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Seminar: Von der Idee zum Produkt",
@@ -30415,7 +30415,7 @@
   "v": 2
  },
  "https://www.startup-region-stuttgart.de/termine/kategorie/webinar/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
@@ -35370,8 +35370,26 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=hongkong_hong-kong-international-stationery-school_232002": {
-  "geholt": "2026-12-04",
-  "events": [],
+  "geholt": "2026-12-26",
+  "events": [
+   {
+    "titel": "Hong Kong International Stationery & School Supplies Fair",
+    "start": "2027-01-14",
+    "ende": "2027-01-14",
+    "ort": "_on",
+    "land": "",
+    "online": false,
+    "url": "https://www.auma.de/messen-finden/details/?tfd=hongkong_hong-kong-international-stationery-school_232002",
+    "veranstalter": "",
+    "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "auma-bau",
+    "quelle_name": "AUMA Messedatenbank – Messen finden",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": []
+   }
+  ],
   "v": 2
  },
  "https://www.startupticker.ch/en/events/global-entrepreneurship-week-lausanne-2026": {
@@ -35958,7 +35976,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/horse-pro-forum/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
@@ -35978,12 +35996,12 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/petfood-tech-expo/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-motor-show/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
@@ -37396,7 +37414,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/automotive-parts-expo/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
@@ -37431,12 +37449,40 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-home-contract-week/": {
-  "geholt": "2026-12-04",
-  "events": [],
+  "geholt": "2026-12-26",
+  "events": [
+   {
+    "titel": "International Contract Fair for Interior Design Industry - Warsaw Home & Contract 2027",
+    "start": "2027-10-27",
+    "ende": "2027-10-30",
+    "ort": "Ptak Warsaw Expo, Nadarzyn",
+    "land": "PL",
+    "online": false,
+    "url": "https://warsawhome.eu/en/",
+    "veranstalter": "Ptak Warsaw Expo",
+    "kurz": "Warsaw Home & Contract is a key industry event presenting design, furniture, bathroom and kitchen fixtures, sanitary ceramics, and finishing materials. Discover flooring, wall coverings, lighting, windows, doors, stairs,",
+    "methode": "json-ld",
+    "quelle_id": "messe-ptak-warsaw",
+    "quelle_name": "Ptak Warsaw Expo – Kalender",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [
+     "Industrie & Fertigung",
+     "Energie & Solar",
+     "Material & Kreislauf"
+    ],
+    "schluessel": "2027-10-27|warsawhome.eu/en",
+    "quellen": [
+     "messe-ptak-warsaw"
+    ],
+    "zuerst_gesehen": "2026-12-26",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-home-build/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
@@ -37471,37 +37517,37 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-home-light/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-home-kitchen/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-home-furniture/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-home-bathroom/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-home-contract/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-home-textile/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/hotel-equipment-expo/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
@@ -37526,7 +37572,7 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/agro-farma-expo/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
@@ -37536,42 +37582,42 @@
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/logichain/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/trucktech-road-transport-expo/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/china-home-life/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/build-outdoor-architecture-expo/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-oldtimer-show/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/warsaw-opti-expo/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/climatech-expo/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/industrial-building-expo/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
@@ -37586,7 +37632,7 @@
   "v": 2
  },
  "https://www.hwkno.de/termine/unternehmerreise-zum-thema-handwerk-denkmalpflege-in-kroatien-76,0,evedetail.html?eve=1850": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Unternehmerreise zum Thema Handwerk & Denkmalpflege in Kroatien",
@@ -37624,7 +37670,7 @@
   "v": 2
  },
  "https://www.hwkno.de/termine/verleihung-goldene-meisterbriefe-76,0,evedetail.html?eve=1839": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Verleihung Goldene Meisterbriefe",
@@ -38281,7 +38327,7 @@
   "v": 2
  },
  "https://www.unternehmertum.de/events/circular-repubic-textilforum/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "CIRCULAR REPUBLIC Textilforum",
@@ -38368,7 +38414,7 @@
   "v": 2
  },
  "https://www.unternehmertum.de/events/opportunity-hunters-talks-9/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Opportunity Hunters Talks",
@@ -38416,7 +38462,7 @@
   "v": 2
  },
  "https://www.unternehmertum.de/events/start-and-spread-winter-2024-powered-by-manage-and-more/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Start and Spread Winter 2026 - powered by Manage and More",
@@ -38439,7 +38485,7 @@
   "v": 2
  },
  "https://www.unternehmertum.de/events/industrial-edge-workshops-for-startups-and-smes-2/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Industrial Edge Workshop for Startups and SMEs",
@@ -38488,7 +38534,7 @@
   "v": 2
  },
  "https://www.unternehmertum.de/events/opportunity-hunters-talks-3/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Opportunity Hunters Talks",
@@ -38500,21 +38546,7 @@
     "url": "https://www.unternehmertum.de/events/opportunity-hunters-talks-3/",
     "veranstalter": "UnternehmerTUM",
     "kurz": "Meet Stephan Herrmann, Co-Founder & Chief Executive Officer, Reverion . Hear how he really built a company, the wins, the wrong turns and what shaped him.…",
-    "methode": "json-ld",
-    "quelle_id": "unternehmertum",
-    "quelle_name": "UnternehmerTUM – Events",
-    "region_hinweis": "Bayern",
-    "branchen_vorschlag": [
-     "Bau & Immobilien",
-     "Gründung & Innovation"
-    ],
-    "schluessel": "2026-12-03|unternehmertum.de/events/opportunity-hunters-talks-3",
-    "quellen": [
-     "unternehmertum"
-    ],
-    "zuerst_gesehen": "2026-11-12",
-    "erfasst_als": "opportunity-hunters-talks-2026-1203",
-    "entscheidung": "aufgenommen: opportunity-hunters-talks-2026-1203"
+    "methode": "json-ld"
    }
   ],
   "v": 2
@@ -38551,7 +38583,7 @@
   "v": 2
  },
  "https://www.unternehmertum.de/events/ultimate-demo-day-2026/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Ultimate Demo Day 2026",
@@ -38563,20 +38595,7 @@
     "url": "https://www.unternehmertum.de/events/ultimate-demo-day-2026/",
     "veranstalter": "UnternehmerTUM",
     "kurz": "Der Ultimate Demo Day ist unser jährliches Pitch-Event, bei dem Startups, einflussreiche Branchenführer und Investoren zusammenkommen. Diese Veranstaltung…",
-    "methode": "json-ld",
-    "quelle_id": "unternehmertum",
-    "quelle_name": "UnternehmerTUM – Events",
-    "region_hinweis": "Bayern",
-    "branchen_vorschlag": [
-     "Gründung & Innovation"
-    ],
-    "schluessel": "2026-12-10|unternehmertum.de/events/ultimate-demo-day-2026",
-    "quellen": [
-     "unternehmertum"
-    ],
-    "zuerst_gesehen": "2026-11-12",
-    "erfasst_als": "ultimate-demo-day-2026",
-    "entscheidung": ""
+    "methode": "json-ld"
    }
   ],
   "v": 2
@@ -38736,7 +38755,7 @@
   "v": 2
  },
  "https://www.messe.de/de/messen/details/industrial-automation-show": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
@@ -39389,7 +39408,7 @@
   "v": 2
  },
  "https://events.gentner.de/de/webinar-medsach-forum-post-covid-syndrom": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Webinar: MedSach Forum \"Post-COVID-Syndrom\"",
@@ -46765,7 +46784,7 @@
   "v": 2
  },
  "https://www.regensburg.de/veranstaltungen/detail/620780": {
-  "geholt": "2026-11-20",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
@@ -57253,7 +57272,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/pokémon-regional-championships-birmingham/": {
-  "geholt": "2026-12-25",
+  "geholt": "2026-12-26",
   "events": [],
   "fehler": "UnicodeEncodeError"
  },
@@ -58503,7 +58522,7 @@
   "v": 2
  },
  "https://www.digitale-oberpfalz.de/news-events/termine/detail/26/1/2027/digitale-kaffeepause-cyber-resilience-act-so-bereiten-sie-sich-vor": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Digitale Kaffeepause: Cyber Resilience Act – so bereiten Sie sich vor!",
@@ -58690,7 +58709,7 @@
   "v": 2
  },
  "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2027-01-13&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=digitale-medien-fluch-oder-segen-haltung-finden-statt-verbote-erteilen-1&cHash=3ef6fd901b57a7e792c0d6d279b1a89f": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "VäterCampus - Digitale Medien - Fluch oder Segen? Haltung finden statt Verbote erteilen!",
@@ -58722,7 +58741,7 @@
   "v": 2
  },
  "https://www.oth-regensburg.de/termine/detailansicht/online-infoveranstaltung-zum-berufsbegleitenden-bachelor-pflegemanagement": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Online-Infoveranstaltung zum berufsbegleitenden Bachelor Pflegemanagement (B.A.)",
@@ -58784,7 +58803,7 @@
   "v": 2
  },
  "https://www.oth-regensburg.de/termine/detailansicht/online-infoveranstaltung-zum-berufsbegleitenden-bachelor-evidence-based-practice-pflege": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Online-Infoveranstaltung zum berufsbegleitenden Bachelor Evidence Based Practice Pflege (B.Sc.)",
@@ -58914,12 +58933,37 @@
   "v": 2
  },
  "https://www.regensburg.de/veranstaltungen/detail/622804": {
-  "geholt": "2026-12-04",
-  "events": [],
+  "geholt": "2026-12-26",
+  "events": [
+   {
+    "titel": "Ausstellung \"Albert Hiller - Regensburger Leben & Werk, Modelle & Gemälde\"",
+    "start": "2027-01-04",
+    "ende": "2027-01-04",
+    "ort": "AKUSO Regensburg, Regensburg",
+    "land": "",
+    "online": false,
+    "url": "https://www.regensburg.de/veranstaltungen/detail/622804",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "regensburg-wirtschaft",
+    "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622804",
+    "quellen": [
+     "regensburg-wirtschaft"
+    ],
+    "zuerst_gesehen": "2026-12-26",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
   "v": 2
  },
  "https://www.gruenderland.bayern/veranstaltungen/event/munich-co-founder-matching/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Munich Co-Founder Matching",
@@ -59097,7 +59141,7 @@
   "v": 2
  },
  "https://www.startupticker.ch/en/events/venture-leaders-technology-2027-silicon-valley": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Venture Leaders Technology 2027 (Silicon Valley)",
@@ -59129,7 +59173,7 @@
   "v": 2
  },
  "https://www.startupticker.ch/en/events/davos-catalyst-ai-summit-2027": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Davos Catalyst: AI Summit 2027",
@@ -59137,7 +59181,7 @@
     "ende": "2027-01-12",
     "ort": "Davos, Switzerland",
     "land": "",
-    "online": false,
+    "online": true,
     "url": "https://www.startupticker.ch/en/events/davos-catalyst-ai-summit-2027",
     "veranstalter": "",
     "kurz": "",
@@ -59191,7 +59235,7 @@
   "v": 2
  },
  "https://www.startupticker.ch/en/events/wie-gruende-ich-eine-firma-%289%29": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Wie gründe ich eine Firma",
@@ -59255,7 +59299,7 @@
   "v": 2
  },
  "https://www.startupticker.ch/en/events/businessplan-basic-%28169%29": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Businessplan Basic",
@@ -59315,7 +59359,7 @@
   "v": 2
  },
  "https://www.startupticker.ch/index.php/en/events/insurance-provision-for-your-company-and-yourself-en-%2819%29": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Insurance & provision for your company and yourself (EN)",
@@ -59345,7 +59389,7 @@
   "v": 2
  },
  "https://www.biz-up.at/veranstaltung/qualitaetssicherung-in-automotiven-projekten-fuer-projektmanager-12-01-2027": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "Qualitätssicherung in automotiven Projekten für Projektmanager",
@@ -59564,32 +59608,56 @@
   "v": 2
  },
  "https://www.viparis.com/en/news-events/events/salon-de-l-escalade-7th-edition": {
-  "geholt": "2026-12-04",
-  "events": [],
+  "geholt": "2026-12-26",
+  "events": [
+   {
+    "titel": "SALON DE L'ESCALADE – 7th Edition",
+    "start": "2027-01-15",
+    "ende": "2027-01-17",
+    "ort": "Paris Expo Porte de Versailles, Paris",
+    "land": "FR",
+    "online": false,
+    "url": "https://www.viparis.com/en/news-events/events/salon-de-l-escalade-7th-edition",
+    "veranstalter": "",
+    "kurz": "SALON DE L'ESCALADE – 7th EditionEurope's must-attend event for all things climbing and vertical!Climb. Discover. Connect.Get ready to experience Europe's l...",
+    "methode": "json-ld",
+    "quelle_id": "messe-viparis",
+    "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-15|viparis.com/en/news-events/events/salon-de-l-escalade-7th-edition",
+    "quellen": [
+     "messe-viparis"
+    ],
+    "zuerst_gesehen": "2026-12-26",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
   "v": 2
  },
  "https://www.rai.nl/agenda/horecava-2027": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/b2bike-poland-expo/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/airport-infra-expo-poland/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/aircraft-maintenance-expo/": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  },
  "https://www.solarpowereurope.org/events/solar-power-summit-2027": {
-  "geholt": "2026-12-04",
+  "geholt": "2026-12-26",
   "events": [
    {
     "titel": "SolarPower Summit 2027",
@@ -72153,6 +72221,16 @@
  },
  "https://www.rai.nl/agenda/negenmaandenbeurs-feb-2027": {
   "geholt": "2026-12-25",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622954": {
+  "geholt": "2026-12-26",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622982": {
+  "geholt": "2026-12-26",
   "events": [],
   "v": 2
  }

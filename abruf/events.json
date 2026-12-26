@@ -1,28 +1,5 @@
 [
  {
-  "titel": "Winter Funland - Day 20",
-  "start": "2026-12-24",
-  "ende": "2026-12-24",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-24|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "Winter Funland - Day 21",
   "start": "2026-12-25",
   "ende": "2026-12-25",
@@ -474,6 +451,30 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Ausstellung \"Albert Hiller - Regensburger Leben & Werk, Modelle & Gemälde\"",
+  "start": "2027-01-04",
+  "ende": "2027-01-04",
+  "ort": "AKUSO Regensburg, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622804",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622804",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-26",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Deadline W A de Vigier Foundation Startup Award",
@@ -1454,7 +1455,7 @@
   "ende": "2027-01-12",
   "ort": "Davos, Switzerland",
   "land": "",
-  "online": false,
+  "online": true,
   "url": "https://www.startupticker.ch/en/events/davos-catalyst-ai-summit-2027",
   "veranstalter": "",
   "kurz": "",
@@ -3429,6 +3430,29 @@
    "hs-landshut"
   ],
   "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "SALON DE L'ESCALADE – 7th Edition",
+  "start": "2027-01-15",
+  "ende": "2027-01-17",
+  "ort": "Paris Expo Porte de Versailles, Paris",
+  "land": "FR",
+  "online": false,
+  "url": "https://www.viparis.com/en/news-events/events/salon-de-l-escalade-7th-edition",
+  "veranstalter": "",
+  "kurz": "SALON DE L'ESCALADE – 7th EditionEurope's must-attend event for all things climbing and vertical!Climb. Discover. Connect.Get ready to experience Europe's l...",
+  "methode": "json-ld",
+  "quelle_id": "messe-viparis",
+  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-15|viparis.com/en/news-events/events/salon-de-l-escalade-7th-edition",
+  "quellen": [
+   "messe-viparis"
+  ],
+  "zuerst_gesehen": "2026-12-26",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -7451,30 +7475,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
-  "titel": "Ursula Bolck-Jopp: Imagine",
-  "start": "2027-01-30",
-  "ende": "2027-01-30",
-  "ort": "artspace Erdel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/624109",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-30|regensburg.de/veranstaltungen/detail/624109",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-25",
-  "erfasst_als": null,
-  "entscheidung": ""
  },
  {
   "titel": "Collected Card Show NEC Edition - Day 2",
@@ -19727,6 +19727,33 @@
   ],
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "oiw-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "International Contract Fair for Interior Design Industry - Warsaw Home & Contract 2027",
+  "start": "2027-10-27",
+  "ende": "2027-10-30",
+  "ort": "Ptak Warsaw Expo, Nadarzyn",
+  "land": "PL",
+  "online": false,
+  "url": "https://warsawhome.eu/en/",
+  "veranstalter": "Ptak Warsaw Expo",
+  "kurz": "Warsaw Home & Contract is a key industry event presenting design, furniture, bathroom and kitchen fixtures, sanitary ceramics, and finishing materials. Discover flooring, wall coverings, lighting, windows, doors, stairs,",
+  "methode": "json-ld",
+  "quelle_id": "messe-ptak-warsaw",
+  "quelle_name": "Ptak Warsaw Expo – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung",
+   "Energie & Solar",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-10-27|warsawhome.eu/en",
+  "quellen": [
+   "messe-ptak-warsaw"
+  ],
+  "zuerst_gesehen": "2026-12-26",
+  "erfasst_als": null,
   "entscheidung": ""
  },
  {

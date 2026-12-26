@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-25",
+ "abgerufen": "2026-12-26",
  "koepfe": [
   "Top Beiträge",
+  "40 m lang, 540 t schwer: So funktioniert die größte aktive Dampflok der Welt",
   "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
   "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
   "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
   "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
-  "Seit Jahrzehnten gesucht: James Webb findet Spuren der ersten Sterne des Universums",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
+  "40 m lang, 540 t schwer: So funktioniert die größte aktive Dampflok der Welt",
   "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
   "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
   "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
-  "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -56,6 +56,16 @@
   {
    "text": "Digitalisierung Bau",
    "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "40 m lang, 540 t schwer: So funktioniert die größte aktive Dampflok der Welt",
+   "url": "https://www.ingenieur.de/groesste-dampflok-der-welt-big-boy-4014-plant-historische-usa-tour-c938dd01-4da5-4c7e-8c5e-3dcc6bfbbe07/",
    "extern": false
   },
   {
@@ -96,16 +106,6 @@
   {
    "text": "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
    "url": "https://www.ingenieur.de/die-eu-will-pfas-in-chips-batterien-und-elektrolyseuren-verbieten-077972b6-31d4-437f-bf0e-32c15b746b5c/",
-   "extern": false
-  },
-  {
-   "text": "Raumfahrt",
-   "url": "https://www.ingenieur.de/raumfahrt/",
-   "extern": false
-  },
-  {
-   "text": "Seit Jahrzehnten gesucht: James Webb findet Spuren der ersten Sterne des Universums",
-   "url": "https://www.ingenieur.de/seit-jahrzehnten-gesucht-james-webb-findet-spuren-der-ersten-sterne-des-universums-cf2daca0-f3ed-4349-8861-c7a7e03f9766/",
    "extern": false
   },
   {
@@ -194,33 +194,13 @@
    "extern": true
   },
   {
-   "text": "mehr zu Leiter Spezialisten im Bereich Neubau und Sanierung (m/w/d) bei HOWOGE Wohnungsbaugesellschaft mbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/leiter-spezialisten-im-bereich-neubau-und-sanierung-m-w-d-064991067?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Verkehrsingenieur (w/m/d) Verkehrsbeeinflussungsanlagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/verkehrsingenieur-w-m-d-verkehrsbeeinflussungsanlagen-065157497?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Projektleitung (m/w/d) Planung & Bauüberwachung Ingenieurbauwerke bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektleitung-m-w-d-planung-bauueberwachung-ingenieurbauwerke-065260301?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Teamleitung (w/m/d) Produktionssteuerung und Beschaffung bei WITTENSTEIN alpha GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/teamleitung-w-m-d-produktionssteuerung-und-beschaffung-065161279?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu Geschäftsbereichsleitung (w/m/d) Straßenplanung und Straßenentwurf – Außenstelle Hagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/geschaeftsbereichsleitung-w-m-d-strassenplanung-und-strassenentwurf-aussenstelle-hagen-065091545?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
    "text": "mehr zu Verstärkung für technische Projekte im Bereich Engineering und IT (m/w/d) bei RHEINMETALL AG (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/verstaerkung-fuer-technische-projekte-im-bereich-engineering-und-it-m-w-d-064616049?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Geschäftsbereichsleitung (w/m/d) Straßenplanung und Straßenentwurf – Außenstelle Hagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/geschaeftsbereichsleitung-w-m-d-strassenplanung-und-strassenentwurf-aussenstelle-hagen-065091545?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -294,6 +274,26 @@
    "extern": true
   },
   {
+   "text": "mehr zu Tischlermeister / Holztechniker (w/m/d) für die Arbeitsvorbereitung bei Dula-Werke Dustmann & Co. GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/tischlermeister-holztechniker-w-m-d-fuer-die-arbeitsvorbereitung-064843362?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektingenieur (m/w/d) Freileitungstrassierung bei FUCHS EuroTrass (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektingenieur-m-w-d-freileitungstrassierung-064843903?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Brandschutzbeauftragter im Bereich Arbeitssicherheit (w/m/d) bei Deutscher Bundestag (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/brandschutzbeauftragter-im-bereich-arbeitssicherheit-w-m-d-065320659?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Technische:r Produktmanager:in (m/w/d) bei KRAIBURG STRAIL GmbH & Co. KG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/technische-r-produktmanager-in-m-w-d-065320780?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
    "text": "Digitalisierung Bau",
    "url": "https://www.ingenieur.de/digitalisierung-bau/",
    "extern": false
@@ -311,6 +311,16 @@
   {
    "text": "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
    "url": "https://www.ingenieur.de/sie-ist-nur-23-cm-gross-und-sucht-selbststaendig-nach-rissen-in-bruecken-ddacd0fe-df20-4f24-b92c-bb415f1f5a7d/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "40 m lang, 540 t schwer: So funktioniert die größte aktive Dampflok der Welt",
+   "url": "https://www.ingenieur.de/groesste-dampflok-der-welt-big-boy-4014-plant-historische-usa-tour-c938dd01-4da5-4c7e-8c5e-3dcc6bfbbe07/",
    "extern": false
   },
   {
@@ -341,16 +351,6 @@
   {
    "text": "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
    "url": "https://www.ingenieur.de/100-m-durchs-eis-deutsche-forscher-proben-die-suche-nach-ausserirdischem-leben-950c6d5f-df07-4f40-899a-54b5a797f68f/",
-   "extern": false
-  },
-  {
-   "text": "Chemie und Umwelt",
-   "url": "https://www.ingenieur.de/chemie-und-umwelt/",
-   "extern": false
-  },
-  {
-   "text": "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
-   "url": "https://www.ingenieur.de/die-eu-will-pfas-in-chips-batterien-und-elektrolyseuren-verbieten-077972b6-31d4-437f-bf0e-32c15b746b5c/",
    "extern": false
   },
   {
@@ -399,8 +399,13 @@
    "extern": false
   },
   {
-   "text": "Region Mainfranken GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/region-mainfranken-gmbh/",
+   "text": "WOLFF & MÜLLER Holding GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/wolff-mueller-holding-gmbh-co-kg/",
+   "extern": false
+  },
+  {
+   "text": "PLANFRED GMBH",
+   "url": "https://www.ingenieur.de/firmenprofile/planfred-gmbh/",
    "extern": false
   },
   {
@@ -409,53 +414,48 @@
    "extern": false
   },
   {
-   "text": "ALTEN GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/alten-gmbh/",
+   "text": "Flex Automotive GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/flex-automotive-gmbh/",
    "extern": false
   },
   {
-   "text": "Physik Instrumente (PI) GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/physik-instrumente-pi-gmbh-co-kg/",
+   "text": "Brose Gruppe",
+   "url": "https://www.ingenieur.de/firmenprofile/brose-gruppe/",
    "extern": false
   },
   {
-   "text": "ITK Engineering GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/itk-engineering-gmbh/",
+   "text": "ASML Berlin GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/asml-berlin-gmbh/",
    "extern": false
   },
   {
-   "text": "REMBE® GmbH Safety + Control",
-   "url": "https://www.ingenieur.de/firmenprofile/rember-gmbh-safety-control/",
+   "text": "CADFEM Germany",
+   "url": "https://www.ingenieur.de/firmenprofile/cadfem-germany/",
    "extern": false
   },
   {
-   "text": "WOLFF & MÜLLER Holding GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/wolff-mueller-holding-gmbh-co-kg/",
+   "text": "Drees & Sommer",
+   "url": "https://www.ingenieur.de/firmenprofile/drees-sommer/",
    "extern": false
   },
   {
-   "text": "Bürkert Fluid Control Systems",
-   "url": "https://www.ingenieur.de/firmenprofile/buerkert-fluid-control-systems/",
+   "text": "ALTANA AG",
+   "url": "https://www.ingenieur.de/firmenprofile/altana-ag/",
    "extern": false
   },
   {
-   "text": "maxon motor gmbh",
-   "url": "https://www.ingenieur.de/firmenprofile/maxon-motor-gmbh/",
+   "text": "Jungheinrich AG",
+   "url": "https://www.ingenieur.de/firmenprofile/jungheinrich-ag/",
    "extern": false
   },
   {
-   "text": "HENSOLDT",
-   "url": "https://www.ingenieur.de/firmenprofile/hensoldt/",
+   "text": "Rheinmetall",
+   "url": "https://www.ingenieur.de/firmenprofile/rheinmetall/",
    "extern": false
   },
   {
-   "text": "HARIBO Deutschland",
-   "url": "https://www.ingenieur.de/firmenprofile/haribo-deutschland/",
-   "extern": false
-  },
-  {
-   "text": "ATP architekten ingenieure",
-   "url": "https://www.ingenieur.de/firmenprofile/atp-architekten-ingenieure/",
+   "text": "AutoVision – Der Personaldienstleister GmbH & Co. OHG",
+   "url": "https://www.ingenieur.de/firmenprofile/autovision-der-personaldienstleister-gmbh-co-ohg/",
    "extern": false
   }
  ],
