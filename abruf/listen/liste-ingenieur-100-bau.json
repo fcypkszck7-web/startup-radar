@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-26",
+ "abgerufen": "2026-12-27",
  "koepfe": [
   "Top Beiträge",
+  "2000 °C in 0,5 Sekunden: Forscher jagen Strom durch Windrad-Schrott und gewinnen Rohstoffe",
   "40 m lang, 540 t schwer: So funktioniert die größte aktive Dampflok der Welt",
   "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
   "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
   "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
-  "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
+  "2000 °C in 0,5 Sekunden: Forscher jagen Strom durch Windrad-Schrott und gewinnen Rohstoffe",
   "40 m lang, 540 t schwer: So funktioniert die größte aktive Dampflok der Welt",
   "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
   "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
-  "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -56,6 +56,16 @@
   {
    "text": "Digitalisierung Bau",
    "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Werkstoffe",
+   "url": "https://www.ingenieur.de/werkstoffe/",
+   "extern": false
+  },
+  {
+   "text": "2000 °C in 0,5 Sekunden: Forscher jagen Strom durch Windrad-Schrott und gewinnen Rohstoffe",
+   "url": "https://www.ingenieur.de/2000-c-in-05-sekunden-forscher-jagen-strom-durch-windrad-schrott-und-gewinnen-rohstoffe-098bbae2-fe3f-45c9-8da4-0689dacd9def/",
    "extern": false
   },
   {
@@ -96,16 +106,6 @@
   {
    "text": "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
    "url": "https://www.ingenieur.de/100-m-durchs-eis-deutsche-forscher-proben-die-suche-nach-ausserirdischem-leben-950c6d5f-df07-4f40-899a-54b5a797f68f/",
-   "extern": false
-  },
-  {
-   "text": "Chemie und Umwelt",
-   "url": "https://www.ingenieur.de/chemie-und-umwelt/",
-   "extern": false
-  },
-  {
-   "text": "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
-   "url": "https://www.ingenieur.de/die-eu-will-pfas-in-chips-batterien-und-elektrolyseuren-verbieten-077972b6-31d4-437f-bf0e-32c15b746b5c/",
    "extern": false
   },
   {
@@ -194,28 +194,8 @@
    "extern": true
   },
   {
-   "text": "mehr zu Geschäftsbereichsleitung (w/m/d) Straßenplanung und Straßenentwurf – Außenstelle Hagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/geschaeftsbereichsleitung-w-m-d-strassenplanung-und-strassenentwurf-aussenstelle-hagen-065091545?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Verstärkung für technische Projekte im Bereich Engineering und IT (m/w/d) bei RHEINMETALL AG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/verstaerkung-fuer-technische-projekte-im-bereich-engineering-und-it-m-w-d-064616049?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Ingenieur*in Fachrichtung Bauingenieurwesen (3. Qualifikationsebene) (w/m/d) bei Landeshauptstadt München (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/ingenieur-in-fachrichtung-bauingenieurwesen-3-qualifikationsebene-w-m-d-065284393?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
    "text": "mehr zu Electrical, Instrumentation and Automation Project Engineer (m/w/d) bei Cargill Deutschland GmbH (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/electrical-instrumentation-and-automation-project-engineer-m-w-d-064908616?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Bauingenieurin (w/m/d) für die Projektleitung Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/bauingenieurin-w-m-d-fuer-die-projektleitung-konstruktiver-ingenieurbau-064825188?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -294,6 +274,26 @@
    "extern": true
   },
   {
+   "text": "mehr zu Architekt/in / Bautechniker/in im Hochbau (w/m/i) bei Stadt Bühl (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/architekt-in-bautechniker-in-im-hochbau-w-m-i-065321165?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Site Construction Manager – Offshore Platform (m/f/d) bei TenneT (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/site-construction-manager-offshore-platform-m-f-d-064855323?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleitung / Bauleitung im kommunalen Tiefbau (m/w/x) bei Sweco GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleitung-bauleitung-im-kommunalen-tiefbau-m-w-x-064859672?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Produktverantwortlicher (w/m/d) Software Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/produktverantwortlicher-w-m-d-software-konstruktiver-ingenieurbau-065020667?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
    "text": "Digitalisierung Bau",
    "url": "https://www.ingenieur.de/digitalisierung-bau/",
    "extern": false
@@ -311,6 +311,16 @@
   {
    "text": "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
    "url": "https://www.ingenieur.de/sie-ist-nur-23-cm-gross-und-sucht-selbststaendig-nach-rissen-in-bruecken-ddacd0fe-df20-4f24-b92c-bb415f1f5a7d/",
+   "extern": false
+  },
+  {
+   "text": "Werkstoffe",
+   "url": "https://www.ingenieur.de/werkstoffe/",
+   "extern": false
+  },
+  {
+   "text": "2000 °C in 0,5 Sekunden: Forscher jagen Strom durch Windrad-Schrott und gewinnen Rohstoffe",
+   "url": "https://www.ingenieur.de/2000-c-in-05-sekunden-forscher-jagen-strom-durch-windrad-schrott-und-gewinnen-rohstoffe-098bbae2-fe3f-45c9-8da4-0689dacd9def/",
    "extern": false
   },
   {
@@ -341,16 +351,6 @@
   {
    "text": "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
    "url": "https://www.ingenieur.de/aegypten-baut-einen-neuen-nil-durch-die-wueste-doch-es-gibt-ein-problem-4b28501d-3f99-4d44-94ab-9f8bf0585020/",
-   "extern": false
-  },
-  {
-   "text": "Raumfahrt",
-   "url": "https://www.ingenieur.de/raumfahrt/",
-   "extern": false
-  },
-  {
-   "text": "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
-   "url": "https://www.ingenieur.de/100-m-durchs-eis-deutsche-forscher-proben-die-suche-nach-ausserirdischem-leben-950c6d5f-df07-4f40-899a-54b5a797f68f/",
    "extern": false
   },
   {
@@ -399,63 +399,63 @@
    "extern": false
   },
   {
-   "text": "WOLFF & MÜLLER Holding GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/wolff-mueller-holding-gmbh-co-kg/",
+   "text": "Freudenberg Sealing Technologies GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/freudenberg-sealing-technologies-gmbh-co-kg/",
    "extern": false
   },
   {
-   "text": "PLANFRED GMBH",
-   "url": "https://www.ingenieur.de/firmenprofile/planfred-gmbh/",
+   "text": "Mooser EMC Technik GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/mooser-emc-technik-gmbh/",
    "extern": false
   },
   {
-   "text": "BG ETEM Energie Textil Elektro Medienerzeugnisse",
-   "url": "https://www.ingenieur.de/firmenprofile/bg-etem-energie-textil-elektro-medienerzeugnisse/",
+   "text": "HAIX Schuhe Produktions und Vertriebs GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/haix-schuhe-produktions-und-vertriebs-gmbh/",
    "extern": false
   },
   {
-   "text": "Flex Automotive GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/flex-automotive-gmbh/",
+   "text": "maxon motor gmbh",
+   "url": "https://www.ingenieur.de/firmenprofile/maxon-motor-gmbh/",
    "extern": false
   },
   {
-   "text": "Brose Gruppe",
-   "url": "https://www.ingenieur.de/firmenprofile/brose-gruppe/",
+   "text": "NUKEM Technologies Engineering Services GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/nukem-technologies-engineering-services-gmbh/",
    "extern": false
   },
   {
-   "text": "ASML Berlin GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/asml-berlin-gmbh/",
+   "text": "AUGUST STORCK KG",
+   "url": "https://www.ingenieur.de/firmenprofile/august-storck-kg/",
    "extern": false
   },
   {
-   "text": "CADFEM Germany",
-   "url": "https://www.ingenieur.de/firmenprofile/cadfem-germany/",
+   "text": "telent GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/telent-gmbh/",
    "extern": false
   },
   {
-   "text": "Drees & Sommer",
-   "url": "https://www.ingenieur.de/firmenprofile/drees-sommer/",
+   "text": "Capgemini Engineering",
+   "url": "https://www.ingenieur.de/firmenprofile/capgemini-engineering/",
    "extern": false
   },
   {
-   "text": "ALTANA AG",
-   "url": "https://www.ingenieur.de/firmenprofile/altana-ag/",
+   "text": "Comsol Multiphysics GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/comsol-multiphysics-gmbh/",
    "extern": false
   },
   {
-   "text": "Jungheinrich AG",
-   "url": "https://www.ingenieur.de/firmenprofile/jungheinrich-ag/",
+   "text": "Torqeedo GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/torqeedo-gmbh/",
    "extern": false
   },
   {
-   "text": "Rheinmetall",
-   "url": "https://www.ingenieur.de/firmenprofile/rheinmetall/",
+   "text": "Begra Lagertechnik GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/begra-lagertechnik-gmbh/",
    "extern": false
   },
   {
-   "text": "AutoVision – Der Personaldienstleister GmbH & Co. OHG",
-   "url": "https://www.ingenieur.de/firmenprofile/autovision-der-personaldienstleister-gmbh-co-ohg/",
+   "text": "Bundesamt für Bauwesen und Raumordnung",
+   "url": "https://www.ingenieur.de/firmenprofile/bundesamt-fuer-bauwesen-und-raumordnung/",
    "extern": false
   }
  ],

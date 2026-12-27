@@ -1,28 +1,5 @@
 [
  {
-  "titel": "Winter Funland - Day 21",
-  "start": "2026-12-25",
-  "ende": "2026-12-25",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-25|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "Winter Funland - Day 22",
   "start": "2026-12-26",
   "ende": "2026-12-26",
@@ -898,27 +875,27 @@
   "entscheidung": ""
  },
  {
-  "titel": "Pixel Zoo Ocean - eine immersive Reise durch den Ozean",
+  "titel": "Start?Zuschuss!",
   "start": "2027-01-10",
   "ende": "2027-01-10",
-  "ort": "llwirkergasse 4, Regensburg",
+  "ort": "",
   "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/616228",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
   "veranstalter": "",
-  "kurz": "",
+  "kurz": "Wettbewerb, 25.11.2026 bis 10.01.2027 (Fristende)",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616228",
+  "schluessel": "2027-01-10|digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
   "quellen": [
-   "regensburg-wirtschaft"
+   "dgo-termine"
   ],
-  "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
+  "zuerst_gesehen": "2026-11-19",
+  "erfasst_als": "bau-2027",
   "entscheidung": ""
  },
  {
@@ -942,30 +919,6 @@
    "techbase-events"
   ],
   "zuerst_gesehen": "2026-11-28",
-  "erfasst_als": "bau-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Start?Zuschuss!",
-  "start": "2027-01-10",
-  "ende": "2027-01-10",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
-  "veranstalter": "",
-  "kurz": "Wettbewerb, 25.11.2026 bis 10.01.2027 (Fristende)",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-11-19",
   "erfasst_als": "bau-2027",
   "entscheidung": ""
  },
@@ -3219,7 +3172,7 @@
   "ende": "2027-01-15",
   "ort": "Startup Camp India",
   "land": "",
-  "online": false,
+  "online": true,
   "url": "https://www.startupticker.ch/en/events/deadline-digital-heath-lab-day-call-for-health-startups",
   "veranstalter": "",
   "kurz": "",
@@ -3245,7 +3198,7 @@
   "ende": "2027-01-15",
   "ort": "Startup Camp India",
   "land": "",
-  "online": false,
+  "online": true,
   "url": "https://www.startupticker.ch/en/events/deadline-future-of-health-grant",
   "veranstalter": "",
   "kurz": "",
@@ -4468,6 +4421,33 @@
   "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
  },
  {
+  "titel": "Aufzeichnung: Leistungselektronik für solare Dachanlagen planen",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-leistungselektronik-fuer-solare-dachanlagen-planen",
+  "veranstalter": "Gentner Events",
+  "kurz": "Perfekt abgestimmt zur optimalen Solaranlage: Im Webinar erfahren Sie, wie moderne Leistungselektronik und Speicherlösungen effizient geplant und nahtlos integriert werden.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Dach & Gebäudehülle"
+  ],
+  "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-leistungselektronik-fuer-solare-dachanlagen-planen",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-27",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Aufzeichnung: Solaranlagen an Trapezblechfassaden montieren",
   "start": "2027-01-20",
   "ende": "2027-01-20",
@@ -5108,30 +5088,6 @@
   "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
   "land": "",
   "online": true,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
-  "veranstalter": "",
-  "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": "baumag-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Patent- und Markensprechtage 2027",
-  "start": "2027-01-20",
-  "ende": "2027-01-20",
-  "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
-  "land": "",
-  "online": true,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
   "veranstalter": "",
   "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
@@ -5144,6 +5100,30 @@
   "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
   "quellen": [
    "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": "baumag-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Patent- und Markensprechtage 2027",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
+  "land": "",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
+  "veranstalter": "",
+  "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
+  "quellen": [
+   "techbase-events"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "baumag-2027",
@@ -5181,30 +5161,6 @@
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
-  "veranstalter": "",
-  "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-08",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
-  "start": "2027-01-20",
-  "ende": "2027-01-20",
-  "ort": "",
-  "land": "",
-  "online": true,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
   "veranstalter": "",
   "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
@@ -5217,6 +5173,30 @@
   "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
   "quellen": [
    "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-08",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
+  "veranstalter": "",
+  "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
+  "quellen": [
+   "techbase-events"
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
@@ -6217,54 +6197,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Ausstellung \"gefährdet leben. Queere Menschen 1933-1945\"",
-  "start": "2027-01-24",
-  "ende": "2027-01-24",
-  "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622576",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622576",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Gefährdet leben. Queere Menschen 1933–1945",
-  "start": "2027-01-24",
-  "ende": "2027-01-24",
-  "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622130",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622130",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Grüne Woche 2027",
   "start": "2027-01-24",
   "ende": "2027-01-24",
@@ -7218,30 +7150,6 @@
   "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
   "land": "",
   "online": true,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
-  "veranstalter": "",
-  "kurz": "TechBase Neujahrsfest 2027",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-28|techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": "budma-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "New Year – New Connections: Das TechBase Neujahrsfest 2027",
-  "start": "2027-01-28",
-  "ende": "2027-01-28",
-  "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
-  "land": "",
-  "online": true,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
   "veranstalter": "",
   "kurz": "TechBase Neujahrsfest 2027",
@@ -7254,6 +7162,30 @@
   "schluessel": "2027-01-28|digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
   "quellen": [
    "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": "budma-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "New Year – New Connections: Das TechBase Neujahrsfest 2027",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
+  "land": "",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
+  "veranstalter": "",
+  "kurz": "TechBase Neujahrsfest 2027",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-28|techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
+  "quellen": [
+   "techbase-events"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "budma-2027",
@@ -8068,32 +8000,6 @@
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
-  "veranstalter": "",
-  "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-03|techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": "bouwbeurs-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Tiger der TechBase – Winter 2027",
-  "start": "2027-02-03",
-  "ende": "2027-02-03",
-  "ort": "",
-  "land": "",
-  "online": true,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
   "veranstalter": "",
   "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
@@ -8108,6 +8014,32 @@
   "schluessel": "2027-02-03|digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
   "quellen": [
    "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-07",
+  "erfasst_als": "bouwbeurs-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Tiger der TechBase – Winter 2027",
+  "start": "2027-02-03",
+  "ende": "2027-02-03",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
+  "veranstalter": "",
+  "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-03|techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
+  "quellen": [
+   "techbase-events"
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": "bouwbeurs-2027",
@@ -11023,30 +10955,6 @@
   "ort": "",
   "land": "",
   "online": false,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
-  "veranstalter": "",
-  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-03|techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-19",
-  "erfasst_als": "spaetschicht-goes-ikea-2027",
-  "entscheidung": "schon erfasst: spaetschicht-goes-ikea-2027"
- },
- {
-  "titel": "Spätschicht goes Ikea",
-  "start": "2027-03-03",
-  "ende": "2027-03-03",
-  "ort": "",
-  "land": "",
-  "online": false,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
   "veranstalter": "",
   "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
@@ -11063,6 +10971,30 @@
   "zuerst_gesehen": "2026-12-19",
   "erfasst_als": "spaetschicht-goes-ikea-2027",
   "entscheidung": "aufgenommen: spaetschicht-goes-ikea-2027"
+ },
+ {
+  "titel": "Spätschicht goes Ikea",
+  "start": "2027-03-03",
+  "ende": "2027-03-03",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
+  "veranstalter": "",
+  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-03|techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
+  "quellen": [
+   "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": "spaetschicht-goes-ikea-2027",
+  "entscheidung": "schon erfasst: spaetschicht-goes-ikea-2027"
  },
  {
   "titel": "32. Leipziger Fachseminar",
@@ -12742,30 +12674,6 @@
   "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
-  "veranstalter": "",
-  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-16|techbase.de/news-termine/events-termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Seminar: Von der Idee zum Produkt",
-  "start": "2027-03-16",
-  "ende": "2027-03-16",
-  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
-  "land": "",
-  "online": false,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
   "veranstalter": "",
   "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
@@ -12782,6 +12690,30 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
   "entscheidung": "aufgenommen: seminar-von-der-idee-zum-produkt-2027"
+ },
+ {
+  "titel": "Seminar: Von der Idee zum Produkt",
+  "start": "2027-03-16",
+  "ende": "2027-03-16",
+  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
+  "veranstalter": "",
+  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-16|techbase.de/news-termine/events-termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
+  "quellen": [
+   "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-11-06",
+  "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
+  "entscheidung": ""
  },
  {
   "titel": "UnternehmerSchule Regensburg",
