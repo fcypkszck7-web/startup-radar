@@ -1510,7 +1510,8 @@
    "region": "Europa",
    "typ": "Messegelände",
    "url": "https://www.excel.london/visitor/whats-on",
-   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events; seit 16.12.2026 HTTP 403, letzte Ergebnisse vom 15.12.2026 – wichtige Messen per Websuche prüfen"
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events; seit 16.12.2026 dauerhaft HTTP 403 (Zugriff gesperrt), deshalb deaktiviert – wichtige Messen in London per Websuche prüfen",
+   "aktiv": false
   },
   {
    "id": "messe-nec",

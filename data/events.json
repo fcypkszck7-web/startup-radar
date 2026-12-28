@@ -17946,7 +17946,7 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Vortrag & Webinar",
-  "archiv": false
+  "archiv": true
  },
  {
   "id": "fruehstuecks-talk-netzanschlusspaket-2026",
@@ -17988,7 +17988,7 @@
   "gesamt": 3.8,
   "prioritaet": "B",
   "kategorie": "Vortrag & Webinar",
-  "archiv": false
+  "archiv": true
  },
  {
   "id": "businessplan-wettbewerb-2027-q-a-session-phase-1-2027",
@@ -18079,7 +18079,7 @@
  },
  {
   "status": "geschätzt",
-  "geprueft": "2026-12-21",
+  "geprueft": "2026-12-28",
   "herkunft": "websuche",
   "scores": {
    "relevanz": 2,
@@ -18144,7 +18144,7 @@
    "Aussteller"
   ],
   "quelle": "https://bau-muenchen.com/en/trade-fair/program/futurelabandstartups/",
-  "geprueft": "2026-12-21",
+  "geprueft": "2026-12-28",
   "rubrik": "de",
   "scores": {
    "relevanz": 5,
@@ -18916,6 +18916,50 @@
   "archiv": false
  },
  {
+  "id": "ringvorlesung-entrepreneurship-intrapreneurship-gruendungser-2027",
+  "name": "Ringvorlesung “Entrepreneurship” – Intrapreneurship & Gründungserfahrungen",
+  "format": "Vortrag",
+  "veranstalter": "Universität Stuttgart (ENI und TRACES)",
+  "ort": "Universität Stuttgart, Pfaffenwaldring 57, Stuttgart",
+  "land": "DE",
+  "region": "Baden-Württemberg",
+  "rubrik": "de",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Ringvorlesung: Innovation in etablierten Unternehmen und Gründungserfahrungen aus Start-ups",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.startup-region-stuttgart.de/termine/ringvorlesung-entrepreneurship-intrapreneurship-gruendungserfahrungen/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:startup-region-stuttgart",
+  "geo": [
+   48.7758,
+   9.1829
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "aeco-hackathon-bau-2027",
   "name": "AECO Hackathon @BAU 2027",
   "format": "Hackathon",
@@ -19091,6 +19135,50 @@
   "geo": [
    50.7753,
    6.0839
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Netzwerk",
+  "archiv": false
+ },
+ {
+  "id": "networking-caf-croissant-2027",
+  "name": "Networking Café+Croissant",
+  "format": "Netzwerktreffen",
+  "veranstalter": "FONGIT",
+  "ort": "FONGIT, Plan-les-Ouates (Genf)",
+  "land": "CH",
+  "region": "Schweiz (Genf)",
+  "rubrik": "noneu",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Netzwerkfrühstück der Genfer Start-up-Szene",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.startupticker.ch/en/events/networking-cafe-croissant",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:startupticker",
+  "geo": [
+   46.2044,
+   6.1432
   ],
   "gesamt": 2.7,
   "prioritaet": "C",
@@ -19318,6 +19406,48 @@
   "gesamt": 3.3,
   "prioritaet": "B",
   "kategorie": "Sonstiges",
+  "archiv": false
+ },
+ {
+  "format": "Webinar",
+  "veranstalter": "IHK Magdeburg",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "turnus": "",
+  "zeitraum": "13:00–15:00 Uhr",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "Unternehmen",
+  "fokus": "Überblick über anstehende Änderungen im Energierecht für Unternehmen",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 4,
+   "aufwand": 5,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.ihk.de/magdeburg/unternehmensinteressen/energie/energiepolitik/webinare-2027-7249730",
+  "geprueft": "2026-12-28",
+  "herkunft": "",
+  "id": "ihk-magdeburg-energierechtlicher-ausblick-2027",
+  "name": "Webinar: Energierechtlicher Ausblick 2027+",
+  "geo": null,
+  "online": true,
+  "gesamt": 3.4,
+  "prioritaet": "B",
+  "kategorie": "Vortrag & Webinar",
   "archiv": false
  },
  {
@@ -20470,6 +20600,50 @@
   "archiv": false
  },
  {
+  "id": "ringvorlesung-entrepreneurship-innovation-in-mobility-gruend-2027",
+  "name": "Ringvorlesung “Entrepreneurship” – Innovation in Mobility & Gründungserfahrungen",
+  "format": "Vortrag",
+  "veranstalter": "Universität Stuttgart (ENI und TRACES)",
+  "ort": "Universität Stuttgart, Pfaffenwaldring 57, Stuttgart",
+  "land": "DE",
+  "region": "Baden-Württemberg",
+  "rubrik": "de",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Ringvorlesung: Innovationen im Mobilitätssektor und Gründungserfahrungen",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.startup-region-stuttgart.de/termine/ringvorlesung-entrepreneurship-innovation-in-mobility-gruendungserfahrungen/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:startup-region-stuttgart",
+  "geo": [
+   48.7758,
+   9.1829
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "webinar-sunenergy-xt-neue-powerbox-von-balkonsolar-zur-dreip-2027",
   "name": "Webinar: Sunenergy XT neue Powerbox: Von Balkonsolar zur dreiphasigen Energiezentrale",
   "format": "Webinar",
@@ -20589,7 +20763,7 @@
    "verlaesslichkeit": 3
   },
   "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_building-construction.html",
-  "geprueft": "2026-11-04",
+  "geprueft": "2026-12-28",
   "herkunft": "abruf:eventseye",
   "geo": [
    47.0502,
@@ -21161,7 +21335,7 @@
    "verlaesslichkeit": 4
   },
   "quelle": "https://www.showsbee.com/fairs/81560-BUDMA-2027.html",
-  "geprueft": "2026-11-04",
+  "geprueft": "2026-12-28",
   "herkunft": "recherche:europa",
   "geo": [
    52.3962,
@@ -21170,6 +21344,50 @@
   "gesamt": 2.9,
   "prioritaet": "C",
   "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "deep-tech-investor-summit-beyond-the-inflection-point-2027",
+  "name": "Deep Tech Investor Summit: Beyond the inflection point",
+  "format": "Konferenz",
+  "veranstalter": "Startupticker.ch – Events",
+  "ort": "ETH Zürich, Zürich",
+  "land": "CH",
+  "region": "Schweiz (Zürich)",
+  "rubrik": "noneu",
+  "start": "2027-01-26",
+  "ende": "2027-01-26",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Investorengipfel zu Deep-Tech-Finanzierung",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.startupticker.ch/en/events/deep-tech-investor-summit-beyond-the-inflection-point",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:startupticker",
+  "geo": [
+   47.3769,
+   8.5417
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
   "archiv": false
  },
  {
@@ -21470,7 +21688,7 @@
    "verlaesslichkeit": 3
   },
   "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-han.html",
-  "geprueft": "2026-12-01",
+  "geprueft": "2026-12-28",
   "herkunft": "abruf:eventseye",
   "geo": [
    47.3769,
@@ -21547,7 +21765,7 @@
    "Besuch"
   ],
   "quelle": "https://fierabolzano.it/en/klimahouse/future-hub",
-  "geprueft": "2026-10-28",
+  "geprueft": "2026-12-28",
   "scores": {
    "relevanz": 4,
    "zugang": 4,
@@ -21568,6 +21786,51 @@
    "Bau & Immobilien",
    "Material & Kreislauf"
   ]
+ },
+ {
+  "id": "ringvorlesung-entrepreneurship-ai-in-action-partnerships-for-2027",
+  "name": "Ringvorlesung “Entrepreneurship” – AI in Action – Partnerships for Innovation & Gründungserfahrungen",
+  "format": "Vortrag",
+  "veranstalter": "Universität Stuttgart (ENI und TRACES)",
+  "ort": "Universität Stuttgart, Pfaffenwaldring 57, Stuttgart",
+  "land": "DE",
+  "region": "Baden-Württemberg",
+  "rubrik": "de",
+  "start": "2027-01-27",
+  "ende": "2027-01-27",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Ringvorlesung: KI-Innovation durch Partnerschaften von Unternehmen und Start-ups",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation",
+   "Software, KI & Daten"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.startup-region-stuttgart.de/termine/ringvorlesung-entrepreneurship-ai-in-action-partnerships-for-innovation-gruendungserfahrungen/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:startup-region-stuttgart",
+  "geo": [
+   48.7758,
+   9.1829
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
  },
  {
   "land": "DE",
@@ -21791,7 +22054,7 @@
   "name": "all about automation Berlin 2027",
   "format": "Regionale Fachmesse",
   "veranstalter": "laut Messeverzeichnis",
-  "ort": "The Station Berlin, Berlin",
+  "ort": "STATION Berlin, Luckenwalder Straße 4–6, Berlin",
   "land": "DE",
   "region": "Berlin",
   "rubrik": "de",
@@ -21799,7 +22062,7 @@
   "ende": "2027-01-28",
   "turnus": "jährlich",
   "zeitraum": "",
-  "status": "geschätzt",
+  "status": "bestätigt",
   "anmeldeschluss": null,
   "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
   "kosten": "",
@@ -21819,8 +22082,8 @@
    "aufwand": 1,
    "verlaesslichkeit": 3
   },
-  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
-  "geprueft": "2026-12-01",
+  "quelle": "https://www.allaboutautomation.de/en/berlin/",
+  "geprueft": "2026-12-28",
   "herkunft": "abruf:eventseye",
   "geo": [
    52.52,
@@ -22228,6 +22491,49 @@
   "archiv": false
  },
  {
+  "format": "Webinar",
+  "veranstalter": "IHK Magdeburg",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "turnus": "",
+  "zeitraum": "13:00–15:00 Uhr",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "Unternehmen",
+  "fokus": "Umsetzung und Beantragung des Industriestrompreises",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 4,
+   "aufwand": 5,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.ihk.de/magdeburg/unternehmensinteressen/energie/energiepolitik/webinare-2027-7249730",
+  "geprueft": "2026-12-28",
+  "herkunft": "",
+  "id": "ihk-magdeburg-industriestrompreis-2027",
+  "name": "Webinar: Industriestrompreis – Umsetzung, Antragstellung und Gegenleistungen",
+  "geo": null,
+  "online": true,
+  "gesamt": 3.4,
+  "prioritaet": "B",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "35-bayerischer-ingenieuretag-2027",
   "name": "35. Bayerischer Ingenieuretag",
   "format": "Branchentreff",
@@ -22630,6 +22936,48 @@
   "archiv": false
  },
  {
+  "format": "Webinar",
+  "veranstalter": "Rödl & Partner",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-02-02",
+  "ende": "2027-02-02",
+  "turnus": "",
+  "zeitraum": "10:00–12:00 Uhr",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "190 € zzgl. MwSt. (ermäßigt für Netzwerkmitglieder)",
+  "zielgruppe": "Netzbetreiber",
+  "fokus": "Quartalsüberblick zu Regulierung, Gasnetz-Transformation und Netzinfrastruktur",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 4,
+   "aufwand": 5,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.roedl.com/events/netzwerk-regulierte-netze-ersten-quartal-webinar/",
+  "geprueft": "2026-12-28",
+  "herkunft": "",
+  "id": "roedl-netzwerk-regulierte-netze-q1-2027",
+  "name": "Webinar: Regulierung, Netzwirtschaft und Energierecht im 1. Quartal 2027",
+  "geo": null,
+  "online": true,
+  "gesamt": 3.4,
+  "prioritaet": "B",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "techarena-2027",
   "name": "TechARENA 2027",
   "format": "Konferenz",
@@ -22763,6 +23111,49 @@
   "archiv": false
  },
  {
+  "id": "co-transportinfrastruktur-in-bayern-einblicke-in-die-planung-2027",
+  "name": "CO₂-Transportinfrastruktur in Bayern: Einblicke in die Planungen für Deutschland und Bayern",
+  "format": "Webinar",
+  "veranstalter": "Bayern Innovativ",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-02-04",
+  "ende": "2027-02-04",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Planungen zur CO₂-Transportinfrastruktur in Deutschland und Bayern",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Material & Kreislauf"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastruktur-in-bayern-einblicke-in-die-planungen-fuer-deutschland-und-bayern/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:bayern-innovativ",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "community-after-work-beer-februar-2027",
   "name": "Community After Work Beer Februar 2027",
   "format": "Netzwerktreffen",
@@ -22800,6 +23191,51 @@
   "geo": [
    48.3069,
    14.2858
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Netzwerk",
+  "archiv": false
+ },
+ {
+  "id": "founders-circle-next-gen-industrial-tech-2027",
+  "name": "Founders Circle \"Next-Gen Industrial Tech\"",
+  "format": "Netzwerktreffen",
+  "veranstalter": "BayStartUP",
+  "ort": "Experience Center, Werksviertel, München",
+  "land": "DE",
+  "region": "Bayern (Oberbayern)",
+  "rubrik": "de",
+  "start": "2027-02-04",
+  "ende": "2027-02-04",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Austausch von Gründerteams und Unternehmen zu Industrietechnologien",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058?no_cache=1",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:baystartup",
+  "geo": [
+   48.1374,
+   11.5755
   ],
   "gesamt": 2.7,
   "prioritaet": "C",
@@ -23069,6 +23505,50 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Netzwerk",
+  "archiv": false
+ },
+ {
+  "id": "ideenpitch-mittelfranken-ihk-nuernberg-und-anders-gruenden-2027",
+  "name": "IdeenPitch Mittelfranken - IHK Nürnberg und ANDERS GRÜNDEN",
+  "format": "Pitch-Wettbewerb",
+  "veranstalter": "IHK Nürnberg, ANDERS GRÜNDEN und BayStartUP",
+  "ort": "Marktvorstehersaal, Nürnberg",
+  "land": "DE",
+  "region": "Bayern (Mittelfranken)",
+  "rubrik": "de",
+  "start": "2027-02-10",
+  "ende": "2027-02-10",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Pitch-Abend für Gründungsideen in Mittelfranken",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.baystartup.de/termine/detailview/event-7a4f64f371c74c3a8cdd35f5ad37b1d4?no_cache=1",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:baystartup",
+  "geo": [
+   49.4521,
+   11.0767
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Pitch & Demo Day",
   "archiv": false
  },
  {
@@ -24019,6 +24499,51 @@
   "archiv": false
  },
  {
+  "format": "Lehrgang",
+  "veranstalter": "Dachdecker-Zentrum Hessen",
+  "ort": "Dachdecker-Zentrum Hessen, Waldhäuser Weg 19, Weilburg",
+  "land": "DE",
+  "region": "Hessen",
+  "rubrik": "de",
+  "start": "2027-02-23",
+  "ende": "2027-02-24",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Sachkundelehrgang für Arbeiten mit asbesthaltigen Materialien im Dachdeckerhandwerk",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Handwerk",
+   "Dach & Gebäudehülle"
+  ],
+  "scores": {
+   "relevanz": 3,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.hessendach.de/termine-seminare.html",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:hessendach",
+  "id": "trgs-lehrgang-mit-pruefung-anlage-4c-2027",
+  "name": "TRGS-Lehrgang mit Prüfung nach Anlage 4C",
+  "geo": [
+   50.484,
+   8.262
+  ],
+  "gesamt": 2.9,
+  "prioritaet": "C",
+  "kategorie": "Sonstiges",
+  "archiv": false
+ },
+ {
   "id": "13-landshuter-leichtbau-colloquium-2027",
   "name": "13. Landshuter Leichtbau-Colloquium",
   "format": "Fachtagung",
@@ -24290,6 +24815,52 @@
   "archiv": false
  },
  {
+  "veranstalter": "ROCKWOOL",
+  "land": "DE",
+  "rubrik": "de",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "Dachdecker, Planer",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "herkunft": "",
+  "id": "rockwool-forum-treffpunkt-dach-muenster-kamp-lintfort-2027",
+  "name": "ROCKWOOL Forum Treffpunkt Dach Münster / Kamp-Lintfort",
+  "format": "Fachtagung",
+  "ort": "Factory Hotel, Münster",
+  "region": "Nordrhein-Westfalen",
+  "start": "2027-02-24",
+  "ende": "2027-02-25",
+  "fokus": "Herstellerforum zu Flach- und Steildach: PV auf und im Dach, Gründach mit PV, Abdichtung, Befestigung, Absturzsicherung (zwei Termine in Münster und Kamp-Lintfort)",
+  "branchen": [
+   "Dach & Gebäudehülle",
+   "Energie & Solar",
+   "Handwerk"
+  ],
+  "scores": {
+   "relevanz": 4,
+   "zugang": 4,
+   "aufwand": 2,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.rockwool.com/siteassets/rw-d/weitere-downloads/rockwool-forum/rockwool-forum-treffpunkt-dach-muenster-kamp-lintfort-programm_24-25022027.pdf",
+  "geo": [
+   51.9607,
+   7.6261
+  ],
+  "gesamt": 3.6,
+  "prioritaet": "B",
+  "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
   "id": "tag-der-forschung-thd-2027",
   "name": "14. Tag der Forschung der TH Deggendorf",
   "format": "Forschungstag mit Postern, Science Slam und Workshops",
@@ -24464,6 +25035,48 @@
   "gesamt": 1.8,
   "prioritaet": "C",
   "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "format": "Webinar",
+  "veranstalter": "IHK Magdeburg",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-02-25",
+  "ende": "2027-02-25",
+  "turnus": "",
+  "zeitraum": "13:00–15:00 Uhr",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "Unternehmen",
+  "fokus": "Was die Reform der Stromnetzentgelte für Unternehmen bedeutet",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 4,
+   "aufwand": 5,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.ihk.de/magdeburg/unternehmensinteressen/energie/energiepolitik/webinare-2027-7249730",
+  "geprueft": "2026-12-28",
+  "herkunft": "",
+  "id": "ihk-magdeburg-reform-stromnetzentgelte-2027",
+  "name": "Webinar: Reform der Stromnetzentgelte",
+  "geo": null,
+  "online": true,
+  "gesamt": 3.4,
+  "prioritaet": "B",
+  "kategorie": "Vortrag & Webinar",
   "archiv": false
  },
  {
@@ -25591,6 +26204,52 @@
   "archiv": false
  },
  {
+  "format": "Seminar",
+  "veranstalter": "Dachdecker-Zentrum Hessen",
+  "ort": "Dachdecker-Zentrum Hessen, Waldhäuser Weg 19, Weilburg",
+  "land": "DE",
+  "region": "Hessen",
+  "rubrik": "de",
+  "start": "2027-03-08",
+  "ende": "2027-03-08",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Arbeitssicherheit: Rettung von Beschäftigten aus der Höhe auf Baustellen und Dächern",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Handwerk",
+   "Dach & Gebäudehülle",
+   "Bau & Immobilien"
+  ],
+  "scores": {
+   "relevanz": 3,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.hessendach.de/termine-seminare.html",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:hessendach",
+  "id": "rettung-aus-hoehergelegenen-arbeitsplaetzen-2027",
+  "name": "Rettung aus höhergelegenen Arbeitsplätzen auf Baustellen",
+  "geo": [
+   50.484,
+   8.262
+  ],
+  "gesamt": 2.9,
+  "prioritaet": "C",
+  "kategorie": "Workshop & Seminar",
+  "archiv": false
+ },
+ {
   "id": "pv-symposium-2027",
   "name": "42. PV-Symposium",
   "format": "Fachkonferenz",
@@ -26167,6 +26826,50 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Pitch & Demo Day",
+  "archiv": false
+ },
+ {
+  "veranstalter": "pro clima, Gutex, Velux und Nelskamp",
+  "land": "DE",
+  "rubrik": "de",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "Dachhandwerk und Planer",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "herkunft": "",
+  "id": "dach-praxis-2027-online",
+  "name": "Dach-Praxis 2027 (Online-Termin)",
+  "format": "Schulung",
+  "ort": "Online",
+  "region": "Online",
+  "start": "2027-03-11",
+  "ende": "2027-03-11",
+  "fokus": "Energetische Dachsanierung: Dämmung, Luftdichtheit, Dachfenster, PV, Anschlussdetails und sommerlicher Hitzeschutz (Präsenztermine vom 23.02. bis 09.03.2027 an mehreren Orten)",
+  "branchen": [
+   "Dach & Gebäudehülle",
+   "Handwerk",
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 4,
+   "zugang": 4,
+   "aufwand": 5,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.baulinks.de/webplugin/2026/1797.php4",
+  "geo": null,
+  "online": true,
+  "gesamt": 4.2,
+  "prioritaet": "A",
+  "kategorie": "Workshop & Seminar",
   "archiv": false
  },
  {
@@ -28001,6 +28704,52 @@
    "Software, KI & Daten",
    "Gründung & Innovation"
   ]
+ },
+ {
+  "format": "Seminar",
+  "veranstalter": "Dachdecker-Zentrum Hessen",
+  "ort": "Dachdecker-Zentrum Hessen, Waldhäuser Weg 19, Weilburg",
+  "land": "DE",
+  "region": "Hessen",
+  "rubrik": "de",
+  "start": "2027-04-05",
+  "ende": "2027-04-05",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Arbeitssicherheit: Rettung von Beschäftigten aus der Höhe auf Baustellen und Dächern",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Handwerk",
+   "Dach & Gebäudehülle",
+   "Bau & Immobilien"
+  ],
+  "scores": {
+   "relevanz": 3,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.hessendach.de/termine-seminare.html",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:hessendach",
+  "id": "rettung-aus-hoehergelegenen-arbeitsplaetzen-2027-0405",
+  "name": "Rettung aus höhergelegenen Arbeitsplätzen auf Baustellen",
+  "geo": [
+   50.484,
+   8.262
+  ],
+  "gesamt": 2.9,
+  "prioritaet": "C",
+  "kategorie": "Workshop & Seminar",
+  "archiv": false
  },
  {
   "id": "siliconpv-2027",
@@ -30236,6 +30985,51 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
+  "format": "Lehrgang",
+  "veranstalter": "Dachdecker-Zentrum Hessen",
+  "ort": "Dachdecker-Zentrum Hessen, Waldhäuser Weg 19, Weilburg",
+  "land": "DE",
+  "region": "Hessen",
+  "rubrik": "de",
+  "start": "2027-05-11",
+  "ende": "2027-05-12",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Sachkundelehrgang für Arbeiten mit asbesthaltigen Materialien im Dachdeckerhandwerk",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Handwerk",
+   "Dach & Gebäudehülle"
+  ],
+  "scores": {
+   "relevanz": 3,
+   "zugang": 3,
+   "aufwand": 2,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.hessendach.de/termine-seminare.html",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:hessendach",
+  "id": "trgs-lehrgang-mit-pruefung-anlage-4c-2027-0511",
+  "name": "TRGS-Lehrgang mit Prüfung nach Anlage 4C",
+  "geo": [
+   50.484,
+   8.262
+  ],
+  "gesamt": 2.9,
+  "prioritaet": "C",
+  "kategorie": "Sonstiges",
   "archiv": false
  },
  {
@@ -34361,6 +35155,50 @@
   "archiv": false
  },
  {
+  "id": "solarplaza-summit-nordics-pv-storage-2027",
+  "name": "Solarplaza Summit Nordics PV & Storage 2027",
+  "format": "Konferenz",
+  "veranstalter": "Solarplaza",
+  "ort": "Copenhagen Marriott Hotel, Kopenhagen",
+  "land": "DK",
+  "region": "Dänemark",
+  "rubrik": "eu",
+  "start": "2027-10-06",
+  "ende": "2027-10-06",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Photovoltaik und Speicher in den nordischen Märkten",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.solarplaza.com/event/solarplaza-summit-nordics/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:solarplaza-events",
+  "geo": [
+   55.6761,
+   12.5683
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
   "id": "smart-country-convention-2027",
   "name": "Smart Country Convention",
   "format": "Kongress",
@@ -35205,6 +36043,51 @@
   "geo": [
    48.3705,
    10.8978
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "warsaw-home-contract-2027",
+  "name": "Warsaw Home & Contract 2027",
+  "format": "Fachmesse",
+  "veranstalter": "Ptak Warsaw Expo",
+  "ort": "Ptak Warsaw Expo, Nadarzyn bei Warschau",
+  "land": "PL",
+  "region": "Polen",
+  "rubrik": "eu",
+  "start": "2027-10-27",
+  "ende": "2027-10-30",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Objekt- und Innenausbau: Böden, Wandbeläge, Fenster, Türen, Sanitär und Ausbaumaterialien",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Bau & Immobilien",
+   "Material & Kreislauf"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://warsawhome.eu/en/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:messe-ptak-warsaw",
+  "geo": [
+   52.2297,
+   21.0122
   ],
   "gesamt": 2.7,
   "prioritaet": "C",
@@ -37876,6 +38759,51 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "format": "Konferenz",
+  "veranstalter": "European Society for Composite Materials",
+  "ort": "Messe Dresden",
+  "land": "DE",
+  "region": "Sachsen",
+  "rubrik": "de",
+  "start": "2028-06-27",
+  "ende": "2028-06-30",
+  "turnus": "alle 2 Jahre",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Europäische Fachkonferenz zu Verbundwerkstoffen und Leichtbaustrukturen",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Material & Kreislauf",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 3
+  },
+  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_advanced-materials.html",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:eventseye",
+  "id": "eccm-2028",
+  "name": "ECCM 2028 – European Conference on Composite Materials",
+  "geo": [
+   51.0504,
+   13.7373
+  ],
+  "gesamt": 2.6,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
   "archiv": false
  }
 ]
