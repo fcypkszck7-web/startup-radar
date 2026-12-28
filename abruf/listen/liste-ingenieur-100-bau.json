@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-27",
+ "abgerufen": "2026-12-28",
  "koepfe": [
   "Top Beiträge",
-  "2000 °C in 0,5 Sekunden: Forscher jagen Strom durch Windrad-Schrott und gewinnen Rohstoffe",
-  "40 m lang, 540 t schwer: So funktioniert die größte aktive Dampflok der Welt",
-  "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
-  "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
-  "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
+  "Volltreffer beim ersten Versuch: Geologen entdecken weißen Wasserstoff",
+  "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+  "Archimedes: Diese Erfindungen prägen die Technik bis heute",
+  "Straßenbau ohne Walze: Wie Betonplatten aus dem Werk Baustellen verkürzen",
+  "Big Boy 4014 – so funktioniert die größte aktive Dampflok der Welt",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
-  "2000 °C in 0,5 Sekunden: Forscher jagen Strom durch Windrad-Schrott und gewinnen Rohstoffe",
-  "40 m lang, 540 t schwer: So funktioniert die größte aktive Dampflok der Welt",
-  "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
-  "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
+  "Volltreffer beim ersten Versuch: Geologen entdecken weißen Wasserstoff",
+  "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+  "Archimedes: Diese Erfindungen prägen die Technik bis heute",
+  "Straßenbau ohne Walze: Wie Betonplatten aus dem Werk Baustellen verkürzen",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -59,23 +59,13 @@
    "extern": false
   },
   {
-   "text": "Werkstoffe",
-   "url": "https://www.ingenieur.de/werkstoffe/",
+   "text": "Energie",
+   "url": "https://www.ingenieur.de/energie/",
    "extern": false
   },
   {
-   "text": "2000 °C in 0,5 Sekunden: Forscher jagen Strom durch Windrad-Schrott und gewinnen Rohstoffe",
-   "url": "https://www.ingenieur.de/2000-c-in-05-sekunden-forscher-jagen-strom-durch-windrad-schrott-und-gewinnen-rohstoffe-098bbae2-fe3f-45c9-8da4-0689dacd9def/",
-   "extern": false
-  },
-  {
-   "text": "Mobilität",
-   "url": "https://www.ingenieur.de/mobilitaet/",
-   "extern": false
-  },
-  {
-   "text": "40 m lang, 540 t schwer: So funktioniert die größte aktive Dampflok der Welt",
-   "url": "https://www.ingenieur.de/groesste-dampflok-der-welt-big-boy-4014-plant-historische-usa-tour-c938dd01-4da5-4c7e-8c5e-3dcc6bfbbe07/",
+   "text": "Volltreffer beim ersten Versuch: Geologen entdecken weißen Wasserstoff",
+   "url": "https://www.ingenieur.de/volltreffer-beim-ersten-versuch-geologen-entdecken-weissen-wasserstoff-e3b90507-6598-45c6-a0f7-8078a2a478da/",
    "extern": false
   },
   {
@@ -84,28 +74,38 @@
    "extern": false
   },
   {
-   "text": "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
-   "url": "https://www.ingenieur.de/athen-baut-ein-mini-dubai-am-meer-auf-einem-stillgelegten-flughafen-8060e626-2177-4538-b563-7cdab8661f34/",
+   "text": "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+   "url": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
    "extern": false
   },
   {
-   "text": "Umwelt",
-   "url": "https://www.ingenieur.de/umwelt/",
+   "text": "Naturwissenschaften",
+   "url": "https://www.ingenieur.de/naturwissenschaften/",
    "extern": false
   },
   {
-   "text": "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
-   "url": "https://www.ingenieur.de/aegypten-baut-einen-neuen-nil-durch-die-wueste-doch-es-gibt-ein-problem-4b28501d-3f99-4d44-94ab-9f8bf0585020/",
+   "text": "Archimedes: Diese Erfindungen prägen die Technik bis heute",
+   "url": "https://www.ingenieur.de/archimedes-diese-erfindungen-praegen-die-technik-bis-heute-e94f540c-ac9b-44b1-b9a7-533000d7b929/",
    "extern": false
   },
   {
-   "text": "Raumfahrt",
-   "url": "https://www.ingenieur.de/raumfahrt/",
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
    "extern": false
   },
   {
-   "text": "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
-   "url": "https://www.ingenieur.de/100-m-durchs-eis-deutsche-forscher-proben-die-suche-nach-ausserirdischem-leben-950c6d5f-df07-4f40-899a-54b5a797f68f/",
+   "text": "Straßenbau ohne Walze: Wie Betonplatten aus dem Werk Baustellen verkürzen",
+   "url": "https://www.ingenieur.de/strassenbau-ohne-walze-wie-betonplatten-aus-dem-werk-baustellen-verkuerzen-83afbdfa-7e8b-4e2d-bee2-051ae73d8bb5/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "Big Boy 4014 – so funktioniert die größte aktive Dampflok der Welt",
+   "url": "https://www.ingenieur.de/big-boy-4014-so-funktioniert-die-groesste-aktive-dampflok-der-welz-c938dd01-4da5-4c7e-8c5e-3dcc6bfbbe07/",
    "extern": false
   },
   {
@@ -194,86 +194,6 @@
    "extern": true
   },
   {
-   "text": "mehr zu Electrical, Instrumentation and Automation Project Engineer (m/w/d) bei Cargill Deutschland GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/electrical-instrumentation-and-automation-project-engineer-m-w-d-064908616?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Mitarbeiter Wohnungswirtschaft Technik (m/w/d) bei Wohnungsbaugenossenschaft Zukunft eG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/mitarbeiter-wohnungswirtschaft-technik-m-w-d-064908636?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Leiterin (all genders) IT-Security-Team (Security Operations & Governance) bei Stadtreinigung Hamburg Anstalt des öffentlichen Rechts (öffnet in neuem F",
-   "url": "https://jobs.ingenieur.de/job/leiterin-all-genders-it-security-team-security-operations-governance-064908873?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Sachbearbeiter Hochbau (m/w/d) bei Große Kreisstadt Radeberg (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/sachbearbeiter-hochbau-m-w-d-064909493?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Technische Leitung – Geschäftsführung in spe (m/w/d) bei über ifp | Executive Search. Management Diagnostik. (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/technische-leitung-geschaeftsfuehrung-in-spe-m-w-d-065198402?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Projektingenieur (m/w/d) bei Lahnpaper GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektingenieur-m-w-d-065207339?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Fachkraft für Arbeitssicherheit (w/m/d) / Sicherheitsingenieur:in (w/m/d) / HSE-Manager:in (w/m/d) bei Hochschule Bremen (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/fachkraft-fuer-arbeitssicherheit-w-m-d-sicherheitsingenieur-in-w-m-d-hse-manager-in-w-m-d-065296925?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Leadership Traineeprogramm für Ingenieure (all genders) – befristet für 24 Monate bei Sanofi-Aventis Deutschland GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/leadership-traineeprogramm-fuer-ingenieure-all-genders-befristet-fuer-24-monate-065304894?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Projektleiterin (w/m/d) Tunnelbauprojekte bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektleiterin-w-m-d-tunnelbauprojekte-064825186?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Büroleitung Ingenieurbüro (m/w/d) Perspektive Geschäftsführung bei ARINA GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/bueroleitung-ingenieurbuero-m-w-d-perspektive-geschaeftsfuehrung-064839380?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Ingenieur zentrale Leittechnik (m/w/d) bei Thyssengas GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/ingenieur-zentrale-leittechnik-m-w-d-064839449?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Systems Engineer (m/w/d) – Sonar & Signalverarbeitung bei ELAC SONAR GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/systems-engineer-m-w-d-sonar-signalverarbeitung-064841736?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Tischlermeister / Holztechniker (w/m/d) für die Arbeitsvorbereitung bei Dula-Werke Dustmann & Co. GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/tischlermeister-holztechniker-w-m-d-fuer-die-arbeitsvorbereitung-064843362?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Projektingenieur (m/w/d) Freileitungstrassierung bei FUCHS EuroTrass (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektingenieur-m-w-d-freileitungstrassierung-064843903?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Brandschutzbeauftragter im Bereich Arbeitssicherheit (w/m/d) bei Deutscher Bundestag (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/brandschutzbeauftragter-im-bereich-arbeitssicherheit-w-m-d-065320659?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Technische:r Produktmanager:in (m/w/d) bei KRAIBURG STRAIL GmbH & Co. KG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/technische-r-produktmanager-in-m-w-d-065320780?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
    "text": "mehr zu Architekt/in / Bautechniker/in im Hochbau (w/m/i) bei Stadt Bühl (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/architekt-in-bautechniker-in-im-hochbau-w-m-i-065321165?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
@@ -284,13 +204,93 @@
    "extern": true
   },
   {
-   "text": "mehr zu Projektleitung / Bauleitung im kommunalen Tiefbau (m/w/x) bei Sweco GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektleitung-bauleitung-im-kommunalen-tiefbau-m-w-x-064859672?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu Produktverantwortlicher (w/m/d) Software Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/produktverantwortlicher-w-m-d-software-konstruktiver-ingenieurbau-065020667?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
-   "text": "mehr zu Produktverantwortlicher (w/m/d) Software Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/produktverantwortlicher-w-m-d-software-konstruktiver-ingenieurbau-065020667?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu Diplom-Ingenieur (TH/FH) (m/w/d), Master/Bachelor (m/w/d), Dr.-Ing. (m/w/d) im Bereich « Industrial Solutions« Konstruktiver Ingenieurbau / Stahlbau bei",
+   "url": "https://jobs.ingenieur.de/job/diplom-ingenieur-th-fh-m-w-d-master-bachelor-m-w-d-dr-ing-m-w-d-im-bereich-industrial-solutions-konstruktiver-ingenieurbau-stahlbau-065037210?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Ingenieur/Techniker (gn) für Kanal- und Entwässerungsplanung bei Stadtwerke Essen AG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/ingenieur-techniker-gn-fuer-kanal-und-entwaesserungsplanung-065122402?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Geschäftsbereichsleitung (w/m/d) Planung bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/geschaeftsbereichsleitung-w-m-d-planung-064879256?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleiter ISTAR Software – Data Fusion and Image Processing (w/m/d) bei HENSOLDT (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleiter-istar-software-data-fusion-and-image-processing-w-m-d-064879388?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu (Senior) Projektsteuerer Bau / Immobilien (m/w/d) bei Preuss Project Partner GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/senior-projektsteuerer-bau-immobilien-m-w-d-064879399?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Bauingenieur Konstruktiver Ingenieurbau (m/w/d) bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/bauingenieur-konstruktiver-ingenieurbau-m-w-d-064881229?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleiter Weather and Detect & Avoid Radar (w/m/d) bei HENSOLDT AG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleiter-weather-and-detect-avoid-radar-w-m-d-064971777?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektingenieur EMSR (m/w/d) bei INEOS Solvents Germany GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektingenieur-emsr-m-w-d-064971988?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Hauptabteilungsleitung Metering & Energiedatenmanagement (m/w/d) bei nvb Nordhorner Versorgungsbetriebe GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/hauptabteilungsleitung-metering-energiedatenmanagement-m-w-d-064972153?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Entwicklungsingenieure (m/w/d) im Bereich: Befestigungstechnik / Fertigteilindustrie / Bauphysikalische Produkte Konstruktiver Ingenieurbau / Massivbau ",
+   "url": "https://jobs.ingenieur.de/job/entwicklungsingenieure-m-w-d-im-bereich-befestigungstechnik-fertigteilindustrie-bauphysikalische-produkte-konstruktiver-ingenieurbau-massivbau-065056614?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Fachingenieur (w/m/d) Konstruktiver Ingenieurbau Bauwerkserhaltung bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/fachingenieur-w-m-d-konstruktiver-ingenieurbau-bauwerkserhaltung-065056712?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleiter (m/w/d) Sicherheitstechnik – Düsseldorf bei Securiton GmbH Alarm- und Sicherheitssysteme (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleiter-m-w-d-sicherheitstechnik-duesseldorf-065137887?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Teamleiter Fertigung / Teamlead Manufacturing Operations (m/w/d) bei pro beam GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/teamleiter-fertigung-teamlead-manufacturing-operations-m-w-d-065239907?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Bereichsleitung (w/m/d) Technische Infrastruktur – Schwerpunkt Technische Leitung (Doppelspitze) bei Deutsches Zentrum für Luft- und Raumfahrt e. V. (öf",
+   "url": "https://jobs.ingenieur.de/job/bereichsleitung-w-m-d-technische-infrastruktur-schwerpunkt-technische-leitung-doppelspitze-065240526?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleitung im Bereich Elektro- und Nachrichtentechnik / speziell Brandmeldeanlagen (w/m/d) bei Universität zu Köln (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleitung-im-bereich-elektro-und-nachrichtentechnik-speziell-brandmeldeanlagen-w-m-d-065240531?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Leiter Spezialisten im Bereich Neubau und Sanierung (m/w/d) bei HOWOGE Wohnungsbaugesellschaft mbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/leiter-spezialisten-im-bereich-neubau-und-sanierung-m-w-d-064991067?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Verkehrsingenieur (w/m/d) Verkehrsbeeinflussungsanlagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/verkehrsingenieur-w-m-d-verkehrsbeeinflussungsanlagen-065157497?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -314,23 +314,13 @@
    "extern": false
   },
   {
-   "text": "Werkstoffe",
-   "url": "https://www.ingenieur.de/werkstoffe/",
+   "text": "Energie",
+   "url": "https://www.ingenieur.de/energie/",
    "extern": false
   },
   {
-   "text": "2000 °C in 0,5 Sekunden: Forscher jagen Strom durch Windrad-Schrott und gewinnen Rohstoffe",
-   "url": "https://www.ingenieur.de/2000-c-in-05-sekunden-forscher-jagen-strom-durch-windrad-schrott-und-gewinnen-rohstoffe-098bbae2-fe3f-45c9-8da4-0689dacd9def/",
-   "extern": false
-  },
-  {
-   "text": "Mobilität",
-   "url": "https://www.ingenieur.de/mobilitaet/",
-   "extern": false
-  },
-  {
-   "text": "40 m lang, 540 t schwer: So funktioniert die größte aktive Dampflok der Welt",
-   "url": "https://www.ingenieur.de/groesste-dampflok-der-welt-big-boy-4014-plant-historische-usa-tour-c938dd01-4da5-4c7e-8c5e-3dcc6bfbbe07/",
+   "text": "Volltreffer beim ersten Versuch: Geologen entdecken weißen Wasserstoff",
+   "url": "https://www.ingenieur.de/volltreffer-beim-ersten-versuch-geologen-entdecken-weissen-wasserstoff-e3b90507-6598-45c6-a0f7-8078a2a478da/",
    "extern": false
   },
   {
@@ -339,18 +329,28 @@
    "extern": false
   },
   {
-   "text": "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
-   "url": "https://www.ingenieur.de/athen-baut-ein-mini-dubai-am-meer-auf-einem-stillgelegten-flughafen-8060e626-2177-4538-b563-7cdab8661f34/",
+   "text": "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+   "url": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
    "extern": false
   },
   {
-   "text": "Umwelt",
-   "url": "https://www.ingenieur.de/umwelt/",
+   "text": "Naturwissenschaften",
+   "url": "https://www.ingenieur.de/naturwissenschaften/",
    "extern": false
   },
   {
-   "text": "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
-   "url": "https://www.ingenieur.de/aegypten-baut-einen-neuen-nil-durch-die-wueste-doch-es-gibt-ein-problem-4b28501d-3f99-4d44-94ab-9f8bf0585020/",
+   "text": "Archimedes: Diese Erfindungen prägen die Technik bis heute",
+   "url": "https://www.ingenieur.de/archimedes-diese-erfindungen-praegen-die-technik-bis-heute-e94f540c-ac9b-44b1-b9a7-533000d7b929/",
+   "extern": false
+  },
+  {
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
+   "extern": false
+  },
+  {
+   "text": "Straßenbau ohne Walze: Wie Betonplatten aus dem Werk Baustellen verkürzen",
+   "url": "https://www.ingenieur.de/strassenbau-ohne-walze-wie-betonplatten-aus-dem-werk-baustellen-verkuerzen-83afbdfa-7e8b-4e2d-bee2-051ae73d8bb5/",
    "extern": false
   },
   {
@@ -399,53 +399,33 @@
    "extern": false
   },
   {
-   "text": "Freudenberg Sealing Technologies GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/freudenberg-sealing-technologies-gmbh-co-kg/",
+   "text": "ITK Engineering GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/itk-engineering-gmbh/",
    "extern": false
   },
   {
-   "text": "Mooser EMC Technik GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/mooser-emc-technik-gmbh/",
+   "text": "Fresenius Medical Care Deutschland GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/fresenius-medical-care-deutschland-gmbh/",
    "extern": false
   },
   {
-   "text": "HAIX Schuhe Produktions und Vertriebs GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/haix-schuhe-produktions-und-vertriebs-gmbh/",
+   "text": "GEA Group",
+   "url": "https://www.ingenieur.de/firmenprofile/gea-group/",
    "extern": false
   },
   {
-   "text": "maxon motor gmbh",
-   "url": "https://www.ingenieur.de/firmenprofile/maxon-motor-gmbh/",
+   "text": "TKMS GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/tkms-gmbh/",
    "extern": false
   },
   {
-   "text": "NUKEM Technologies Engineering Services GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/nukem-technologies-engineering-services-gmbh/",
+   "text": "Deutsches Zentrum für Luft- und Raumfahrt e.V.",
+   "url": "https://www.ingenieur.de/firmenprofile/deutsches-zentrum-fuer-luft-und-raumfahrt-e-v/",
    "extern": false
   },
   {
-   "text": "AUGUST STORCK KG",
-   "url": "https://www.ingenieur.de/firmenprofile/august-storck-kg/",
-   "extern": false
-  },
-  {
-   "text": "telent GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/telent-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "Capgemini Engineering",
-   "url": "https://www.ingenieur.de/firmenprofile/capgemini-engineering/",
-   "extern": false
-  },
-  {
-   "text": "Comsol Multiphysics GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/comsol-multiphysics-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "Torqeedo GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/torqeedo-gmbh/",
+   "text": "BASF",
+   "url": "https://www.ingenieur.de/firmenprofile/basf/",
    "extern": false
   },
   {
@@ -454,8 +434,28 @@
    "extern": false
   },
   {
-   "text": "Bundesamt für Bauwesen und Raumordnung",
-   "url": "https://www.ingenieur.de/firmenprofile/bundesamt-fuer-bauwesen-und-raumordnung/",
+   "text": "Drees & Sommer",
+   "url": "https://www.ingenieur.de/firmenprofile/drees-sommer/",
+   "extern": false
+  },
+  {
+   "text": "Flex Automotive GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/flex-automotive-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "AutoVision – Der Personaldienstleister GmbH & Co. OHG",
+   "url": "https://www.ingenieur.de/firmenprofile/autovision-der-personaldienstleister-gmbh-co-ohg/",
+   "extern": false
+  },
+  {
+   "text": "BG ETEM Energie Textil Elektro Medienerzeugnisse",
+   "url": "https://www.ingenieur.de/firmenprofile/bg-etem-energie-textil-elektro-medienerzeugnisse/",
+   "extern": false
+  },
+  {
+   "text": "Agentur Junges Herz",
+   "url": "https://www.ingenieur.de/firmenprofile/agentur-junges-herz/",
    "extern": false
   }
  ],

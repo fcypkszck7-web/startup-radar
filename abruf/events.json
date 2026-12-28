@@ -1,75 +1,5 @@
 [
  {
-  "titel": "Winter Funland - Day 22",
-  "start": "2026-12-26",
-  "ende": "2026-12-26",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-26|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "Holiday on Ice - CINEMA OF DREAMS",
-  "start": "2026-12-27",
-  "ende": "2026-12-27",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.rai.nl/agenda/holiday-on-ice-cinema-of-dreams-2026",
-  "veranstalter": "",
-  "kurz": "Holiday on Ice 2026 - CINEMA OF DREAMS - Een nieuwe ijsshow waarin film en live-entertainment samenkomen.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "messe-rai",
-  "quelle_name": "RAI Amsterdam – Agenda",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-27|rai.nl/agenda/holiday-on-ice-cinema-of-dreams-2026",
-  "quellen": [
-   "messe-rai"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "Toy Collectors Fair - Day 1",
-  "start": "2026-12-27",
-  "ende": "2026-12-27",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/toy-collectors-fair/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-27|thenec.co.uk/events/toy-collectors-fair",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "Winter Funland - Day 23",
   "start": "2026-12-27",
   "ende": "2026-12-27",
@@ -164,7 +94,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
@@ -436,7 +366,7 @@
   "ort": "AKUSO Regensburg, Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622804",
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622845",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -445,11 +375,11 @@
   "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622804",
+  "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622845",
   "quellen": [
    "regensburg-wirtschaft"
   ],
-  "zuerst_gesehen": "2026-12-26",
+  "zuerst_gesehen": "2026-12-14",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -512,7 +442,7 @@
   "ort": "Schaulager Erdel, Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/620748",
+  "url": "https://www.regensburg.de/veranstaltungen/detail/620787",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -521,11 +451,11 @@
   "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-05|regensburg.de/veranstaltungen/detail/620748",
+  "schluessel": "2027-01-05|regensburg.de/veranstaltungen/detail/620787",
   "quellen": [
    "regensburg-wirtschaft"
   ],
-  "zuerst_gesehen": "2026-12-24",
+  "zuerst_gesehen": "2026-11-24",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -586,7 +516,7 @@
   "ort": "Altstadt, Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/599483",
+  "url": "https://www.regensburg.de/veranstaltungen/detail/599486",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -595,11 +525,11 @@
   "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-06|regensburg.de/veranstaltungen/detail/599483",
+  "schluessel": "2027-01-06|regensburg.de/veranstaltungen/detail/599486",
   "quellen": [
    "regensburg-wirtschaft"
   ],
-  "zuerst_gesehen": "2026-12-24",
+  "zuerst_gesehen": "2026-12-14",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -857,7 +787,7 @@
   "ort": "llwirkergasse 4, Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/616229",
+  "url": "https://www.regensburg.de/veranstaltungen/detail/616267",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -866,36 +796,36 @@
   "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616229",
+  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616267",
   "quellen": [
    "regensburg-wirtschaft"
   ],
-  "zuerst_gesehen": "2026-12-24",
+  "zuerst_gesehen": "2026-11-24",
   "erfasst_als": null,
   "entscheidung": ""
  },
  {
-  "titel": "Start?Zuschuss!",
+  "titel": "Pixel Zoo Ocean - eine immersive Reise durch den Ozean",
   "start": "2027-01-10",
   "ende": "2027-01-10",
-  "ort": "",
+  "ort": "llwirkergasse 4, Regensburg",
   "land": "",
-  "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/616265",
   "veranstalter": "",
-  "kurz": "Wettbewerb, 25.11.2026 bis 10.01.2027 (Fristende)",
+  "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
+  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616265",
   "quellen": [
-   "dgo-termine"
+   "regensburg-wirtschaft"
   ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "bau-2027",
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
   "entscheidung": ""
  },
  {
@@ -919,6 +849,30 @@
    "techbase-events"
   ],
   "zuerst_gesehen": "2026-11-28",
+  "erfasst_als": "bau-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Start?Zuschuss!",
+  "start": "2027-01-10",
+  "ende": "2027-01-10",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
+  "veranstalter": "",
+  "kurz": "Wettbewerb, 25.11.2026 bis 10.01.2027 (Fristende)",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-10|digitale-oberpfalz.de/news-events/termine/detail/10/1/2027/startzuschuss-3",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-11-19",
   "erfasst_als": "bau-2027",
   "entscheidung": ""
  },
@@ -1068,7 +1022,7 @@
   ],
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Tourismus)"
  },
  {
   "titel": "Nordstil Winter",
@@ -1400,7 +1354,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung"
  },
  {
   "titel": "Davos Catalyst: AI Summit 2027",
@@ -1477,7 +1431,7 @@
   ],
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Geschäftsmodell Wärmewende: Was kommt nach dem Gas?",
@@ -2397,8 +2351,8 @@
    "startup-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "ringvorlesung-entrepreneurship-intrapreneurship-gruendungser-2027",
+  "entscheidung": "aufgenommen: ringvorlesung-entrepreneurship-intrapreneurship-gruendungser-2027"
  },
  {
   "titel": "SIBB Incubator 2027: Info Session & AMA on the Berlin Startup Stipendium Event",
@@ -2448,7 +2402,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Veranstaltung: Kritische Perspektiven auf Bildung für nachhaltige Entwicklung: Theoretische Grundlagen und Praxisanwendungen",
@@ -2500,7 +2454,7 @@
   ],
   "zuerst_gesehen": "2026-12-25",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein klarer Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Veranstaltung: Verfassungsdebatten: Antike Ursprünge, historische Wirkung, aktuelle Relevanz",
@@ -2524,7 +2478,7 @@
   ],
   "zuerst_gesehen": "2026-12-18",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur, Freizeit)"
  },
  {
   "titel": "Vorstellung des Jahresgutachtens 26/27 des Sachverständigenrates Wirtschaft",
@@ -2816,8 +2770,8 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "networking-caf-croissant-2027",
+  "entscheidung": "aufgenommen: networking-caf-croissant-2027"
  },
  {
   "titel": "Neujahrsfrühstück und Fachveranstaltung zur aktuellen gesetzlichen Entwicklung und zur Lebenszyklusberechnung LCA mit ZEBAU und GIH-Nord",
@@ -2865,7 +2819,7 @@
   ],
   "zuerst_gesehen": "2026-12-25",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung"
  },
  {
   "titel": "PSI",
@@ -3384,7 +3338,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
  },
  {
   "titel": "SALON DE L'ESCALADE – 7th Edition",
@@ -3407,7 +3361,7 @@
   ],
   "zuerst_gesehen": "2026-12-26",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung"
  },
  {
   "titel": "Von Energieausweis bis Gasnetz  Was 2027 auf die Energieberatung zukommt",
@@ -3607,7 +3561,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur, Freizeit)"
  },
  {
   "titel": "Veranstaltung: Führung durch die Ausstellung HUMAN NATURE",
@@ -3726,7 +3680,7 @@
   ],
   "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Beratungssprechstunde ohne Branchenbezug"
  },
  {
   "titel": "Global Innovation Week 2027 Zurich",
@@ -3973,7 +3927,7 @@
   ],
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
  },
  {
   "titel": "Fuels of the Future",
@@ -4076,7 +4030,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Life Sciences)"
  },
  {
   "titel": "Offene Sprechstunde Landshut Graduate Center",
@@ -4445,7 +4399,7 @@
   ],
   "zuerst_gesehen": "2026-12-27",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
  },
  {
   "titel": "Aufzeichnung: Solaranlagen an Trapezblechfassaden montieren",
@@ -5088,30 +5042,6 @@
   "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
-  "veranstalter": "",
-  "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": "baumag-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Patent- und Markensprechtage 2027",
-  "start": "2027-01-20",
-  "ende": "2027-01-20",
-  "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
-  "land": "",
-  "online": true,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
   "veranstalter": "",
   "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
@@ -5124,6 +5054,30 @@
   "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
   "quellen": [
    "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": "baumag-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Patent- und Markensprechtage 2027",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
+  "veranstalter": "",
+  "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
+  "quellen": [
+   "dgo-termine"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "baumag-2027",
@@ -5151,32 +5105,8 @@
    "startup-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-12",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
-  "start": "2027-01-20",
-  "ende": "2027-01-20",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
-  "veranstalter": "",
-  "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-12-08",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+  "erfasst_als": "ringvorlesung-entrepreneurship-innovation-in-mobility-gruend-2027",
+  "entscheidung": "aufgenommen: ringvorlesung-entrepreneurship-innovation-in-mobility-gruend-2027"
  },
  {
   "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
@@ -5197,6 +5127,30 @@
   "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
   "quellen": [
    "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-08",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
+  "veranstalter": "",
+  "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
+  "quellen": [
+   "dgo-termine"
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
@@ -6197,6 +6151,30 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "Ausstellung \"gefährdet leben. Queere Menschen 1933-1945\"",
+  "start": "2027-01-24",
+  "ende": "2027-01-24",
+  "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622569",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622569",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Grüne Woche 2027",
   "start": "2027-01-24",
   "ende": "2027-01-24",
@@ -6439,8 +6417,8 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "deep-tech-investor-summit-beyond-the-inflection-point-2027",
+  "entscheidung": "aufgenommen: deep-tech-investor-summit-beyond-the-inflection-point-2027"
  },
  {
   "titel": "Digitale Kaffeepause: Cyber Resilience Act – so bereiten Sie sich vor!",
@@ -6793,8 +6771,8 @@
    "startup-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "ringvorlesung-entrepreneurship-ai-in-action-partnerships-for-2027",
+  "entscheidung": "aufgenommen: ringvorlesung-entrepreneurship-ai-in-action-partnerships-for-2027"
  },
  {
   "titel": "Trinkwasserinstallationen richtig betreiben und instand halten",
@@ -6992,7 +6970,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
   "titel": "Deadline EIC STEP Scale Up",
@@ -7150,30 +7128,6 @@
   "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
-  "veranstalter": "",
-  "kurz": "TechBase Neujahrsfest 2027",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-28|digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": "budma-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "New Year – New Connections: Das TechBase Neujahrsfest 2027",
-  "start": "2027-01-28",
-  "ende": "2027-01-28",
-  "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
-  "land": "",
-  "online": true,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
   "veranstalter": "",
   "kurz": "TechBase Neujahrsfest 2027",
@@ -7186,6 +7140,30 @@
   "schluessel": "2027-01-28|techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
   "quellen": [
    "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": "budma-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "New Year – New Connections: Das TechBase Neujahrsfest 2027",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
+  "veranstalter": "",
+  "kurz": "TechBase Neujahrsfest 2027",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-28|digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
+  "quellen": [
+   "dgo-termine"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "budma-2027",
@@ -7337,7 +7315,7 @@
   ],
   "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
   "titel": "Collected Card Show NEC Edition - Day 1",
@@ -7701,7 +7679,7 @@
   ],
   "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
  },
  {
   "titel": "Online-Infoabend zum berufsbegleitenden Master Leitung und Kommunikationsmanagement (M.A.)",
@@ -8000,32 +7978,6 @@
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
-  "veranstalter": "",
-  "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-03|digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": "bouwbeurs-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Tiger der TechBase – Winter 2027",
-  "start": "2027-02-03",
-  "ende": "2027-02-03",
-  "ort": "",
-  "land": "",
-  "online": true,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
   "veranstalter": "",
   "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
@@ -8040,6 +7992,32 @@
   "schluessel": "2027-02-03|techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
   "quellen": [
    "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-07",
+  "erfasst_als": "bouwbeurs-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Tiger der TechBase – Winter 2027",
+  "start": "2027-02-03",
+  "ende": "2027-02-03",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
+  "veranstalter": "",
+  "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-03|digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
+  "quellen": [
+   "dgo-termine"
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": "bouwbeurs-2027",
@@ -8117,8 +8095,8 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "co-transportinfrastruktur-in-bayern-einblicke-in-die-planung-2027",
+  "entscheidung": "aufgenommen: co-transportinfrastruktur-in-bayern-einblicke-in-die-planung-2027"
  },
  {
   "titel": "Digitaler Partnerstammtisch Partnernetzwerk Gesundheit Februar 2027",
@@ -8169,8 +8147,8 @@
    "baystartup"
   ],
   "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "founders-circle-next-gen-industrial-tech-2027",
+  "entscheidung": "aufgenommen: founders-circle-next-gen-industrial-tech-2027"
  },
  {
   "titel": "MOMAD",
@@ -8602,8 +8580,8 @@
    "baystartup"
   ],
   "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "ideenpitch-mittelfranken-ihk-nuernberg-und-anders-gruenden-2027",
+  "entscheidung": "aufgenommen: ideenpitch-mittelfranken-ihk-nuernberg-und-anders-gruenden-2027"
  },
  {
   "titel": "Spring Fair - Day 4",
@@ -8817,7 +8795,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
   "titel": "De l’innovation locale aux marchés internationaux",
@@ -10726,7 +10704,7 @@
   ],
   "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Medizintechnik)"
  },
  {
   "titel": "HIP - Horeca Profesional Expo",
@@ -10955,30 +10933,6 @@
   "ort": "",
   "land": "",
   "online": false,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
-  "veranstalter": "",
-  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-03|digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-12-19",
-  "erfasst_als": "spaetschicht-goes-ikea-2027",
-  "entscheidung": "aufgenommen: spaetschicht-goes-ikea-2027"
- },
- {
-  "titel": "Spätschicht goes Ikea",
-  "start": "2027-03-03",
-  "ende": "2027-03-03",
-  "ort": "",
-  "land": "",
-  "online": false,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
   "veranstalter": "",
   "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
@@ -10995,6 +10949,30 @@
   "zuerst_gesehen": "2026-12-19",
   "erfasst_als": "spaetschicht-goes-ikea-2027",
   "entscheidung": "schon erfasst: spaetschicht-goes-ikea-2027"
+ },
+ {
+  "titel": "Spätschicht goes Ikea",
+  "start": "2027-03-03",
+  "ende": "2027-03-03",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
+  "veranstalter": "",
+  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-03|digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": "spaetschicht-goes-ikea-2027",
+  "entscheidung": "aufgenommen: spaetschicht-goes-ikea-2027"
  },
  {
   "titel": "32. Leipziger Fachseminar",
@@ -11138,7 +11116,7 @@
   ],
   "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
   "titel": "Coffee Fest",
@@ -12442,7 +12420,7 @@
   ],
   "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "schon erfasst: data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarb-2027"
  },
  {
   "titel": "Data to Value: Bessere Entscheidungen für Agrartechnik und Co.",
@@ -12470,7 +12448,7 @@
   ],
   "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "schon erfasst: data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarb-2027"
  },
  {
   "titel": "MERCEDES BENZ FASHION WEEK MADRID",
@@ -12674,30 +12652,6 @@
   "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
-  "veranstalter": "",
-  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-16|digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
-  "entscheidung": "aufgenommen: seminar-von-der-idee-zum-produkt-2027"
- },
- {
-  "titel": "Seminar: Von der Idee zum Produkt",
-  "start": "2027-03-16",
-  "ende": "2027-03-16",
-  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
-  "land": "",
-  "online": false,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
   "veranstalter": "",
   "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
@@ -12714,6 +12668,30 @@
   "zuerst_gesehen": "2026-11-06",
   "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
   "entscheidung": ""
+ },
+ {
+  "titel": "Seminar: Von der Idee zum Produkt",
+  "start": "2027-03-16",
+  "ende": "2027-03-16",
+  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
+  "veranstalter": "",
+  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-16|digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
+  "entscheidung": "aufgenommen: seminar-von-der-idee-zum-produkt-2027"
  },
  {
   "titel": "UnternehmerSchule Regensburg",
@@ -12808,7 +12786,7 @@
   ],
   "zuerst_gesehen": "2026-12-14",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (urbane Mobilität)"
  },
  {
   "titel": "Digital Health Rewired 2027 - Day 2",
@@ -13991,7 +13969,7 @@
   ],
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung"
  },
  {
   "titel": "Battery Business & Development Forum 2027",
@@ -16032,7 +16010,7 @@
   ],
   "zuerst_gesehen": "2026-12-24",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung"
  },
  {
   "titel": "DDG Diabetes Kongress 2027",
@@ -16079,7 +16057,7 @@
   ],
   "zuerst_gesehen": "2026-12-24",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung"
  },
  {
   "titel": "MAZ Oldtimertage",
@@ -16126,7 +16104,7 @@
   ],
   "zuerst_gesehen": "2026-12-24",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung"
  },
  {
   "titel": "38. Control",
@@ -16798,7 +16776,7 @@
   ],
   "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung"
  },
  {
   "titel": "Mary Jane Berlin",
@@ -16845,7 +16823,7 @@
   ],
   "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung"
  },
  {
   "titel": "Automechanika Birmingham - Day 1",
@@ -19127,8 +19105,8 @@
    "solarplaza-events"
   ],
   "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "solarplaza-summit-nordics-pv-storage-2027",
+  "entscheidung": "aufgenommen: solarplaza-summit-nordics-pv-storage-2027"
  },
  {
   "titel": "next.app devcon Berlin 2027",
@@ -19685,8 +19663,8 @@
    "messe-ptak-warsaw"
   ],
   "zuerst_gesehen": "2026-12-26",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "warsaw-home-contract-2027",
+  "entscheidung": "aufgenommen: warsaw-home-contract-2027"
  },
  {
   "titel": "OFF-GRID Expo + Conference 2027",
