@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-28",
+ "abgerufen": "2026-12-29",
  "koepfe": [
   "Top Beiträge",
-  "Volltreffer beim ersten Versuch: Geologen entdecken weißen Wasserstoff",
-  "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
-  "Archimedes: Diese Erfindungen prägen die Technik bis heute",
-  "Straßenbau ohne Walze: Wie Betonplatten aus dem Werk Baustellen verkürzen",
-  "Big Boy 4014 – so funktioniert die größte aktive Dampflok der Welt",
+  "Ewigkeitschemikalien in der Raumluft: Was Wandfarben freisetzen können",
+  "2400 km Wasserstoff-Pipeline: Europas Nord-Süd-Achse wird konkret",
+  "22 Störungszonen, drei deutsche Tunnelbohrer: Durchbruch bei Chinas längstem Unterwasser-Straßentunnel",
+  "Hauseinsturz in Leverkusen: Warum die Suche nach Verschütteten so schwierig ist",
+  "Am 19. Januar 2038 um 4:14 Uhr haben manche Computer ein Problem",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
-  "Volltreffer beim ersten Versuch: Geologen entdecken weißen Wasserstoff",
-  "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
-  "Archimedes: Diese Erfindungen prägen die Technik bis heute",
-  "Straßenbau ohne Walze: Wie Betonplatten aus dem Werk Baustellen verkürzen",
+  "Ewigkeitschemikalien in der Raumluft: Was Wandfarben freisetzen können",
+  "2400 km Wasserstoff-Pipeline: Europas Nord-Süd-Achse wird konkret",
+  "22 Störungszonen, drei deutsche Tunnelbohrer: Durchbruch bei Chinas längstem Unterwasser-Straßentunnel",
+  "Hauseinsturz in Leverkusen: Warum die Suche nach Verschütteten so schwierig ist",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -59,13 +59,23 @@
    "extern": false
   },
   {
+   "text": "Chemie und Umwelt",
+   "url": "https://www.ingenieur.de/chemie-und-umwelt/",
+   "extern": false
+  },
+  {
+   "text": "Ewigkeitschemikalien in der Raumluft: Was Wandfarben freisetzen können",
+   "url": "https://www.ingenieur.de/ewigkeitschemikalien-in-der-raumluft-was-wandfarben-freisetzen-koennen-8121788f-d512-4e12-860b-690a532e97c9/",
+   "extern": false
+  },
+  {
    "text": "Energie",
    "url": "https://www.ingenieur.de/energie/",
    "extern": false
   },
   {
-   "text": "Volltreffer beim ersten Versuch: Geologen entdecken weißen Wasserstoff",
-   "url": "https://www.ingenieur.de/volltreffer-beim-ersten-versuch-geologen-entdecken-weissen-wasserstoff-e3b90507-6598-45c6-a0f7-8078a2a478da/",
+   "text": "2400 km Wasserstoff-Pipeline: Europas Nord-Süd-Achse wird konkret",
+   "url": "https://www.ingenieur.de/2500-km-wasserstoff-pipeline-europas-nord-sued-achse-wird-konkret-d74b54c8-f241-4a88-8117-b5e8ae518467/",
    "extern": false
   },
   {
@@ -74,38 +84,28 @@
    "extern": false
   },
   {
-   "text": "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+   "text": "22 Störungszonen, drei deutsche Tunnelbohrer: Durchbruch bei Chinas längstem Unterwasser-Straßentunnel",
+   "url": "https://www.ingenieur.de/fast-10-km-unter-dem-meer-durchbruch-bei-chinas-neuem-strassentunnel-469110e7-3266-4efc-b6a5-3a2ec0108231/",
+   "extern": false
+  },
+  {
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
+   "extern": false
+  },
+  {
+   "text": "Hauseinsturz in Leverkusen: Warum die Suche nach Verschütteten so schwierig ist",
    "url": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
    "extern": false
   },
   {
-   "text": "Naturwissenschaften",
-   "url": "https://www.ingenieur.de/naturwissenschaften/",
+   "text": "IT und Telekommunikation",
+   "url": "https://www.ingenieur.de/it-und-telekommunikation/",
    "extern": false
   },
   {
-   "text": "Archimedes: Diese Erfindungen prägen die Technik bis heute",
-   "url": "https://www.ingenieur.de/archimedes-diese-erfindungen-praegen-die-technik-bis-heute-e94f540c-ac9b-44b1-b9a7-533000d7b929/",
-   "extern": false
-  },
-  {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
-   "extern": false
-  },
-  {
-   "text": "Straßenbau ohne Walze: Wie Betonplatten aus dem Werk Baustellen verkürzen",
-   "url": "https://www.ingenieur.de/strassenbau-ohne-walze-wie-betonplatten-aus-dem-werk-baustellen-verkuerzen-83afbdfa-7e8b-4e2d-bee2-051ae73d8bb5/",
-   "extern": false
-  },
-  {
-   "text": "Mobilität",
-   "url": "https://www.ingenieur.de/mobilitaet/",
-   "extern": false
-  },
-  {
-   "text": "Big Boy 4014 – so funktioniert die größte aktive Dampflok der Welt",
-   "url": "https://www.ingenieur.de/big-boy-4014-so-funktioniert-die-groesste-aktive-dampflok-der-welz-c938dd01-4da5-4c7e-8c5e-3dcc6bfbbe07/",
+   "text": "Am 19. Januar 2038 um 4:14 Uhr haben manche Computer ein Problem",
+   "url": "https://www.ingenieur.de/am-19-januar-2038-um-414-uhr-haben-manche-computer-ein-problem-c454e8ba-7dc1-489e-849f-d2a48431f653/",
    "extern": false
   },
   {
@@ -194,16 +194,6 @@
    "extern": true
   },
   {
-   "text": "mehr zu Architekt/in / Bautechniker/in im Hochbau (w/m/i) bei Stadt Bühl (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/architekt-in-bautechniker-in-im-hochbau-w-m-i-065321165?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Site Construction Manager – Offshore Platform (m/f/d) bei TenneT (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/site-construction-manager-offshore-platform-m-f-d-064855323?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
    "text": "mehr zu Produktverantwortlicher (w/m/d) Software Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/produktverantwortlicher-w-m-d-software-konstruktiver-ingenieurbau-065020667?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
@@ -259,13 +249,13 @@
    "extern": true
   },
   {
-   "text": "mehr zu Fachingenieur (w/m/d) Konstruktiver Ingenieurbau Bauwerkserhaltung bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/fachingenieur-w-m-d-konstruktiver-ingenieurbau-bauwerkserhaltung-065056712?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu Projektleiter (m/w/d) Sicherheitstechnik – Düsseldorf bei Securiton GmbH Alarm- und Sicherheitssysteme (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleiter-m-w-d-sicherheitstechnik-duesseldorf-065137887?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
-   "text": "mehr zu Projektleiter (m/w/d) Sicherheitstechnik – Düsseldorf bei Securiton GmbH Alarm- und Sicherheitssysteme (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektleiter-m-w-d-sicherheitstechnik-duesseldorf-065137887?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu Fachingenieur (w/m/d) Konstruktiver Ingenieurbau Bauwerkserhaltung bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/fachingenieur-w-m-d-konstruktiver-ingenieurbau-bauwerkserhaltung-065056712?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -294,6 +284,16 @@
    "extern": true
   },
   {
+   "text": "mehr zu Teamleitung (w/m/d) Produktionssteuerung und Beschaffung bei WITTENSTEIN alpha GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/teamleitung-w-m-d-produktionssteuerung-und-beschaffung-065161279?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleitung (m/w/d) Planung & Bauüberwachung Ingenieurbauwerke bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleitung-m-w-d-planung-bauueberwachung-ingenieurbauwerke-065260301?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
    "text": "Digitalisierung Bau",
    "url": "https://www.ingenieur.de/digitalisierung-bau/",
    "extern": false
@@ -314,13 +314,23 @@
    "extern": false
   },
   {
+   "text": "Chemie und Umwelt",
+   "url": "https://www.ingenieur.de/chemie-und-umwelt/",
+   "extern": false
+  },
+  {
+   "text": "Ewigkeitschemikalien in der Raumluft: Was Wandfarben freisetzen können",
+   "url": "https://www.ingenieur.de/ewigkeitschemikalien-in-der-raumluft-was-wandfarben-freisetzen-koennen-8121788f-d512-4e12-860b-690a532e97c9/",
+   "extern": false
+  },
+  {
    "text": "Energie",
    "url": "https://www.ingenieur.de/energie/",
    "extern": false
   },
   {
-   "text": "Volltreffer beim ersten Versuch: Geologen entdecken weißen Wasserstoff",
-   "url": "https://www.ingenieur.de/volltreffer-beim-ersten-versuch-geologen-entdecken-weissen-wasserstoff-e3b90507-6598-45c6-a0f7-8078a2a478da/",
+   "text": "2400 km Wasserstoff-Pipeline: Europas Nord-Süd-Achse wird konkret",
+   "url": "https://www.ingenieur.de/2500-km-wasserstoff-pipeline-europas-nord-sued-achse-wird-konkret-d74b54c8-f241-4a88-8117-b5e8ae518467/",
    "extern": false
   },
   {
@@ -329,28 +339,18 @@
    "extern": false
   },
   {
-   "text": "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+   "text": "22 Störungszonen, drei deutsche Tunnelbohrer: Durchbruch bei Chinas längstem Unterwasser-Straßentunnel",
+   "url": "https://www.ingenieur.de/fast-10-km-unter-dem-meer-durchbruch-bei-chinas-neuem-strassentunnel-469110e7-3266-4efc-b6a5-3a2ec0108231/",
+   "extern": false
+  },
+  {
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
+   "extern": false
+  },
+  {
+   "text": "Hauseinsturz in Leverkusen: Warum die Suche nach Verschütteten so schwierig ist",
    "url": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
-   "extern": false
-  },
-  {
-   "text": "Naturwissenschaften",
-   "url": "https://www.ingenieur.de/naturwissenschaften/",
-   "extern": false
-  },
-  {
-   "text": "Archimedes: Diese Erfindungen prägen die Technik bis heute",
-   "url": "https://www.ingenieur.de/archimedes-diese-erfindungen-praegen-die-technik-bis-heute-e94f540c-ac9b-44b1-b9a7-533000d7b929/",
-   "extern": false
-  },
-  {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
-   "extern": false
-  },
-  {
-   "text": "Straßenbau ohne Walze: Wie Betonplatten aus dem Werk Baustellen verkürzen",
-   "url": "https://www.ingenieur.de/strassenbau-ohne-walze-wie-betonplatten-aus-dem-werk-baustellen-verkuerzen-83afbdfa-7e8b-4e2d-bee2-051ae73d8bb5/",
    "extern": false
   },
   {
@@ -399,28 +399,43 @@
    "extern": false
   },
   {
-   "text": "ITK Engineering GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/itk-engineering-gmbh/",
+   "text": "Unilever",
+   "url": "https://www.ingenieur.de/firmenprofile/unilever/",
    "extern": false
   },
   {
-   "text": "Fresenius Medical Care Deutschland GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/fresenius-medical-care-deutschland-gmbh/",
+   "text": "Jacobs GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/jacobs-gmbh/",
    "extern": false
   },
   {
-   "text": "GEA Group",
-   "url": "https://www.ingenieur.de/firmenprofile/gea-group/",
+   "text": "IGS Ingenieure GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/igs-ingenieure-gmbh-co-kg/",
    "extern": false
   },
   {
-   "text": "TKMS GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/tkms-gmbh/",
+   "text": "Diehl Stiftung & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/diehl-stiftung-co-kg/",
    "extern": false
   },
   {
-   "text": "Deutsches Zentrum für Luft- und Raumfahrt e.V.",
-   "url": "https://www.ingenieur.de/firmenprofile/deutsches-zentrum-fuer-luft-und-raumfahrt-e-v/",
+   "text": "it’s OWL – Intelligente Technische Systeme OstWestfalenLippe",
+   "url": "https://www.ingenieur.de/firmenprofile/its-owl-intelligente-technische-systeme-ostwestfalenlippe/",
+   "extern": false
+  },
+  {
+   "text": "ACONEXT Stuttgart GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/aconext-stuttgart-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "Brose Gruppe",
+   "url": "https://www.ingenieur.de/firmenprofile/brose-gruppe/",
+   "extern": false
+  },
+  {
+   "text": "EnBW Energie Baden-Württemberg AG",
+   "url": "https://www.ingenieur.de/firmenprofile/enbw-energie-baden-wuerttemberg-ag/",
    "extern": false
   },
   {
@@ -429,33 +444,18 @@
    "extern": false
   },
   {
-   "text": "Begra Lagertechnik GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/begra-lagertechnik-gmbh/",
+   "text": "Windmöller & Hölscher KG",
+   "url": "https://www.ingenieur.de/firmenprofile/windmoeller-hoelscher-kg/",
    "extern": false
   },
   {
-   "text": "Drees & Sommer",
-   "url": "https://www.ingenieur.de/firmenprofile/drees-sommer/",
+   "text": "WACKER Chemie AG",
+   "url": "https://www.ingenieur.de/firmenprofile/wacker-chemie-ag/",
    "extern": false
   },
   {
-   "text": "Flex Automotive GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/flex-automotive-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "AutoVision – Der Personaldienstleister GmbH & Co. OHG",
-   "url": "https://www.ingenieur.de/firmenprofile/autovision-der-personaldienstleister-gmbh-co-ohg/",
-   "extern": false
-  },
-  {
-   "text": "BG ETEM Energie Textil Elektro Medienerzeugnisse",
-   "url": "https://www.ingenieur.de/firmenprofile/bg-etem-energie-textil-elektro-medienerzeugnisse/",
-   "extern": false
-  },
-  {
-   "text": "Agentur Junges Herz",
-   "url": "https://www.ingenieur.de/firmenprofile/agentur-junges-herz/",
+   "text": "Bundesamt für Bauwesen und Raumordnung",
+   "url": "https://www.ingenieur.de/firmenprofile/bundesamt-fuer-bauwesen-und-raumordnung/",
    "extern": false
   }
  ],
