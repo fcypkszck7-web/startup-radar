@@ -1,28 +1,5 @@
 [
  {
-  "titel": "Winter Funland - Day 25",
-  "start": "2026-12-29",
-  "ende": "2026-12-29",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-29|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "Winter Funland - Day 26",
   "start": "2026-12-30",
   "ende": "2026-12-30",
@@ -71,30 +48,6 @@
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
- },
- {
-  "titel": "Deadline Ernst Göhner Stiftung",
-  "start": "2026-12-31",
-  "ende": "2026-12-31",
-  "ort": "Startup Camp India",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/deadline-i4n-award",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-31|startupticker.ch/en/events/deadline-i4n-award",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
  },
  {
   "titel": "Fristen Kreativwirtschaft",
@@ -237,30 +190,6 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
-  "titel": "Ausstellung \"Albert Hiller - Regensburger Leben & Werk, Modelle & Gemälde\"",
-  "start": "2027-01-04",
-  "ende": "2027-01-04",
-  "ort": "AKUSO Regensburg, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622845",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622845",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-14",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Deadline W A de Vigier Foundation Startup Award",
   "start": "2027-01-04",
   "ende": "2027-01-04",
@@ -357,30 +286,6 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-29",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Jasmin Schmidt: One door opens",
-  "start": "2027-01-05",
-  "ende": "2027-01-05",
-  "ort": "Schaulager Erdel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/620787",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-05|regensburg.de/veranstaltungen/detail/620787",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-11-24",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -852,6 +757,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "BAU München",
+  "start": "2027-01-11",
+  "ende": "2027-01-15",
+  "ort": "Messe München",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/bau-muenchen/",
+  "veranstalter": "",
+  "kurz": "Die BAU ist die Weltleitmesse für Architektur, Materialien und Systeme und bringt alle zwei Jahre die internationale Baubranche zusammen. Architekten, […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Bau & Immobilien",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-01-11|gih.de/veranstaltung/bau-muenchen",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "bau-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "Bauzentrum München",
   "start": "2027-01-11",
   "ende": "2027-01-11",
@@ -1136,7 +1067,7 @@
   "ende": "2027-01-12",
   "ort": "Eisenkies Spenglerbedarf Tirol GmbH",
   "land": "",
-  "online": true,
+  "online": false,
   "url": "https://events.gentner.de/de/baumetall-workshop-flugzeugmodell-aus-titanzink",
   "veranstalter": "Gentner Events",
   "kurz": "Workshop bei Eisenkies in Tirol unter Leitung der Spenglermeister Friedrich und Thomas Reinbold. Inklusive Material, Zertifikat und Betriebsrundgang. Max. 12 Teilnehmer.",
@@ -1206,6 +1137,32 @@
   "zuerst_gesehen": "2026-11-26",
   "erfasst_als": "hardware-luzern-2027",
   "entscheidung": ""
+ },
+ {
+  "titel": "Businessplan Wettbewerb 2027 | Phase 1: Q&A-Session",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "eu01web.zoom.us/meeting/register/i_bxz9oDTJCYxknhi1QMJQ",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-3937f63f021d40ad8461ee14e2e14d28?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-12|baystartup.de/termine/detailview/event-3937f63f021d40ad8461ee14e2e14d28",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "hardware-luzern-2027",
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
   "titel": "C!Print Madrid",
@@ -1484,6 +1441,31 @@
   "entscheidung": ""
  },
  {
+  "titel": "Online-Infoveranstaltung zum Wärmepumpen Pre-Check",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "Online",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/online-infoveranstaltung-zum-waermepumpen-pre-check-2/",
+  "veranstalter": "",
+  "kurz": "Eine interne Veranstaltung für GIH Mitglieder. Wir stellen Dir Details zum GIH NRW Wärmepumpen Pre-Check vor. Diese Infoveranstaltung führt dich in die […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gebäudetechnik"
+  ],
+  "schluessel": "2027-01-12|gih.de/veranstaltung/online-infoveranstaltung-zum-waermepumpen-pre-check-2",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: interne Mitgliederveranstaltung"
+ },
+ {
   "titel": "PMG Promogift",
   "start": "2027-01-12",
   "ende": "2027-01-14",
@@ -1555,6 +1537,33 @@
   "zuerst_gesehen": "2026-12-04",
   "erfasst_als": "qualitaetssicherung-in-automotiven-projekten-fuer-projektman-2027",
   "entscheidung": "aufgenommen: qualitaetssicherung-in-automotiven-projekten-fuer-projektman-2027"
+ },
+ {
+  "titel": "Richtiges Heizen und Lüften von Aufenthaltsräumen zur Vermeidung von Hygieneproblemen",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "Online-Schulung",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-vermeidung-von-hygieneproblemen/",
+  "veranstalter": "",
+  "kurz": "Vermeidung von Hygieneproblemen unter Berücksichtigung der Bausubstanz Der Nutzen im Überblick Zentrale Lüftungsanlagen mit Wärmerückgewinnung werden von der Lüftungsindustrie als […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gebäudetechnik",
+   "Industrie & Fertigung",
+   "Metall & Oberflächen"
+  ],
+  "schluessel": "2027-01-12|gih.de/veranstaltung/richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-vermeidung-von-hygieneproblemen",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": "richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-verm-2027",
+  "entscheidung": "aufgenommen: richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-verm-2027"
  },
  {
   "titel": "Ringvorlesung Legal Tech WS 2026/27 - KI auf beiden Seiten des Richtertischs – der Zivilprozess im Zeitalter generierter Schriftsätze",
@@ -1756,6 +1765,29 @@
   "zuerst_gesehen": "2026-11-25",
   "erfasst_als": "ingenieurbau-rund-um-regensburg-und-weltweit-2027",
   "entscheidung": "aufgenommen: ingenieurbau-rund-um-regensburg-und-weltweit-2027"
+ },
+ {
+  "titel": "Workshop Update iSFP mit DIN V 18599",
+  "start": "2027-01-12",
+  "ende": "2027-01-13",
+  "ort": "Online-Seminar",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/workshop-update-isfp-mit-din-v-18599/",
+  "veranstalter": "",
+  "kurz": "Der neue individuelle Sanierungsfahrplan (iSFP 2) nach DIN V 18599 für Wohngebäude – Förderung mit iSFP-Bonus, neue gesetzliche Rahmenbedingungen und […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-12|gih.de/veranstaltung/workshop-update-isfp-mit-din-v-18599",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "workshop-update-isfp-mit-din-v-18599-2026",
+  "entscheidung": ""
  },
  {
   "titel": "Aufzeichnung: Arbeitsplatz Krankenhaus (in Kooperation mit der DGAUM)",
@@ -2030,10 +2062,10 @@
   "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027"
  },
  {
-  "titel": "Cybersecurity Region Stuttgart Meetup bei der IHK Stuttgart",
+  "titel": "Cybersecurity Region Stuttgart Meetup | 2027.01 @ IHK Region Stuttgart",
   "start": "2027-01-13",
   "ende": "2027-01-13",
-  "ort": "IHK Stuttgart, Stuttgart",
+  "ort": "IHK Region Stuttgart, Stuttgart",
   "land": "",
   "online": false,
   "url": "https://it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
@@ -2052,7 +2084,7 @@
    "it-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": "cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027",
+  "erfasst_als": "hardware-luzern-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
@@ -2429,6 +2461,30 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Lebensmittel)"
  },
  {
+  "titel": "ART BRUSSELS 2027 - Brussels Expo",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.brussels-expo.com/event/art-brussels-2027/",
+  "veranstalter": "Brussels Expo",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "messe-brussels-expo",
+  "quelle_name": "Brussels Expo – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-14|brussels-expo.com/event/art-brussels-2027",
+  "quellen": [
+   "messe-brussels-expo"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "infratech-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
   "titel": "Aargauer Gründungstreff 21.03.24",
   "start": "2027-01-14",
   "ende": "2027-01-14",
@@ -2453,6 +2509,31 @@
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: veralteter Eintrag (Titel mit altem Datum)"
+ },
+ {
+  "titel": "BAU München: GIH-Messerundgang",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "Messe München &#8211; Treffpunkt: GIH Stand Halle A 1, 515",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/bau-muenchen-gih-messerundgang/",
+  "veranstalter": "",
+  "kurz": "Der GIH lädt herzlich zu einem gemeinsamen Messerundgang ein. Treffpunkt ist der GIH-Stand in Halle A1, Stand 515. Von dort […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Bau & Immobilien"
+  ],
+  "schluessel": "2027-01-14|gih.de/veranstaltung/bau-muenchen-gih-messerundgang",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": "bau-muenchen-2027-gih-messerundgang-2027",
+  "entscheidung": "aufgenommen: bau-muenchen-2027-gih-messerundgang-2027"
  },
  {
   "titel": "Community Coffee Check-in #1/27",
@@ -2527,6 +2608,29 @@
   "entscheidung": ""
  },
  {
+  "titel": "GIH NRW Stammtisch (Regio-Treff) Aachen",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "Exil Aachen. Schlossstraße 2, 52066 Aachen",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/gih-nrw-stammtisch-regio-treff-aachen/",
+  "veranstalter": "",
+  "kurz": "Stammtisch (Regio-Treff) in Aachen Thema: Netzwerken / fachlicher Austausch - Teilnahme kostenlos - Getränke und Speisen auf eigene Rechnung Veranstaltungsort: […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-14|gih.de/veranstaltung/gih-nrw-stammtisch-regio-treff-aachen",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": "gih-nrw-stammtisch-regio-treff-aachen-2027",
+  "entscheidung": "aufgenommen: gih-nrw-stammtisch-regio-treff-aachen-2027"
+ },
+ {
   "titel": "Informationsveranstaltung 1 - Zusatzstudien an der OTH",
   "start": "2027-01-14",
   "ende": "2027-01-14",
@@ -2573,6 +2677,31 @@
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "networking-caf-croissant-2027",
   "entscheidung": "aufgenommen: networking-caf-croissant-2027"
+ },
+ {
+  "titel": "Neujahrsfrühstück und Fachveranstaltung zur aktuellen gesetzlichen Entwicklung und zur Lebenszyklusberechnung LCA mit ZEBAU und GIH-Nord",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "Haus des Sports, Schäferkampsallee 1, 20357 Hamburg (Alexander-Otto-Saal, 1. OG)",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/fachveranstaltung-zur-aktuellen-gesetzlichen-entwicklung-und-zur-lebenszyklusberechnung-lca-mit-zebau-und-gih-nord/",
+  "veranstalter": "",
+  "kurz": "Achtung! Die Veranstaltung kann ausschließlich über das ZEBAU gebucht werden! Um den GIH-Rabatt zu bekommen, muss unbedingt bei der Buchung […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-01-14|gih.de/veranstaltung/fachveranstaltung-zur-aktuellen-gesetzlichen-entwicklung-und-zur-lebenszyklusberechnung-lca-mit-zebau-und-gih-nord",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": "neujahrsfruehstueck-und-fachveranstaltung-zur-aktuellen-gese-2027",
+  "entscheidung": "aufgenommen: neujahrsfruehstueck-und-fachveranstaltung-zur-aktuellen-gese-2027"
  },
  {
   "titel": "PARIS INTERNATIONAL DIVE SHOW",
@@ -2673,6 +2802,29 @@
   "entscheidung": "aufgenommen: unternehmertum-incubator-info-session-2027"
  },
  {
+  "titel": "<b>Neujahrsempfang- Anmeldung für Mitglieder</b>",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "ort": "GIH Baden-Württemberg Geschäftsstelle, Elwertstraße 10, 70372 Stuttgart",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/neujahrsempfang-anmeldung-fuer-mitglieder/",
+  "veranstalter": "",
+  "kurz": "Wir laden Sie herzlich zu unserem Neujahrsempfang 2027 des GIH Baden-Württemberg ein! Datum: Freitag, 15. Januar 2027Uhrzeit: Ab 16:00 Uhr Ort: Geschäftsstelle […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-15|gih.de/veranstaltung/neujahrsempfang-anmeldung-fuer-mitglieder",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-18",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: interne Mitgliederveranstaltung"
+ },
+ {
   "titel": "ANFAS Food Product",
   "start": "2027-01-15",
   "ende": "2027-01-15",
@@ -2745,6 +2897,31 @@
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": "community-after-work-beer-januar-2027",
   "entscheidung": ""
+ },
+ {
+  "titel": "BAU München: GIH-Messerundgang",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "ort": "Messe München &#8211; Treffpunkt: GIH Stand Halle A 1, 515",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/bau-muenchen-gih-messerundgang-2/",
+  "veranstalter": "",
+  "kurz": "Der GIH lädt herzlich zu einem gemeinsamen Messerundgang ein. Treffpunkt ist der GIH-Stand in Halle A1, Stand 515. Von dort […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Bau & Immobilien"
+  ],
+  "schluessel": "2027-01-15|gih.de/veranstaltung/bau-muenchen-gih-messerundgang-2",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-18",
+  "erfasst_als": "bau-muenchen-2027-gih-messerundgang-2027",
+  "entscheidung": "schon erfasst: bau-muenchen-2027-gih-messerundgang-2027"
  },
  {
   "titel": "Bauzentrum München",
@@ -3142,6 +3319,32 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung"
  },
  {
+  "titel": "Von Energieausweis bis Gasnetz  Was 2027 auf die Energieberatung zukommt",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "ort": "Online über GoTo Webinar",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/von-energieausweis-bis-gasnetz-%c2%96-was-2027-auf-die-energieberatung-zukommt/",
+  "veranstalter": "",
+  "kurz": "GModG, GEIG, EEG, ENWG, EnEffG DIN/TS 18599:2025-10. Energieausweise Mindeststandards für bestehende Nichtwohngebäude (MEPS, § 40) Bundesweite Solarpflicht (§ 106) Ökobilanz […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-01-15|gih.de/veranstaltung/von-energieausweis-bis-gasnetz-%c2%96-was-2027-auf-die-energieberatung-zukommt",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-18",
+  "erfasst_als": "infratech-2027",
+  "entscheidung": "aufgenommen: von-energieausweis-bis-gasnetz-was-2027-auf-die-energieberat-2027"
+ },
+ {
   "titel": "gate-Network: Female Founders Breakfast",
   "start": "2027-01-15",
   "ende": "2027-01-15",
@@ -3266,6 +3469,30 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "SALON DE L'AUTO 2027 - Brussels Expo",
+  "start": "2027-01-17",
+  "ende": "2027-01-17",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.brussels-expo.com/event/salon-de-lauto-2027/",
+  "veranstalter": "Brussels Expo",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "messe-brussels-expo",
+  "quelle_name": "Brussels Expo – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-17|brussels-expo.com/event/salon-de-lauto-2027",
+  "quellen": [
+   "messe-brussels-expo"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "Veranstaltung: Finissage mit Lesungen der Young Writers",
@@ -3582,6 +3809,54 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "Formex January 2027",
+  "start": "2027-01-19",
+  "ende": "2027-01-21",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/formex-jan-2027/",
+  "veranstalter": "Stockholmsmässan",
+  "kurz": "Formex is the Nordic region’s premier venue for interior design and offers a unique opportunity to network with others in the industry. If you work in the interior design, design, or gift industries, this is where you ca",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-01-19|stockholmsmassan.se/en/calendar/formex-jan-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "baumag-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Formex januari 2027",
+  "start": "2027-01-19",
+  "ende": "2027-01-21",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/formex-jan-2027/",
+  "veranstalter": "",
+  "kurz": "Formex är Nordens viktigaste mötesplats för inredningsdesign och erbjuder en unik möjlighet till att nätverka med andra i branschen. Här kan du som är verksam inom inrednings-, design- och presentbranschen möta nationell",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-19|stockholmsmassan.se/kalender/formex-jan-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "baumag-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
@@ -4479,7 +4754,7 @@
   "ende": "2027-01-20",
   "ort": "Startup Camp India",
   "land": "",
-  "online": false,
+  "online": true,
   "url": "https://www.startupticker.ch/en/events/deadline-export-award",
   "veranstalter": "",
   "kurz": "",
@@ -4895,7 +5170,7 @@
   "ende": "2027-01-20",
   "ort": "Zurich",
   "land": "",
-  "online": false,
+  "online": true,
   "url": "https://www.startupticker.ch/en/events/venture-leaders-graduation-ceremony-year-2026",
   "veranstalter": "",
   "kurz": "",
@@ -5365,6 +5640,29 @@
   "zuerst_gesehen": "2026-12-03",
   "erfasst_als": "baumag-2027",
   "entscheidung": ""
+ },
+ {
+  "titel": "Green and Inclusive Future International Brokerage Event (Istanbul)",
+  "start": "2027-01-21",
+  "ende": "2027-01-21",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://ectp.info/event/green-and-inclusive-future-international-brokerage-event-istanbul/",
+  "veranstalter": "",
+  "kurz": "The Scientific and Technological Research Council of Türkiye (TÜBİTAK) is organising the Green and Inclusive Future International Brokerage Event on 21 January 2027 in Istanbul, within the Technical Assistance for Türkiy",
+  "methode": "ical",
+  "quelle_id": "ectp-events",
+  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-21|ectp.info/event/green-and-inclusive-future-international-brokerage-event-istanbul",
+  "quellen": [
+   "ectp-events"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "Grundlagen zur Anwendung der neuen Maschinenverordnung (EU) 2023/1230",
@@ -7734,6 +8032,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Founders Circle \"Next-Gen Industrial Tech\"",
+  "start": "2027-02-04",
+  "ende": "2027-02-04",
+  "ort": "Experience Center || Friedenstraße 22b, 81671 Munich (Werksviertel)",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-04|baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": "founders-circle-next-gen-industrial-tech-2027",
+  "entscheidung": "aufgenommen: founders-circle-next-gen-industrial-tech-2027"
+ },
+ {
   "titel": "MOMAD",
   "start": "2027-02-04",
   "ende": "2027-02-06",
@@ -7950,6 +8274,54 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
+  "titel": "Stockholm Design Week 2027",
+  "start": "2027-02-08",
+  "ende": "2027-02-14",
+  "ort": "Stockholm City",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/stockholm-design-week-2027/",
+  "veranstalter": "Stockholmsmässan",
+  "kurz": "In 2027, Stockholm Design Week invites you to a city filled with events, exhibitions, and open showrooms. The design week welcomes industry professionals, designers, companies, and design enthusiasts from around the worl",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-02-08|stockholmsmassan.se/en/calendar/stockholm-design-week-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "betontage-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Stockholm Design Week 2027",
+  "start": "2027-02-08",
+  "ende": "2027-02-14",
+  "ort": "Stockholm City",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/stockholm-design-week-2027/",
+  "veranstalter": "",
+  "kurz": "År 2027 bjuder Stockholm Design Week in till en stad fylld av evenemang, utställningar och öppna showrooms. Designveckan välkomnar branschprofessionella, formgivare, företag och designintresserade från hela världen att t",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-08|stockholmsmassan.se/kalender/stockholm-design-week-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "betontage-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
   "titel": "Spring Fair - Day 3",
   "start": "2027-02-09",
   "ende": "2027-02-09",
@@ -7998,6 +8370,54 @@
   "entscheidung": "schon erfasst: startups-upper-austria-stammtisch-35-2027"
  },
  {
+  "titel": "Stockholm Furniture Fair 2027",
+  "start": "2027-02-09",
+  "ende": "2027-02-12",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/stockholm-furniture-fair-2027/",
+  "veranstalter": "Stockholmsmässan",
+  "kurz": "Stockholm Furniture Fair is the world's leading meeting place for Scandinavian furniture, lighting design and architecture. The fair annually attracts designers, architects, interior designers, buyers and enthusiasts fro",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-09|stockholmsmassan.se/en/calendar/stockholm-furniture-fair-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "betontage-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Stockholm Furniture Fair 2027",
+  "start": "2027-02-09",
+  "ende": "2027-02-12",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/stockholm-furniture-fair-2027/",
+  "veranstalter": "",
+  "kurz": "Stockholm Furniture Fair är den främsta plattformen för skandinavisk design. Vartannat år samlas den globala designscenen här — från välkända varumärken till nya röster från Sverige och världen över. Det är här affärer m",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-02-09|stockholmsmassan.se/kalender/stockholm-furniture-fair-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "betontage-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
   "titel": "The Ice Cream & Artisan Food Show 2027 - Day 1",
   "start": "2027-02-09",
   "ende": "2027-02-09",
@@ -8043,6 +8463,32 @@
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "betontage-2027",
   "entscheidung": ""
+ },
+ {
+  "titel": "IdeenPitch Mittelfranken - IHK Nürnberg und ANDERS GRÜNDEN",
+  "start": "2027-02-10",
+  "ende": "2027-02-10",
+  "ort": "Marktvorstehersaal, Nürnberg",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-7a4f64f371c74c3a8cdd35f5ad37b1d4?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-10|baystartup.de/termine/detailview/event-7a4f64f371c74c3a8cdd35f5ad37b1d4",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": "ideenpitch-mittelfranken-ihk-nuernberg-und-anders-gruenden-2027",
+  "entscheidung": "aufgenommen: ideenpitch-mittelfranken-ihk-nuernberg-und-anders-gruenden-2027"
  },
  {
   "titel": "Spring Fair - Day 4",
@@ -8209,6 +8655,32 @@
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
+ },
+ {
+  "titel": "De l’innovation locale aux marchés internationaux",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "En ligne",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/de-l-innovation-locale-aux-marches-internationaux",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/de-l-innovation-locale-aux-marches-internationaux",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Datum nicht verlässlich (einheitliches Platzhalterdatum für mehrere Kurse)"
  },
  {
   "titel": "Einführung Buchhaltung",
@@ -8948,6 +9420,84 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "r-t-2027",
   "entscheidung": ""
+ },
+ {
+  "titel": "Angel-Akademie 2027 - Track A: In Startups investieren",
+  "start": "2027-02-19",
+  "ende": "2027-02-19",
+  "ort": "Kloster Holzen, Allmannshofen",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-b5e88c4b47f043e1aac1b43849892a78?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-19|baystartup.de/termine/detailview/event-b5e88c4b47f043e1aac1b43849892a78",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "elektrotechnik-dortmund-2027",
+  "entscheidung": "aufgenommen: angel-akademie-2027"
+ },
+ {
+  "titel": "Angel-Akademie 2027 - Track B: Portfolio-Startups weiterentwickeln",
+  "start": "2027-02-19",
+  "ende": "2027-02-19",
+  "ort": "Kloster Holzen, Allmannshofen",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-026e28c184b346c2953b8b9f94ef73b5?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-19|baystartup.de/termine/detailview/event-026e28c184b346c2953b8b9f94ef73b5",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "elektrotechnik-dortmund-2027",
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
+ },
+ {
+  "titel": "Angel-Akademie 2027 - Track C: Der Expert-Track",
+  "start": "2027-02-19",
+  "ende": "2027-02-19",
+  "ort": "Kloster Holzen, Allmannshofen",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-b14733ec0cc54ad3a9fc3b4f99195722?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-19|baystartup.de/termine/detailview/event-b14733ec0cc54ad3a9fc3b4f99195722",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "elektrotechnik-dortmund-2027",
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
   "titel": "Online-Gruppenberatung für Berufliche Qualifizierung",
@@ -9730,6 +10280,55 @@
   "entscheidung": "aufgenommen: fusionx-global-2027"
  },
  {
+  "titel": "Sy- & Hantverksfestivalen 2027",
+  "start": "2027-02-26",
+  "ende": "2027-02-28",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/sy-och-hantverksfestivalen-2027/",
+  "veranstalter": "Sy &#038; Hantversfestivalen Sverige AB",
+  "kurz": "Sy- & Hantverksfestivalen is the event for those who appreciate needlework, crafts, and DIY projects. Here, you will find fabrics, yarn, artisanal goods, embroidery supplies, jewelry-making materials, and much more. Get ",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Material & Kreislauf",
+   "Handwerk"
+  ],
+  "schluessel": "2027-02-26|stockholmsmassan.se/en/calendar/sy-och-hantverksfestivalen-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-11",
+  "erfasst_als": "industry-subcontratacion-bilbao-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Sy- & Hantverksfestivalen 2027",
+  "start": "2027-02-26",
+  "ende": "2027-02-28",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/sy-och-hantverksfestivalen-2027/",
+  "veranstalter": "",
+  "kurz": "Sy- & Hantverksfestivalen är mässan för dig som uppskattar handarbete, hantverk och pyssel. Här hittar du tyg, garn, slöjd, broderi, smyckestillbehör och mycket mer. Inspireras av föredrag och delta i workshops. Varmt vä",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-26|stockholmsmassan.se/kalender/sy-och-hantverksfestivalen-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-11",
+  "erfasst_als": "industry-subcontratacion-bilbao-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "What University? & What Career? Live - Day 1",
   "start": "2027-02-26",
   "ende": "2027-02-26",
@@ -9751,6 +10350,54 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
+ },
+ {
+  "titel": "Bröllopsfeber 2027",
+  "start": "2027-02-27",
+  "ende": "2027-02-28",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/brollopsfeber-2027/",
+  "veranstalter": "Lidenburg Invest AB",
+  "kurz": "BRÖLLOPSFEBER is Stockholm's and Sweden's largest and extremely popular wedding fair and takes place at Stockholmsmässan Älvsjö. We have gathered the most and the best of all wedding companies in the wedding industry, fo",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-02-27|stockholmsmassan.se/en/calendar/brollopsfeber-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": "empack-dortmund-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Bröllopsfeber 2027",
+  "start": "2027-02-27",
+  "ende": "2027-02-28",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/brollopsfeber-2027/",
+  "veranstalter": "",
+  "kurz": "BRÖLLOPSFEBER är Stockholms och Sveriges största och oerhört populära bröllopsmässa och går på Stockholmsmässan Älvsjö. Vi har samlat det mesta och det bästa av alla bröllopsföretag i bröllopsbranschen, för alla smaker o",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-27|stockholmsmassan.se/kalender/brollopsfeber-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": "empack-dortmund-2027",
+  "entscheidung": ""
  },
  {
   "titel": "The National Equine Show 2027 - Day 1",
@@ -9890,6 +10537,32 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "getec-2027",
   "entscheidung": ""
+ },
+ {
+  "titel": "Founders Circle \"Tissue Restoration\" (MedTech)",
+  "start": "2027-03-01",
+  "ende": "2027-03-01",
+  "ort": "BayStartUP Eventspace, Agnes-Pockels-Bogen 1, 80992 München-Moosach",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-a31355bae1a2438da08a8dfbde059f60?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-03-01|baystartup.de/termine/detailview/event-a31355bae1a2438da08a8dfbde059f60",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Medizintechnik)"
  },
  {
   "titel": "HIP - Horeca Profesional Expo",
@@ -10059,6 +10732,32 @@
   "zuerst_gesehen": "2026-11-24",
   "erfasst_als": "dynamo-forum-fuer-fahrdynamik-antriebsstrang-und-motortechni-2027",
   "entscheidung": "aufgenommen: dynamo-forum-fuer-fahrdynamik-antriebsstrang-und-motortechni-2027"
+ },
+ {
+  "titel": "European Energy Efficiency Conference 2027 (Wels, Austria)",
+  "start": "2027-03-03",
+  "ende": "2027-03-05",
+  "ort": "Stadthalle Wels, Pollheimerstrasse 1, Wels, 4600, Austria",
+  "land": "",
+  "online": false,
+  "url": "https://ectp.info/event/european-energy-efficiency-conference-2027-wels-austria/",
+  "veranstalter": "",
+  "kurz": "Where the Energy Efficiency World Meets: European Energy Efficiency Conference 2027Energy Efficiency – ✓Affordable. ✓Secure. ✓Sustainable. This is the motto of the European Energy Efficiency Conference 2027 on 3 – 5 Marc",
+  "methode": "ical",
+  "quelle_id": "ectp-events",
+  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-03-03|ectp.info/event/european-energy-efficiency-conference-2027-wels-austria",
+  "quellen": [
+   "ectp-events"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "energy-systems-expo-2027",
+  "entscheidung": ""
  },
  {
   "titel": "Green Angels Summit.NRW 2027",
@@ -10687,6 +11386,52 @@
   "zuerst_gesehen": "2026-12-18",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Übersichtsseite, kein einzelner Termin"
+ },
+ {
+  "titel": "Antikmässan 2027",
+  "start": "2027-03-11",
+  "ende": "2027-03-14",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/nya-antikmassan-2027/",
+  "veranstalter": "Numera Mässor",
+  "kurz": "Nya Antikmässan is the Nordic region's largest antique market where visitors can buy antiques, vintage, modern design, art, curios and building preservation from our exhibitors and take your finds home with you directly!",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-11|stockholmsmassan.se/en/calendar/nya-antikmassan-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "ideenreich-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Antikmässan 2027",
+  "start": "2027-03-11",
+  "ende": "2027-03-14",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/antikmassan-2027/",
+  "veranstalter": "",
+  "kurz": "Möt antikhandlare från hela landet på Antikmässan – Sveriges största mötesplats för antikviteter, konst, design och vintage! Här samlas kunniga handlare och utställare med ett brett utbud av unika föremål, antikviteter m",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-11|stockholmsmassan.se/kalender/antikmassan-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "ideenreich-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "BVA Live 2027 - Day 1",
@@ -11509,6 +12254,31 @@
   "entscheidung": "abgelehnt: Publikumsmesse"
  },
  {
+  "titel": "BauZ! Congress 2027  (Vienna)",
+  "start": "2027-03-15",
+  "ende": "2027-03-17",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://ectp.info/event/bauz-congress-2027-vienna/",
+  "veranstalter": "",
+  "kurz": "Vienna Congress on Sustainable BuildingThe BauZ! congresses have been organised by the IBO together with Austrian and international partners since 2004. They offer two days of plenary lectures, panel discussions and exch",
+  "methode": "ical",
+  "quelle_id": "ectp-events",
+  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-03-15|ectp.info/event/bauz-congress-2027-vienna",
+  "quellen": [
+   "ectp-events"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "bauz-kongress-2027",
+  "entscheidung": "aufgenommen: bauz-kongress-2027"
+ },
+ {
   "titel": "Data to Value: Bessere Entscheidungen für Agrartechnik und Co.",
   "start": "2027-03-15",
   "ende": "2027-03-15",
@@ -11636,6 +12406,54 @@
   "zuerst_gesehen": "2026-12-01",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
+ },
+ {
+  "titel": "Bergdagarna 2026",
+  "start": "2027-03-16",
+  "ende": "2027-03-17",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/bergdagarna-2026/",
+  "veranstalter": "Svenska Bergteknikföreningen",
+  "kurz": "Bergdagarna, 16-17 March – Sweden’s largest meeting place for the rock engineering industry! Bergdagarna, comprising Rock Mechanics Day and Rock Engineering Day, is organised by the Swedish Rock Engineering Association a",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-03-16|stockholmsmassan.se/en/calendar/bergdagarna-2026",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "bergdagarna-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Bergdagarna 2027",
+  "start": "2027-03-16",
+  "ende": "2027-03-17",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/bergdagarna-2027/",
+  "veranstalter": "",
+  "kurz": "Bergdagarna 16–17 mars – Sveriges största mötesplats för bergbyggnadsbranschen! Bergdagarna som innefattar Bergmekanikdagen och Bergteknikdagen arrangeras av Svenska Bergteknikföreningen och är en etablerad mötesplats me",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-16|stockholmsmassan.se/kalender/bergdagarna-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "bauz-kongress-2027",
+  "entscheidung": "aufgenommen: bergdagarna-2027"
  },
  {
   "titel": "Digital Health Rewired 2027 - Day 1",
@@ -12050,6 +12868,54 @@
   "entscheidung": ""
  },
  {
+  "titel": "Grundläggningsdagen 2027",
+  "start": "2027-03-18",
+  "ende": "2027-03-18",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/grundlaggningsdagen-2026/",
+  "veranstalter": "Svenska Geotekniska Föreningen",
+  "kurz": "Grundläggningsdagen is an annual industry day aimed at contractors, clients, consultants, public authorities and others involved in the field of foundation engineering in a broad sense",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-03-18|stockholmsmassan.se/en/calendar/grundlaggningsdagen-2026",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "bauz-kongress-2027",
+  "entscheidung": "aufgenommen: grundlaeggningsdagen-2027"
+ },
+ {
+  "titel": "Grundläggningsdagen 2027",
+  "start": "2027-03-18",
+  "ende": "2027-03-18",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/grundlaggningsdagen-2027/",
+  "veranstalter": "",
+  "kurz": "Grundläggningsdagen är en årlig branschdag som riktar sig till entreprenörer, beställare, konsulter, myndigheter med flera inom grundläggningsområdet i vid bemärkelse.",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-18|stockholmsmassan.se/kalender/grundlaggningsdagen-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "bauz-kongress-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "ITB Berlin 2027",
   "start": "2027-03-18",
   "ende": "2027-03-18",
@@ -12095,6 +12961,52 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "intralogistex-2027",
   "entscheidung": "schon erfasst: intralogistex-2027"
+ },
+ {
+  "titel": "Trädgårdsmässan Nordiska Trädgårdar 2027",
+  "start": "2027-03-18",
+  "ende": "2027-03-21",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/tradgardsmassan-nordiska-tradgardar-2027/",
+  "veranstalter": "Villa- &#038; Trädgårdsmässor i Sverige AB",
+  "kurz": "Nordiska Trädgårdar is Scandinavia's largest garden fair – a four-day meeting place for over 55 000 garden enthusiasts. Here, growers, designers and green brands come together to inspire and be inspired. Take part in ric",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-18|stockholmsmassan.se/en/calendar/tradgardsmassan-nordiska-tradgardar-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "mipim-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Trädgårdsmässan Nordiska Trädgårdar 2027",
+  "start": "2027-03-18",
+  "ende": "2027-03-21",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/tradgardsmassan-nordiska-tradgardar-2027/",
+  "veranstalter": "",
+  "kurz": "Nordiska Trädgårdar är Nordens största trädgårdsmässa – en fyra dagar lång mötesplats för över 55 000 trädgårdsälskare. Här möts odlare, formgivare och gröna varumärken för att inspirera och låta sig inspireras. Ta del a",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-18|stockholmsmassan.se/kalender/tradgardsmassan-nordiska-tradgardar-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "mipim-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "Arnold Sports Festival UK 2027 - Day 1",
@@ -12169,6 +13081,52 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
+  "titel": "Sportfiskemässan 2027",
+  "start": "2027-03-19",
+  "ende": "2027-03-21",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/sportfiskemassan-2027/",
+  "veranstalter": "Easyfairs Nordic",
+  "kurz": "Sportfishing Expo 2027 is back – bigger, sharper, and more action-packed than ever! Three days filled with the latest gear, hot new products, and top names in sportfishing. Test equipment, get expert tips, and be inspire",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-19|stockholmsmassan.se/en/calendar/sportfiskemassan-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "automotive-logistics-europe-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Sportfiskemässan 2027",
+  "start": "2027-03-19",
+  "ende": "2027-03-21",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/sportfiskemassan-2027/",
+  "veranstalter": "",
+  "kurz": "Sportfiskemässan 2027 är tillbaka – större, vassare och mer actionfylld än någonsin! Tre dagar fyllda med nyheter, heta produkter och möten med sportfiskets största profiler. Testa utrustning, få experttips och inspirera",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-19|stockholmsmassan.se/kalender/sportfiskemassan-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "automotive-logistics-europe-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "Verleihung Goldene Meisterbriefe",
   "start": "2027-03-19",
   "ende": "2027-03-19",
@@ -12213,6 +13171,31 @@
    "messe-nec"
   ],
   "zuerst_gesehen": "2026-11-05",
+  "erfasst_als": "intralogistex-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Kick it Expo 2027",
+  "start": "2027-03-20",
+  "ende": "2027-03-21",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/kick-it-expo-2027/",
+  "veranstalter": "",
+  "kurz": "Träffa spelare och profiler på Kick it Expo, upplev freestyle, utmana kompisarna i tävlingar, testa det senaste inom fotboll och upptäck fotbollskort, vintagetröjor och mycket mer. Säkra din biljett och upplev den bästa ",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-03-20|stockholmsmassan.se/kalender/kick-it-expo-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-21",
   "erfasst_als": "intralogistex-2027",
   "entscheidung": ""
  },
@@ -12550,7 +13533,7 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Innovation Coffee mit Neue Materialien Bayreuth GmbH",
+  "titel": "Innovation Coffee: Titan in Form in Zusammenarbeit mit der Neue Materialien Bayreuth GmbH",
   "start": "2027-03-24",
   "ende": "2027-03-24",
   "ort": "",
@@ -12746,6 +13729,58 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "BuildTech Week 2027 (Berlin)",
+  "start": "2027-04-06",
+  "ende": "2027-04-07",
+  "ort": "Park Inn by Radisson Berlin Alexanderplatz, Alexanderpl. 7, Berlin, 10178, Germany",
+  "land": "",
+  "online": false,
+  "url": "https://ectp.info/event/buildtech-week-2027/",
+  "veranstalter": "",
+  "kurz": "Under the theme “Future Built: Smart, Sustainable and Technology- Driven Environments”, the 5th World Conference on Construction & Building Technology (BuildTech Week 2027)  brings together architects, developers, constr",
+  "methode": "ical",
+  "quelle_id": "ectp-events",
+  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Bau & Immobilien",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-04-06|ectp.info/event/buildtech-week-2027",
+  "quellen": [
+   "ectp-events"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "siliconpv-2027",
+  "entscheidung": "aufgenommen: buildtech-week-2027"
+ },
+ {
+  "titel": "Businessplan Wettbewerb 2027 | Phase 2: Q&A-Session",
+  "start": "2027-04-06",
+  "ende": "2027-04-06",
+  "ort": "eu01web.zoom.us/meeting/register/JBZzijuTSlG8OPBXgAC-Ag",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-3f1af284b3494bd395980413b8c7c1ea?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-04-06|baystartup.de/termine/detailview/event-3f1af284b3494bd395980413b8c7c1ea",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "siliconpv-2027",
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
+ },
+ {
   "titel": "Digitale Kaffeepause: Fördermittel 1x1 - was sollten Sie beachten?",
   "start": "2027-04-06",
   "ende": "2027-04-06",
@@ -12919,6 +13954,52 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "valve-world-expo-2026",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "ESCMID Global 2027",
+  "start": "2027-04-09",
+  "ende": "2027-04-13",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/escmid-global-2027/",
+  "veranstalter": "ESCMID",
+  "kurz": "ESCMID Global is one of the largest and foremost congresses in the field of infection. Leading experts in infectious diseases and clinical microbiology meet at ESCMID Global to exchange ideas and explore the latest innov",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-09|stockholmsmassan.se/en/calendar/escmid-global-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "ESCMID Global 2027",
+  "start": "2027-04-09",
+  "ende": "2027-04-13",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/escmid-global-2027/",
+  "veranstalter": "",
+  "kurz": "ESCMID Global är en av de största och främsta kongresserna inom infektionsområdet. Ledande experter inom infektionssjukdomar och klinisk mikrobiologi möts på ESCMID Global för att utbyta idéer och utforska de senaste inn",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-09|stockholmsmassan.se/kalender/escmid-global-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "Mario Barth",
@@ -13711,6 +14792,31 @@
   "entscheidung": "schon erfasst: commercial-vehicle-show-2027"
  },
  {
+  "titel": "EU Energy Summit 2027 (Brussels)",
+  "start": "2027-04-21",
+  "ende": "2027-04-22",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://ectp.info/event/eu-energy-summit-2027-brussels/",
+  "veranstalter": "",
+  "kurz": "Europe enters 2027 after its second major energy shock in five years. The 2026 crisis showed how quickly disruption travels from energy markets to factories, transport and households. The focus is now on turning emergenc",
+  "methode": "ical",
+  "quelle_id": "ectp-events",
+  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Energie & Solar"
+  ],
+  "schluessel": "2027-04-21|ectp.info/event/eu-energy-summit-2027-brussels",
+  "quellen": [
+   "ectp-events"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "eu-energy-summit-2027-brussels-2027",
+  "entscheidung": "aufgenommen: eu-energy-summit-2027-brussels-2027"
+ },
+ {
   "titel": "Fachforum Handwerk, Beratung und Planung",
   "start": "2027-04-21",
   "ende": "2027-04-22",
@@ -13758,6 +14864,55 @@
   "zuerst_gesehen": "2026-12-03",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
+ },
+ {
+  "titel": "Nordbygg Väst 2027",
+  "start": "2027-04-21",
+  "ende": "2027-04-22",
+  "ort": "Åbymässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/nordbygg-vast-2027/",
+  "veranstalter": "Stockholmsmässan",
+  "kurz": "Nordbygg Väst is a regional meeting place in Gothenburg for suppliers, decision-makers and professionals from the construction and property industry. Over two intensive days, Nordbygg Väst creates an effective meeting pl",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Bau & Immobilien",
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-04-21|stockholmsmassan.se/en/calendar/nordbygg-vast-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Nordbygg Väst 2027",
+  "start": "2027-04-21",
+  "ende": "2027-04-22",
+  "ort": "Åbymässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/nordbygg-vast-2027/",
+  "veranstalter": "",
+  "kurz": "Nordbygg Väst är en regional mötesplats i Göteborg där leverantörer, beslutsfattare och yrkesverksamma inom bygg- och fastighetsbranschen möts. Under två intensiva dagar skapas en effektiv mötesplats för affärer, nätverk",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-21|stockholmsmassan.se/kalender/nordbygg-vast-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "Bus & Coach Expo 2027 - Day 3",
@@ -14192,6 +15347,55 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
+  "titel": "Train & Rail 2027",
+  "start": "2027-04-27",
+  "ende": "2027-04-27",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/train-rail-2027/",
+  "veranstalter": "Swedtrain",
+  "kurz": "Train & Rail is the Nordic region’s largest trade fair for the rail industry – and the obvious meeting place for anyone who wants to develop the sustainable transport of the future. As an exhibitor, you will have the opp",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-04-27|stockholmsmassan.se/en/calendar/train-rail-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "changenow-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Train & Rail 2027",
+  "start": "2027-04-27",
+  "ende": "2027-04-27",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/train-rail-2027/",
+  "veranstalter": "",
+  "kurz": "Train & Rail är Nordens största mässa för järnvägsbranschen – och den självklara mötesplatsen för alla som vill utveckla framtidens hållbara transporter. Som utställare får du möjlighet att visa upp dina produkter, nätve",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-27|stockholmsmassan.se/kalender/train-rail-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "changenow-2027",
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
   "titel": "Unternehmerreise nach Norditalien mit Staatssekretär Tobias Gotthardt",
   "start": "2027-04-27",
   "ende": "2027-04-30",
@@ -14620,6 +15824,54 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
   "entscheidung": "schon erfasst: berliner-energietage-2027"
+ },
+ {
+  "titel": "Arena Ung Företagsamhet 2027",
+  "start": "2027-05-03",
+  "ende": "2027-05-04",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/arena-ung-foretagsamhet-2027/",
+  "veranstalter": "Ung Företagsamhet i Sverige",
+  "kurz": "Welcome to Arena: Young Entrepreneurship—a unique venue for young entrepreneurs, schools, policymakers, and the business community, with a focus on youth entrepreneurship. Here, we explore how Young Entrepreneurship—from",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-05-03|stockholmsmassan.se/en/calendar/arena-ung-foretagsamhet-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-17",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
+ },
+ {
+  "titel": "Arena: Ung Företagsamhet 2027",
+  "start": "2027-05-03",
+  "ende": "2027-05-04",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/arena-ung-foretagsamhet-2027/",
+  "veranstalter": "",
+  "kurz": "Ung Företagsamhet – en unik mötesplats för unga entreprenörer, skola, politik och näringsliv samlas med fokus på ungas entreprenörskap. Här utforskar vi hur Ung Företagsamhet, från grundskolan till gymnasiet och genom UF",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-05-03|stockholmsmassan.se/kalender/arena-ung-foretagsamhet-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-17",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
  },
  {
   "titel": "The Baby Show - Day 1",
@@ -15208,6 +16460,32 @@
   "entscheidung": "aufgenommen: utility-week-live-2027"
  },
  {
+  "titel": "CYBERSEC EUROPE - Brussels Expo",
+  "start": "2027-05-27",
+  "ende": "2027-05-27",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.brussels-expo.com/event/cybersec-europe-4/",
+  "veranstalter": "Brussels Expo",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "messe-brussels-expo",
+  "quelle_name": "Brussels Expo – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-05-27|brussels-expo.com/event/cybersec-europe-4",
+  "quellen": [
+   "messe-brussels-expo"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
   "titel": "Berliner Energietage 2027",
   "start": "2027-05-30",
   "ende": "2027-06-02",
@@ -15255,6 +16533,32 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
+ },
+ {
+  "titel": "Investorenkonferenz VentureCon Bioeconomy",
+  "start": "2027-06-01",
+  "ende": "2027-06-01",
+  "ort": "Werksviertel München",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-25582903dc9f4601ab212bfe4ede0276?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-06-01|baystartup.de/termine/detailview/event-25582903dc9f4601ab212bfe4ede0276",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-12-01",
+  "erfasst_als": "investorenkonferenz-venturecon-bioeconomy-2027",
+  "entscheidung": "aufgenommen: investorenkonferenz-venturecon-bioeconomy-2027"
  },
  {
   "titel": "LfA-Finanzierungssprechtag in Regensburg",
@@ -15789,6 +17093,55 @@
   "entscheidung": "abgelehnt: Publikumsmesse"
  },
  {
+  "titel": "CIRED 2027",
+  "start": "2027-06-14",
+  "ende": "2027-06-17",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/cired-2027/",
+  "veranstalter": "AIM Association des Alumni de l’Institut Montefiore",
+  "kurz": "CIRED is the leading forum for the global electricity distribution community. If your work is in the design, construction or operation of public distribution systems, or large installations using electrical energy, you w",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Bau & Immobilien",
+   "Energie & Solar"
+  ],
+  "schluessel": "2027-06-14|stockholmsmassan.se/en/calendar/cired-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "achema-2027",
+  "entscheidung": "aufgenommen: cired-2027"
+ },
+ {
+  "titel": "CIRED 2027",
+  "start": "2027-06-14",
+  "ende": "2027-06-17",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/cired-2027/",
+  "veranstalter": "",
+  "kurz": "CIRED är det ledande forumet för det globala samfundet inom eldistribution. Om du arbetar med design, konstruktion eller drift av offentliga distributionssystem eller stora installationer som använder elektrisk energi, k",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-14|stockholmsmassan.se/kalender/cired-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "achema-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "Accelerate Tomorrow AI Summit 2027",
   "start": "2027-06-15",
   "ende": "2026-06-16",
@@ -15812,6 +17165,32 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "achema-2027",
   "entscheidung": "aufgenommen: accelerate-tomorrow-ai-summit-2027"
+ },
+ {
+  "titel": "Businessplan Wettbewerb 2027 | Phase 3: Q&A-Session",
+  "start": "2027-06-15",
+  "ende": "2027-06-15",
+  "ort": "eu01web.zoom.us/meeting/register/IqQ9iwqJSsWxGoWnCjXNyQ",
+  "land": "",
+  "online": true,
+  "url": "https://www.baystartup.de/termine/detailview/event-a9b0e3bdc2914a8ebb9a841874199313?no_cache=1",
+  "veranstalter": "BayStartUP",
+  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "baystartup",
+  "quelle_name": "BayStartUP – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-06-15|baystartup.de/termine/detailview/event-a9b0e3bdc2914a8ebb9a841874199313",
+  "quellen": [
+   "baystartup"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "achema-2027",
+  "entscheidung": "aufgenommen: businessplan-wettbewerb-2027-q-a-session-phase-3-2027"
  },
  {
   "titel": "The Big Bang Fair 2027 - Day 1",
@@ -16121,6 +17500,32 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-11-21",
+  "erfasst_als": "metec-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "European Sustainable Energy Week 2027 (Brussels & online)",
+  "start": "2027-06-23",
+  "ende": "2027-06-25",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://ectp.info/event/european-sustainable-energy-week-2027/",
+  "veranstalter": "",
+  "kurz": "As Europe continues to strengthen its energy security, competitiveness and resilience, the European Sustainable Energy Week (EUSEW) will bring the clean energy community together to discuss key policy trends and perspect",
+  "methode": "ical",
+  "quelle_id": "ectp-events",
+  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-06-23|ectp.info/event/european-sustainable-energy-week-2027",
+  "quellen": [
+   "ectp-events"
+  ],
+  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "metec-2027",
   "entscheidung": ""
  },
@@ -16489,6 +17894,54 @@
   "entscheidung": "aufgenommen: deutscher-grosswaermepumpen-kongress-2027"
  },
  {
+  "titel": "Samhällsbyggararenan 2026",
+  "start": "2027-06-29",
+  "ende": "2027-07-01",
+  "ort": "Almedalen",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/samhallsbyggararenan-2026/",
+  "veranstalter": "Stockholmsmässan",
+  "kurz": "Samhällsbyggararenan in Almedalen welcomes community builders who challenge, develop and drive the green transition. Together with our partners, we focus on dialogues that promote sustainable and resilient communities.",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-06-29|stockholmsmassan.se/en/calendar/samhallsbyggararenan-2026",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
+ },
+ {
+  "titel": "Samhällsbyggararenan 2027",
+  "start": "2027-06-29",
+  "ende": "2027-07-01",
+  "ort": "Almedalen",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/samhallsbyggararenan-2027/",
+  "veranstalter": "",
+  "kurz": "På Samhällsbyggarenan i Almedalen välkomnar vi samhällsbyggare som utmanar, utvecklar och driver på den gröna omställningen. Tillsammans med våra partners fokuserar vi på dialoger som främjar hållbara och resilienta samh",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-29|stockholmsmassan.se/kalender/samhallsbyggararenan-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": "isarc-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "bio:cap",
   "start": "2027-06-30",
   "ende": "2027-06-30",
@@ -16590,6 +18043,52 @@
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein belegter Branchenbezug"
+ },
+ {
+  "titel": "ESHRE 43rd Annual Meeting 2027",
+  "start": "2027-07-04",
+  "ende": "2027-07-07",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/eshre-43rd-annual-meeting-2027/",
+  "veranstalter": "European Society of Human Reproduction and Embryology",
+  "kurz": "ESHRE 2027 is the world's leading congress in reproductive science and medicine. Bringing more than 10,000 clinicians, scientists, embryologists, nurses and other reproductive health professionals to Stockholm. Over four",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-07-04|stockholmsmassan.se/en/calendar/eshre-43rd-annual-meeting-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
+ },
+ {
+  "titel": "ESHRE 43rd Annual Meeting 2027",
+  "start": "2027-07-04",
+  "ende": "2027-07-07",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/eshre-43rd-annual-meeting-2027/",
+  "veranstalter": "",
+  "kurz": "ESHRE 2027 is the world’s leading congress in reproductive science and medicine. Bringing more than 10,000 clinicians, scientists, embryologists, nurses and other reproductive health professionals to Stockholm. Over four",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-07-04|stockholmsmassan.se/kalender/eshre-43rd-annual-meeting-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
  },
  {
   "titel": "Smart Health Asia 2027",
@@ -16928,6 +18427,105 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "wie-nutze-ich-ki-um-schneller-auf-bessere-ideen-zu-kommen-2027",
   "entscheidung": "aufgenommen: wie-nutze-ich-ki-um-schneller-auf-bessere-ideen-zu-kommen-2027"
+ },
+ {
+  "titel": "Formex August 2027",
+  "start": "2027-08-24",
+  "ende": "2027-08-26",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/formex-aug-2027/",
+  "veranstalter": "Stockholmsmässan",
+  "kurz": "Formex is the Nordic region’s most important venue for interior design and offers a unique opportunity to network with others in the industry. If you work in the interior design, design, or gift industries, this is where",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-08-24|stockholmsmassan.se/en/calendar/formex-aug-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Formex augusti 2027",
+  "start": "2027-08-24",
+  "ende": "2027-08-26",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/formex-aug-2027/",
+  "veranstalter": "",
+  "kurz": "Formex är Nordens viktigaste mötesplats för inredningsdesign och erbjuder en unik möjlighet till att nätverka med andra i branschen. Här kan du som är verksam inom inrednings-, design- och presentbranschen möta nationell",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-08-24|stockholmsmassan.se/kalender/formex-aug-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Retail Technology 2027",
+  "start": "2027-08-24",
+  "ende": "2027-08-25",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/retail-technology-2027/",
+  "veranstalter": "Nordic Live Expo AB",
+  "kurz": "SNACKEX is the industry-defining trade fair for salty snacks and nuts. SNACKEX brings together all stages of the demand and supply chain and provides a unique opportunity to buy, sell and network with senior management, ",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung",
+   "Logistik & Handel"
+  ],
+  "schluessel": "2027-08-24|stockholmsmassan.se/en/calendar/retail-technology-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Retail Technology 2027",
+  "start": "2027-08-24",
+  "ende": "2027-08-25",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/retail-technology-2027/",
+  "veranstalter": "",
+  "kurz": "Retail Technology är mötesplatsen för alla som vill forma framtidens handel. Här samlas retailbranschens beslutsfattare, innovatörer och ledande leverantörer för att utforska teknik, idéer och lösningar som skapar bättre",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Logistik & Handel"
+  ],
+  "schluessel": "2027-08-24|stockholmsmassan.se/kalender/retail-technology-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "CARAVAN SALON Düsseldorf",
@@ -17830,6 +19428,100 @@
   "entscheidung": ""
  },
  {
+  "titel": "Sectech 2025",
+  "start": "2027-10-26",
+  "ende": "2027-10-27",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/sectech-2025/",
+  "veranstalter": "AR media",
+  "kurz": "Sectech is Scandinavia’s leading event for technology-based security solutions. Discover the latest trends Stay up to date with developments in the security technology sector, with a particular focus on physical security",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-10-26|stockholmsmassan.se/en/calendar/sectech-2025",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-27",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "Sectech 2027",
+  "start": "2027-10-26",
+  "ende": "2027-10-27",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/sectech-2027/",
+  "veranstalter": "",
+  "kurz": "Sectec är skandinaviens ledande event för teknikbaserade säkerhetslösningar.  Upptäck de senaste trenderna Håll dig ajour med vad som händer inom det säkerhetstekniska området, med särskild betoning på fysisk säkerhet. V",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-10-26|stockholmsmassan.se/kalender/sectech-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-27",
+  "erfasst_als": "oiw-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Totalförsvarsmässan 2027",
+  "start": "2027-10-26",
+  "ende": "2027-10-28",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/totalforsvarsmassan-2027/",
+  "veranstalter": "Stockholmsmässan",
+  "kurz": "National Defence Expo - where stakeholders with a common goal come together: to strengthen Sweden’s resilience. Discover new solutions, engage in important conversations, and attend meetings that could lead to your next ",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-10-26|stockholmsmassan.se/en/calendar/totalforsvarsmassan-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "oiw-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Totalförsvarsmässan 2027",
+  "start": "2027-10-26",
+  "ende": "2027-10-28",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/totalforsvarsmassan-2027/",
+  "veranstalter": "",
+  "kurz": "Totalförsvarsmässan, här möts aktörer med ett gemensamt mål: att stärka Sveriges motståndskraft. Ta del av nya lösningar, viktiga samtal och möten som kan leda till nästa avgörande samarbete. Totalförsvarsmässan samlar m",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-10-26|stockholmsmassan.se/kalender/totalforsvarsmassan-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "oiw-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "International Contract Fair for Interior Design Industry - Warsaw Home & Contract 2027",
   "start": "2027-10-27",
   "ende": "2027-10-30",
@@ -17999,6 +19691,54 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "Comic Con Stockholm Winter 2027",
+  "start": "2027-11-05",
+  "ende": "2027-11-07",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/comic-con-stockholm-winter-2027/",
+  "veranstalter": "EasyFairs Nordic",
+  "kurz": "Comic Con, experience the Nordic region’s largest event for everyone who loves pop culture. An adventure for all ages!",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-11-05|stockholmsmassan.se/en/calendar/comic-con-stockholm-winter-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-19",
+  "erfasst_als": "ecomondo-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Comic Con Stockholm Winter 2027",
+  "start": "2027-11-05",
+  "ende": "2027-11-07",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/comic-con-stockholm-winter-2027/",
+  "veranstalter": "",
+  "kurz": "Comic Con, upplev Nordens största mötesplats för alla som älskar populärkultur. Ett äventyr för alla åldrar!",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-11-05|stockholmsmassan.se/kalender/comic-con-stockholm-winter-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-19",
+  "erfasst_als": "ecomondo-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "DGN",
   "start": "2027-11-06",
   "ende": "2027-11-06",
@@ -18097,6 +19837,57 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "Odontologisk Riksstämma & Swedental 2027",
+  "start": "2027-11-17",
+  "ende": "2027-11-19",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/odontological-general-assembly-swedental-2027/",
+  "veranstalter": "Stockholmsmässan",
+  "kurz": "The largest meeting place for the entire dental sector in the Nordic region At the Annual Dental Congress & Swedental, the dental industry comes together to gain up-to-date insights into research, innovation, and new pro",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-11-17|stockholmsmassan.se/en/calendar/odontological-general-assembly-swedental-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "hochschulgruendertag-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Odontologisk Riksstämma & Swedental 2027",
+  "start": "2027-11-17",
+  "ende": "2027-11-19",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/odontologisk-riksstamma-swedental-2027/",
+  "veranstalter": "",
+  "kurz": "Nordens största mötesplats för hela tandvården På Odontologisk riksstämma & Swedental träffas tandvårdsbranschen för att få en aktuell bild av forskning, innovation och produktnyheter. En unik mötesplats där hela tandvår",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-11-17|stockholmsmassan.se/kalender/odontologisk-riksstamma-swedental-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "hochschulgruendertag-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "Fresh Food Expo Asia Pacific",
   "start": "2027-11-18",
   "ende": "2027-11-18",
@@ -18167,6 +19958,52 @@
   ],
   "zuerst_gesehen": "2026-12-15",
   "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Gymnasiemässan 2027",
+  "start": "2027-11-23",
+  "ende": "2027-11-25",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/gymnasiemassan-2027/",
+  "veranstalter": "",
+  "kurz": "Welcome to Gymnasiemässan – the first step towards choosing an upper secondary school! Here, students in year 9 and their guardians have a unique opportunity to explore different programs, meet schools and get answers to",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-11-23|stockholmsmassan.se/en/calendar/gymnasiemassan-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "bim-world-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Gymnasiemässan 2027",
+  "start": "2027-11-23",
+  "ende": "2027-11-25",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/gymnasiemassan-2027/",
+  "veranstalter": "",
+  "kurz": "Välkommen till Gymnasiemässan – första steget mot gymnasievalet! Här får elever i årskurs 9 och deras vårdnadshavare en unik möjlighet att utforska olika utbildningar, träffa skolor och få svar på viktiga frågor om antag",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-11-23|stockholmsmassan.se/kalender/gymnasiemassan-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "bim-world-2027",
   "entscheidung": ""
  },
  {
@@ -18366,6 +20203,54 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
+  "titel": "Formex January 2028",
+  "start": "2028-01-18",
+  "ende": "2028-01-20",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/formex-jan-2028/",
+  "veranstalter": "Stockholmsmässan",
+  "kurz": "Formex is the Nordic region's most important meeting place for interior design and offers a unique opportunity to network with others in the industry. Here you can meet national and international buyers, wholesalers, imp",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2028-01-18|stockholmsmassan.se/en/calendar/formex-jan-2028",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "euroguss-2028",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Formex januari 2028",
+  "start": "2028-01-18",
+  "ende": "2028-01-20",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/formex-jan-2028/",
+  "veranstalter": "",
+  "kurz": "Formex är Nordens viktigaste mötesplats för inredningsdesign och erbjuder en unik möjlighet till att nätverka med andra i branschen. Här kan du som är verksam inom inrednings-, design- och presentbranschen möta nationell",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2028-01-18|stockholmsmassan.se/kalender/formex-jan-2028",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "euroguss-2028",
+  "entscheidung": ""
+ },
+ {
   "titel": "AGRAR Unternehmertage",
   "start": "2028-02-04",
   "ende": "2028-02-04",
@@ -18413,6 +20298,54 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "LLB Expo 2028",
+  "start": "2028-03-21",
+  "ende": "2028-03-23",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/llb-expo-2028/",
+  "veranstalter": "Stockholmsmässan",
+  "kurz": "LLB Expo once again brought the industry together for three days filled with technology, creativity, and inspiring encounters. Visitors and exhibitors had the opportunity to discover new products and solutions, exchange ",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2028-03-21|stockholmsmassan.se/en/calendar/llb-expo-2028",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "eurocoat-2028",
+  "entscheidung": ""
+ },
+ {
+  "titel": "LLB Expo 2028",
+  "start": "2028-03-21",
+  "ende": "2028-03-23",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/llb-expo-2028/",
+  "veranstalter": "",
+  "kurz": "LLB Expo samlade återigen branschen för tre dagar fyllda av teknik, kreativitet och inspirerande möten. Besökare och utställare fick upptäcka nya produkter och lösningar, utbyta kunskap och ta del av utvecklingen inom lj",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2028-03-21|stockholmsmassan.se/kalender/llb-expo-2028",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "eurocoat-2028",
+  "entscheidung": ""
+ },
+ {
   "titel": "Tube",
   "start": "2028-04-03",
   "ende": "2028-04-07",
@@ -18458,6 +20391,55 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
+ },
+ {
+  "titel": "Nordbygg 2028",
+  "start": "2028-04-25",
+  "ende": "2028-04-28",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/nordbygg-2028/",
+  "veranstalter": "Stockholmsmässan",
+  "kurz": "Nordbygg is the Nordic region’s largest and most dynamic meeting place for the construction and real estate industry, offering the latest knowledge and business opportunities.",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Bau & Immobilien",
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2028-04-25|stockholmsmassan.se/en/calendar/nordbygg-2028",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "digitalbau-2028",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Nordbygg 2028",
+  "start": "2028-04-25",
+  "ende": "2028-04-28",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/nordbygg-2028/",
+  "veranstalter": "",
+  "kurz": "Nordbygg är Nordens största och mest dynamiska mötesplats för bygg- och fastighetsbranschen, och erbjuder ny kunskap och affärsmöjligheter.",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2028-04-25|stockholmsmassan.se/kalender/nordbygg-2028",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "digitalbau-2028",
+  "entscheidung": ""
  },
  {
   "titel": "18. Optatec",
@@ -18552,6 +20534,31 @@
   "zuerst_gesehen": "2026-11-28",
   "erfasst_als": "ifat-2028",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "TRA 2028 – Transport Research Arena (Milan)",
+  "start": "2028-06-05",
+  "ende": "2028-06-08",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://ectp.info/event/tra-2028-transport-research-arena-milan/",
+  "veranstalter": "",
+  "kurz": "The next Transport Research Arena (TRA), Europe’s foremost conference covering all transport modes and aspects of mobility, will take place in Milan, Italy, from 5 to 8 June 2028. It will bring together researchers, indu",
+  "methode": "ical",
+  "quelle_id": "ectp-events",
+  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2028-06-05|ectp.info/event/tra-2028-transport-research-arena-milan",
+  "quellen": [
+   "ectp-events"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": "tra-2028-transport-research-arena-2028",
+  "entscheidung": "aufgenommen: tra-2028-transport-research-arena-2028"
  },
  {
   "titel": "09. Stanztec",
