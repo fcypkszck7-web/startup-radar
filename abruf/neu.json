@@ -120,6 +120,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Pixel Zoo Ocean - eine immersive Reise durch den Ozean",
+  "start": "2027-01-10",
+  "ende": "2027-01-10",
+  "ort": "llwirkergasse 4, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/616228",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616228",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-24",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Aufzeichnung: Wärmebrücken am Fensteranschluss",
   "start": "2027-01-12",
   "ende": "2027-01-12",
@@ -217,6 +241,32 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Online-Einstiegsseminar für Existenzgründer im Handwerk in München",
+  "start": "2027-01-18",
+  "ende": "2027-01-18",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.hwk-muenchen.de/termine/online-einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muenchen-74,0,evedetail.html?eve=5219",
+  "veranstalter": "Existenzgründungsberatung der Handwerkskammer für München und Oberbayern",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwk-muenchen",
+  "quelle_name": "Handwerkskammer für München und Oberbayern – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Handwerk",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-18|hwk-muenchen.de/termine/online-einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muenchen-74,0,evedetail.html",
+  "quellen": [
+   "hwk-muenchen"
+  ],
+  "zuerst_gesehen": "2027-01-01",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -342,6 +392,30 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ausstellung \"gefährdet leben. Queere Menschen 1933-1945\"",
+  "start": "2027-01-24",
+  "ende": "2027-01-24",
+  "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622576",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622576",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-24",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -535,6 +609,98 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-11-05",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Blackworks Weekend Festival",
+  "start": "2027-04-02",
+  "ende": "2027-04-03",
+  "ort": "IFEMA, Madrid",
+  "land": "ES",
+  "online": false,
+  "url": "https://www.ifema.es/blackworks-festival",
+  "veranstalter": "IFEMA MADRID",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-ifema",
+  "quelle_name": "IFEMA Madrid – Messekalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-02|ifema.es/blackworks-festival",
+  "quellen": [
+   "messe-ifema"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Antik Almoneda",
+  "start": "2027-04-03",
+  "ende": "2027-04-11",
+  "ort": "IFEMA, Madrid",
+  "land": "ES",
+  "online": false,
+  "url": "https://www.ifema.es/en/almoneda",
+  "veranstalter": "IFEMA MADRID",
+  "kurz": "Antiques, Art Galleries and Collectors Fair",
+  "methode": "json-ld",
+  "quelle_id": "messe-ifema",
+  "quelle_name": "IFEMA Madrid – Messekalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-03|ifema.es/en/almoneda",
+  "quellen": [
+   "messe-ifema"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "MOTORTEC",
+  "start": "2027-04-07",
+  "ende": "2027-04-10",
+  "ort": "IFEMA, Madrid",
+  "land": "ES",
+  "online": false,
+  "url": "https://www.ifema.es/motortec",
+  "veranstalter": "IFEMA MADRID",
+  "kurz": "Feria Internacional de la Industria y Postventa de Automoción",
+  "methode": "json-ld",
+  "quelle_id": "messe-ifema",
+  "quelle_name": "IFEMA Madrid – Messekalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-07|ifema.es/motortec",
+  "quellen": [
+   "messe-ifema"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Adriatique presents X",
+  "start": "2027-04-17",
+  "ende": "2027-04-17",
+  "ort": "IFEMA, Madrid",
+  "land": "ES",
+  "online": false,
+  "url": "https://www.ifema.es/adriatique",
+  "veranstalter": "IFEMA MADRID",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-ifema",
+  "quelle_name": "IFEMA Madrid – Messekalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-17|ifema.es/adriatique",
+  "quellen": [
+   "messe-ifema"
+  ],
+  "zuerst_gesehen": "2027-01-01",
   "erfasst_als": null,
   "entscheidung": ""
  },

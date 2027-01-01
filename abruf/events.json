@@ -1,103 +1,5 @@
 [
  {
-  "titel": "Winter Funland - Day 26",
-  "start": "2026-12-30",
-  "ende": "2026-12-30",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-30|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "AI Unleashed Summit!",
-  "start": "2026-12-31",
-  "ende": "2026-12-31",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://dev.events/conferences/ai-unleashed-summit-whgxztyjcqbpc",
-  "veranstalter": "",
-  "kurz": "Startup meetup Online",
-  "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [
-   "Software, KI & Daten",
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-31|dev.events/conferences/ai-unleashed-summit-whgxztyjcqbpc",
-  "quellen": [
-   "dev-events-at",
-   "dev-events-de"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
- },
- {
-  "titel": "Fristen Kreativwirtschaft",
-  "start": "2026-12-31",
-  "ende": "2026-12-31",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.bayern-innovativ.de/events-termine/kreativwirtschaft/detail/fristen-kreativwirtschaft/",
-  "veranstalter": "",
-  "kurz": "Erfahren Sie hier die aktuellen Förderungsfristen aus der Branche Kreativwirtschaft.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bayern-innovativ",
-  "quelle_name": "Bayern Innovativ – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-31|bayern-innovativ.de/events-termine/kreativwirtschaft/detail/fristen-kreativwirtschaft",
-  "quellen": [
-   "bayern-innovativ"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Fristen Kreativwirtschaft",
-  "start": "2026-12-31",
-  "ende": "2026-12-31",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.bayern-innovativ.de/events-termine/innovationsmanagement/detail/fristen-kreativwirtschaft/",
-  "veranstalter": "",
-  "kurz": "Erfahren Sie hier die aktuellen Förderungsfristen aus der Branche Kreativwirtschaft.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bayern-innovativ",
-  "quelle_name": "Bayern Innovativ – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-31|bayern-innovativ.de/events-termine/innovationsmanagement/detail/fristen-kreativwirtschaft",
-  "quellen": [
-   "bayern-innovativ"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
   "titel": "Winter Funland - Day 27",
   "start": "2026-12-31",
   "ende": "2026-12-31",
@@ -188,6 +90,30 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Ausstellung \"Albert Hiller - Regensburger Leben & Werk, Modelle & Gemälde\"",
+  "start": "2027-01-04",
+  "ende": "2027-01-04",
+  "ort": "AKUSO Regensburg, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622804",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622804",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-26",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur, Freizeit)"
  },
  {
   "titel": "Deadline W A de Vigier Foundation Startup Award",
@@ -290,6 +216,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Jasmin Schmidt: One door opens",
+  "start": "2027-01-05",
+  "ende": "2027-01-05",
+  "ort": "Schaulager Erdel, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/620748",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-05|regensburg.de/veranstaltungen/detail/620748",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-24",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur, Freizeit)"
+ },
+ {
   "titel": "Deadline AIT South Africa",
   "start": "2027-01-06",
   "ende": "2027-01-06",
@@ -364,6 +314,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Ökumenischer Krippenweg",
+  "start": "2027-01-06",
+  "ende": "2027-01-06",
+  "ort": "Altstadt, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/599483",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-06|regensburg.de/veranstaltungen/detail/599483",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-24",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur, Freizeit)"
+ },
+ {
   "titel": "Eröffnung der Posteraustellung „Gemeinsam gegen Sexismus“",
   "start": "2027-01-07",
   "ende": "2027-01-07",
@@ -414,13 +388,13 @@
   "entscheidung": ""
  },
  {
-  "titel": "The ASI Show!",
+  "titel": "THE ASI SHOW!",
   "start": "2027-01-07",
   "ende": "2027-01-07",
   "ort": "_on",
   "land": "",
   "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=orlando_advertising-industry-exhibition_232467",
+  "url": "https://www.auma.de/messen-finden/details/?tfd=orlando_the-asi-show-advertising-industry-exhibiti_236402",
   "veranstalter": "",
   "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
   "methode": "detailseite-text",
@@ -537,13 +511,13 @@
   "entscheidung": "aufgenommen: yfn-day-one-2027"
  },
  {
-  "titel": "Surf Expo",
+  "titel": "SURF EXPO",
   "start": "2027-01-08",
   "ende": "2027-01-08",
   "ort": "_on",
   "land": "",
   "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=orlando_watersports-and-coastal-lifestyle-tradesho_232123",
+  "url": "https://www.auma.de/messen-finden/details/?tfd=orlando_surf-expo-watersports-and-coastal-lifestyl_236059",
   "veranstalter": "",
   "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
   "methode": "detailseite-text",
@@ -591,7 +565,7 @@
   "ort": "rld Tech Event",
   "land": "",
   "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=las-vegas_ces-consumer-electronics-show_228890",
+  "url": "https://www.auma.de/messen-finden/details/?tfd=las-vegas_ces-consumer-electronics-show_232756",
   "veranstalter": "",
   "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
   "methode": "detailseite-text",
@@ -659,6 +633,54 @@
   "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
  },
  {
+  "titel": "Masterpieces - immersive Licht- und Videoshow",
+  "start": "2027-01-10",
+  "ende": "2027-01-10",
+  "ort": "llwirkergasse 4, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/616229",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616229",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-24",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur, Freizeit)"
+ },
+ {
+  "titel": "Pixel Zoo Ocean - eine immersive Reise durch den Ozean",
+  "start": "2027-01-10",
+  "ende": "2027-01-10",
+  "ort": "llwirkergasse 4, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/616228",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616228",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-24",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Start?Zuschuss!",
   "start": "2027-01-10",
   "ende": "2027-01-10",
@@ -707,13 +729,13 @@
   "entscheidung": ""
  },
  {
-  "titel": "VAKANTIEBEURS",
+  "titel": "The GetAway by Vakatiebeurs (formerly VAKANTIEBEURS)",
   "start": "2027-01-10",
   "ende": "2027-01-10",
   "ort": "_on",
   "land": "",
   "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=utrecht_touristik-und-freizeitmesse_231881",
+  "url": "https://www.auma.de/messen-finden/details/?tfd=utrecht_the-getaway-by-vakatiebeurs-formerly-vakan_235817",
   "veranstalter": "",
   "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
   "methode": "detailseite-text",
@@ -861,7 +883,7 @@
   "ort": "_on",
   "land": "",
   "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=hamburg_nordstil-winter_229228",
+  "url": "https://www.auma.de/messen-finden/details/?tfd=hamburg_nordstil-winter_233168",
   "veranstalter": "",
   "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
   "methode": "detailseite-text",
@@ -1239,6 +1261,30 @@
   "entscheidung": "aufgenommen: davos-catalyst-ai-summit-2027"
  },
  {
+  "titel": "EGYPT COATINGS SHOW",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "_on",
+  "land": "",
+  "online": false,
+  "url": "https://www.auma.de/messen-finden/details/?tfd=kairo_egypt-coatings-show_231619",
+  "veranstalter": "",
+  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "auma-bau",
+  "quelle_name": "AUMA Messedatenbank – Messen finden",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-12|auma.de/messen-finden/details",
+  "quellen": [
+   "auma-bau"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
   "titel": "Finanzierung, Finanzgespräch, Fördermittel – Roundtable – STARTUP xpress CURRICULUM Advanced",
   "start": "2027-01-12",
   "ende": "2027-01-12",
@@ -1489,30 +1535,6 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
-  "titel": "PROWINTER",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=bozen_international-trade-show-for-snow-sports-a_232492",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-12|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "Qualitätssicherung in automotiven Projekten für Projektmanager",
   "start": "2027-01-12",
   "ende": "2027-01-12",
@@ -1595,31 +1617,6 @@
   "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
   "start": "2027-01-12",
   "ende": "2027-01-12",
-  "ort": "AI xpress",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2/",
-  "veranstalter": "",
-  "kurz": "Präsenz-Workshop für Startups",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-12|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
   "ort": "AI xpress, 71032 Böblingen",
   "land": "",
   "online": false,
@@ -1642,6 +1639,31 @@
   "zuerst_gesehen": "2026-12-05",
   "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
   "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027"
+ },
+ {
+  "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "AI xpress",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2/",
+  "veranstalter": "",
+  "kurz": "Präsenz-Workshop für Startups",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-12|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
+  "entscheidung": ""
  },
  {
   "titel": "Selbstführung first: Dein wichtigster Mitarbeiter bist Du selbst",
@@ -2013,13 +2035,13 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
  },
  {
-  "titel": "Christmas & Gift Show",
+  "titel": "CHRISTMAS & GIFT SHOW",
   "start": "2027-01-13",
   "ende": "2027-01-13",
   "ort": "_on",
   "land": "",
   "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=harrogate_christmas-gift-show_232100",
+  "url": "https://www.auma.de/messen-finden/details/?tfd=harrogate_christmas-gift-show_236038",
   "veranstalter": "",
   "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
   "methode": "detailseite-text",
@@ -2035,31 +2057,6 @@
   "zuerst_gesehen": "2026-11-26",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "Cybersecurity Region Stuttgart Meetup bei der IHK Stuttgart",
-  "start": "2027-01-13",
-  "ende": "2027-01-13",
-  "ort": "IHK Stuttgart, Stuttgart",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
-  "veranstalter": "",
-  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-13|wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027",
-  "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027"
  },
  {
   "titel": "Cybersecurity Region Stuttgart Meetup | 2027.01 @ IHK Region Stuttgart",
@@ -2086,6 +2083,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "hardware-luzern-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
+ },
+ {
+  "titel": "Cybersecurity Region Stuttgart Meetup | 2027.01 @ IHK Region Stuttgart",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "IHK Region Stuttgart, Stuttgart",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
+  "veranstalter": "",
+  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-13|wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "hardware-luzern-2027",
+  "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027"
  },
  {
   "titel": "Digitale Medien – Fluch oder Segen? Haltung finden statt Verbote erteilen!",
@@ -2631,6 +2653,30 @@
   "entscheidung": "aufgenommen: gih-nrw-stammtisch-regio-treff-aachen-2027"
  },
  {
+  "titel": "HORECAVA",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "_on",
+  "land": "",
+  "online": false,
+  "url": "https://www.auma.de/messen-finden/details/?tfd=amsterdam_horecava-fachmesse-fur-das-hotel-und-gasts_234683",
+  "veranstalter": "",
+  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "auma-bau",
+  "quelle_name": "AUMA Messedatenbank – Messen finden",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-14|auma.de/messen-finden/details",
+  "quellen": [
+   "auma-bau"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
   "titel": "Informationsveranstaltung 1 - Zusatzstudien an der OTH",
   "start": "2027-01-14",
   "ende": "2027-01-14",
@@ -2727,30 +2773,6 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung"
  },
  {
-  "titel": "PSI",
-  "start": "2027-01-14",
-  "ende": "2027-01-14",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=dusseldorf_psi_229475",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-14|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "Startup Board Academy Online",
   "start": "2027-01-14",
   "ende": "2027-01-14",
@@ -2825,30 +2847,6 @@
   "entscheidung": "abgelehnt: interne Mitgliederveranstaltung"
  },
  {
-  "titel": "ANFAS Food Product",
-  "start": "2027-01-15",
-  "ende": "2027-01-15",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=antalya_international-trade-exhibition-for-food-an_230360",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-15|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "About Pop Pre-Session x About Film: Best of Musikvideos – von den 1920er- bis 2000er-Jahren",
   "start": "2027-01-15",
   "ende": "1970-01-01",
@@ -2870,6 +2868,32 @@
   "zuerst_gesehen": "2026-12-18",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
+ },
+ {
+  "titel": "BAU",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "ort": "_on",
+  "land": "",
+  "online": false,
+  "url": "https://www.auma.de/messen-finden/details/?tfd=munchen_bau_228999",
+  "veranstalter": "",
+  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "auma-bau",
+  "quelle_name": "AUMA Messedatenbank – Messen finden",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Bau & Immobilien"
+  ],
+  "schluessel": "2027-01-15|auma.de/messen-finden/details",
+  "quellen": [
+   "auma-bau"
+  ],
+  "zuerst_gesehen": "2026-11-26",
+  "erfasst_als": "aeco-hackathon-bau-2027",
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "BAU 2027",
@@ -3447,30 +3471,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "INTERLOOK",
-  "start": "2027-01-17",
-  "ende": "2027-01-17",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=dortmund_interlook_229334",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-17|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "SALON DE L'AUTO 2027 - Brussels Expo",
   "start": "2027-01-17",
   "ende": "2027-01-17",
@@ -3591,30 +3591,6 @@
   "entscheidung": "schon erfasst: bauzentrum-muenchen-ist-heizen-mit-holz-und-pellets-noch-zei-2027"
  },
  {
-  "titel": "Cool Climate Wine Summit",
-  "start": "2027-01-18",
-  "ende": "2027-01-18",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=kopenhagen_conference-trade-fair-for-winemakers-from_232434",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-18|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "FAQs zu Aufenthalt und Arbeitserlaubnis",
   "start": "2027-01-18",
   "ende": "2027-01-18",
@@ -3714,6 +3690,32 @@
   "entscheidung": "aufgenommen: leg-wenn-der-strom-ausbleibt-resilienz-und-blackouts-2027"
  },
  {
+  "titel": "Online-Einstiegsseminar für Existenzgründer im Handwerk in München",
+  "start": "2027-01-18",
+  "ende": "2027-01-18",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.hwk-muenchen.de/termine/online-einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muenchen-74,0,evedetail.html?eve=5219",
+  "veranstalter": "Existenzgründungsberatung der Handwerkskammer für München und Oberbayern",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwk-muenchen",
+  "quelle_name": "Handwerkskammer für München und Oberbayern – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Handwerk",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-18|hwk-muenchen.de/termine/online-einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muenchen-74,0,evedetail.html",
+  "quellen": [
+   "hwk-muenchen"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Online-Informationsveranstaltung berufsbegleitender Master \"Systems and Project Management MBA \"",
   "start": "2027-01-18",
   "ende": "2027-01-18",
@@ -3736,6 +3738,31 @@
   "zuerst_gesehen": "2026-12-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
+ },
+ {
+  "titel": "Online-Veranstaltung: \"Neue Gesetze 2027 von A-Z\"",
+  "start": "2027-01-18",
+  "ende": "2027-01-18",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.hwk-muenchen.de/termine/online-veranstaltung-neue-gesetze-2027-von-a-z-74,0,evedetail.html?eve=5181",
+  "veranstalter": "Rechtsberater der Handwerkskammer für München und Oberbayern",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwk-muenchen",
+  "quelle_name": "Handwerkskammer für München und Oberbayern – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Handwerk"
+  ],
+  "schluessel": "2027-01-18|hwk-muenchen.de/termine/online-veranstaltung-neue-gesetze-2027-von-a-z-74,0,evedetail.html",
+  "quellen": [
+   "hwk-muenchen"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": "baumag-2027",
+  "entscheidung": ""
  },
  {
   "titel": "#154 AustrianStartups Community Night - Regulated, Not Stuck",
@@ -3785,30 +3812,6 @@
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": "bauzentrum-muenchen-ist-heizen-mit-holz-und-pellets-noch-zei-2027",
   "entscheidung": "schon erfasst: bauzentrum-muenchen-raumluftqualitaet-schimmel-radon-und-wei-2027"
- },
- {
-  "titel": "Expo Riva Schuh",
-  "start": "2027-01-19",
-  "ende": "2027-01-19",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=riva-del-garda_expo-riva-schuh_232017",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-19|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Formex January 2027",
@@ -3995,7 +3998,7 @@
   "online": false,
   "url": "https://wrs.region-stuttgart.de/termine/info-webinar-fuer-unternehmen-fachkraefte-gewinnen-mit-automotive-cluster-transition-bridge-actb/",
   "veranstalter": "",
-  "kurz": "Sie sind ein Unternehmen aus den Branchen Energie, Verteidigung, Handwerk oder Gesundheitswesen und möchten erfahrene Fachkräfte aus der Automobilindustrie gewinnen? Das Projekt “Transition Bridge – Fachkräfte für die Zu",
+  "kurz": "Das Projekt bringt Unternehmen aus den Branchen Energie, Verteidigung, Handwerk oder Gesundheitswesen mit erfahrenen Fachkräften aus der Automobilindustrie zusammen.",
   "methode": "json-ld",
   "quelle_id": "wrs-termine",
   "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
@@ -4067,31 +4070,6 @@
   "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
   "start": "2027-01-19",
   "ende": "2027-01-19",
-  "ort": "AI xpress",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2/",
-  "veranstalter": "",
-  "kurz": "Präsenz-Workshop für Startups",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
-  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
- },
- {
-  "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
-  "start": "2027-01-19",
-  "ende": "2027-01-19",
   "ort": "AI xpress, 71032 Böblingen",
   "land": "",
   "online": false,
@@ -4114,6 +4092,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
   "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027"
+ },
+ {
+  "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "AI xpress",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2/",
+  "veranstalter": "",
+  "kurz": "Präsenz-Workshop für Startups",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
+  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
   "titel": "Steuerfragen – Roundtable – STARTUP xpress CURRICULUM Advanced",
@@ -4144,31 +4147,6 @@
   "titel": "Women of Tech im Ländle @ Thieme Verlag",
   "start": "2027-01-19",
   "ende": "2027-01-19",
-  "ort": "men of Tech im Ländle @ Thieme Verlag",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027/",
-  "veranstalter": "",
-  "kurz": "Regionales Netzwerkformat für Frauen im IT-Umfeld in der Region Stuttgart",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
-  "entscheidung": "aufgenommen: women-of-tech-im-laendle-thieme-verlag-2027"
- },
- {
-  "titel": "Women of Tech im Ländle @ Thieme Verlag",
-  "start": "2027-01-19",
-  "ende": "2027-01-19",
   "ort": "men of Tech im ...Women ...",
   "land": "",
   "online": false,
@@ -4190,6 +4168,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
+ },
+ {
+  "titel": "Women of Tech im Ländle @ Thieme Verlag",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "men of Tech im Ländle @ Thieme Verlag",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027/",
+  "veranstalter": "",
+  "kurz": "Regionales Netzwerkformat für Frauen im IT-Umfeld in der Region Stuttgart",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
+  "entscheidung": "aufgenommen: women-of-tech-im-laendle-thieme-verlag-2027"
  },
  {
   "titel": "AI IS CHANGING STARTUPS. WHAT ABOUT THEIR BOARDS?",
@@ -4820,6 +4823,32 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
+ },
+ {
+  "titel": "Einstiegsseminar für Existenzgründer im Handwerk in Mühldorf",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "Bildungszentrum Mühldorf, Mühldorf",
+  "land": "",
+  "online": false,
+  "url": "https://www.hwk-muenchen.de/termine/einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muehldorf-74,0,evedetail.html?eve=5211",
+  "veranstalter": "Existenzgründungsberatung der Handwerkskammer für München und Oberbayern",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwk-muenchen",
+  "quelle_name": "Handwerkskammer für München und Oberbayern – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Handwerk",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-20|hwk-muenchen.de/termine/einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muehldorf-74,0,evedetail.html",
+  "quellen": [
+   "hwk-muenchen"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": "einstiegsseminar-fuer-existenzgruender-im-handwerk-in-muehld-2026",
+  "entscheidung": ""
  },
  {
   "titel": "Fitur",
@@ -5988,7 +6017,7 @@
   "ende": "2027-01-22",
   "ort": "KKL Luzern, Europaplatz 1, 6005 Luzern",
   "land": "",
-  "online": false,
+  "online": true,
   "url": "https://www.startupticker.ch/en/events/d2c-summit-2027",
   "veranstalter": "",
   "kurz": "",
@@ -6257,6 +6286,30 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "Ausstellung \"gefährdet leben. Queere Menschen 1933-1945\"",
+  "start": "2027-01-24",
+  "ende": "2027-01-24",
+  "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622576",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622576",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-24",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Grüne Woche 2027",
   "start": "2027-01-24",
   "ende": "2027-01-24",
@@ -6302,30 +6355,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "NDWBF - New Delhi World Book Fair",
-  "start": "2027-01-24",
-  "ende": "2027-01-24",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=new-delhi_ndwbf-new-delhi-world-book-fair_229872",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-24|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
  },
  {
   "titel": "7th IEEE Symposium on Joint Communications & Sensing Symposium",
@@ -6447,6 +6476,32 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "Kostenfreies Online-Einstiegsseminar für Existenzgründer im Nebenerwerb im Handwerk in München",
+  "start": "2027-01-25",
+  "ende": "2027-01-25",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.hwk-muenchen.de/termine/kostenfreies-online-einstiegsseminar-fuer-existenzgruender-im-nebenerwerb-im-handwerk-in-muenchen-74,0,evedetail.html?eve=5215",
+  "veranstalter": "Existenzgründungsberatung der Handwerkskammer für München und Oberbayern",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwk-muenchen",
+  "quelle_name": "Handwerkskammer für München und Oberbayern – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Handwerk",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-25|hwk-muenchen.de/termine/kostenfreies-online-einstiegsseminar-fuer-existenzgruender-im-nebenerwerb-im-handwerk-in-muenchen-74,0,evedetail.html",
+  "quellen": [
+   "hwk-muenchen"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": "kostenfreies-online-einstiegsseminar-fuer-existenzgruender-i-2026",
+  "entscheidung": ""
  },
  {
   "titel": "#EoI - How Psychological Safety Fuels Innovation & Collaboration",
@@ -6601,6 +6656,32 @@
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "digitale-kaffeepause-cyber-resilience-act-so-bereiten-sie-si-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Einstiegsseminar für Existenzgründer im Handwerk in Ingolstadt",
+  "start": "2027-01-26",
+  "ende": "2027-01-26",
+  "ort": "Bildungszentrum Ingolstadt, Ingolstadt",
+  "land": "",
+  "online": false,
+  "url": "https://www.hwk-muenchen.de/termine/einstiegsseminar-fuer-existenzgruender-im-handwerk-in-ingolstadt-74,0,evedetail.html?eve=5177",
+  "veranstalter": "Existenzgründungsberatung der Handwerkskammer für München und Oberbayern",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwk-muenchen",
+  "quelle_name": "Handwerkskammer für München und Oberbayern – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Handwerk",
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-26|hwk-muenchen.de/termine/einstiegsseminar-fuer-existenzgruender-im-handwerk-in-ingolstadt-74,0,evedetail.html",
+  "quellen": [
+   "hwk-muenchen"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": "einstiegsseminar-fuer-existenzgruender-im-handwerk-in-ingols-2026",
   "entscheidung": ""
  },
  {
@@ -6807,6 +6888,30 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Fahrzeugmarkt)"
  },
  {
+  "titel": "Bestimmungsgemäßer Betrieb und Instandhaltung von Trinkwasserinstallationen",
+  "start": "2027-01-27",
+  "ende": "2027-01-27",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/trinkwasserinstallationen-richtig-betreiben-und-instand-halten",
+  "veranstalter": "Gentner Events",
+  "kurz": "nach VDI 3810-2/VDI 6023-3, VDI 6023-1 und DIN EN 806-5. Im Fokus der Online-Schulung steht die Vermittlung von Kenntnissen zum fachgerechten Betrieb und zur Instandhaltung von Trinkwasserinstallationen und hat das Ziel,",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-27|events.gentner.de/de/trinkwasserinstallationen-richtig-betreiben-und-instand-halten",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "trinkwasserinstallationen-richtig-betreiben-und-instand-halt-2027",
+  "entscheidung": "aufgenommen: trinkwasserinstallationen-richtig-betreiben-und-instand-halt-2027"
+ },
+ {
   "titel": "January Furniture Show - Day 4",
   "start": "2027-01-27",
   "ende": "2027-01-27",
@@ -6880,30 +6985,6 @@
   "zuerst_gesehen": "2026-12-18",
   "erfasst_als": "ringvorlesung-entrepreneurship-ai-in-action-partnerships-for-2027",
   "entscheidung": "aufgenommen: ringvorlesung-entrepreneurship-ai-in-action-partnerships-for-2027"
- },
- {
-  "titel": "Trinkwasserinstallationen richtig betreiben und instand halten",
-  "start": "2027-01-27",
-  "ende": "2027-01-27",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://events.gentner.de/de/trinkwasserinstallationen-richtig-betreiben-und-instand-halten",
-  "veranstalter": "Gentner Events",
-  "kurz": "nach VDI 3810-2/VDI 6023-3, VDI 6023-1 und DIN EN 806-5. Im Fokus der Online-Schulung steht die Vermittlung von Kenntnissen zum fachgerechten Betrieb und zur Instandhaltung von Trinkwasserinstallationen und hat das Ziel,",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "gentner-events",
-  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-27|events.gentner.de/de/trinkwasserinstallationen-richtig-betreiben-und-instand-halten",
-  "quellen": [
-   "gentner-events"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "trinkwasserinstallationen-richtig-betreiben-und-instand-halt-2027",
-  "entscheidung": "aufgenommen: trinkwasserinstallationen-richtig-betreiben-und-instand-halt-2027"
  },
  {
   "titel": "UnternehmerSchule Freyung-Grafenau",
@@ -10906,30 +10987,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
-  "titel": "AIMEXPO",
-  "start": "2027-03-05",
-  "ende": "2027-03-05",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=anaheim_american-international-motorcycle-expo_232525",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-05|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
   "titel": "Crufts 2027 - Day 2",
   "start": "2027-03-05",
   "ende": "2027-03-05",
@@ -13509,30 +13566,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
-  "titel": "IEE",
-  "start": "2027-03-24",
-  "ende": "2027-03-24",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=bagdad_internationale-energieausstellung-und-konf_230181",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-24|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "Innovation Coffee: Titan in Form in Zusammenarbeit mit der Neue Materialien Bayreuth GmbH",
   "start": "2027-03-24",
   "ende": "2027-03-24",
@@ -13653,6 +13686,29 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "Blackworks Weekend Festival",
+  "start": "2027-04-02",
+  "ende": "2027-04-03",
+  "ort": "IFEMA, Madrid",
+  "land": "ES",
+  "online": false,
+  "url": "https://www.ifema.es/blackworks-festival",
+  "veranstalter": "IFEMA MADRID",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-ifema",
+  "quelle_name": "IFEMA Madrid – Messekalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-02|ifema.es/blackworks-festival",
+  "quellen": [
+   "messe-ifema"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Özcan Cosar - VIP",
   "start": "2027-04-02",
   "ende": "2027-04-02",
@@ -13675,6 +13731,29 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
+ },
+ {
+  "titel": "Antik Almoneda",
+  "start": "2027-04-03",
+  "ende": "2027-04-11",
+  "ort": "IFEMA, Madrid",
+  "land": "ES",
+  "online": false,
+  "url": "https://www.ifema.es/en/almoneda",
+  "veranstalter": "IFEMA MADRID",
+  "kurz": "Antiques, Art Galleries and Collectors Fair",
+  "methode": "json-ld",
+  "quelle_id": "messe-ifema",
+  "quelle_name": "IFEMA Madrid – Messekalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-03|ifema.es/en/almoneda",
+  "quellen": [
+   "messe-ifema"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Hannover Messe 2027",
@@ -13880,6 +13959,29 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "siliconpv-2027",
   "entscheidung": "aufgenommen: battery-business-development-forum-2027"
+ },
+ {
+  "titel": "MOTORTEC",
+  "start": "2027-04-07",
+  "ende": "2027-04-10",
+  "ort": "IFEMA, Madrid",
+  "land": "ES",
+  "online": false,
+  "url": "https://www.ifema.es/motortec",
+  "veranstalter": "IFEMA MADRID",
+  "kurz": "Feria Internacional de la Industria y Postventa de Automoción",
+  "methode": "json-ld",
+  "quelle_id": "messe-ifema",
+  "quelle_name": "IFEMA Madrid – Messekalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-07|ifema.es/motortec",
+  "quellen": [
+   "messe-ifema"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Solarplaza Summit | Asset Management North America",
@@ -14547,6 +14649,29 @@
   "zuerst_gesehen": "2026-11-18",
   "erfasst_als": "verleihung-goldene-meisterbriefe-2027",
   "entscheidung": "aufgenommen: verleihung-goldene-meisterbriefe-2027"
+ },
+ {
+  "titel": "Adriatique presents X",
+  "start": "2027-04-17",
+  "ende": "2027-04-17",
+  "ort": "IFEMA, Madrid",
+  "land": "ES",
+  "online": false,
+  "url": "https://www.ifema.es/adriatique",
+  "veranstalter": "IFEMA MADRID",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-ifema",
+  "quelle_name": "IFEMA Madrid – Messekalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-17|ifema.es/adriatique",
+  "quellen": [
+   "messe-ifema"
+  ],
+  "zuerst_gesehen": "2027-01-01",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Bio West",
