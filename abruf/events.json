@@ -1,28 +1,5 @@
 [
  {
-  "titel": "Winter Funland - Day 27",
-  "start": "2026-12-31",
-  "ende": "2026-12-31",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-31|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "Winter Funland - Day 28",
   "start": "2027-01-01",
   "ende": "2027-01-01",
@@ -657,27 +634,27 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur, Freizeit)"
  },
  {
-  "titel": "Pixel Zoo Ocean - eine immersive Reise durch den Ozean",
+  "titel": "Start?Zuschuss!",
   "start": "2027-01-10",
   "ende": "2027-01-10",
-  "ort": "llwirkergasse 4, Regensburg",
+  "ort": "",
   "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/616228",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/10/1/2027/startzuschuss-3",
   "veranstalter": "",
-  "kurz": "",
+  "kurz": "Wettbewerb, 25.11.2026 bis 10.01.2027 (Fristende)",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616228",
+  "schluessel": "2027-01-10|techbase.de/news-termine/events-termine/detail/10/1/2027/startzuschuss-3",
   "quellen": [
-   "regensburg-wirtschaft"
+   "techbase-events"
   ],
-  "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
+  "zuerst_gesehen": "2026-11-28",
+  "erfasst_als": "bau-2027",
   "entscheidung": ""
  },
  {
@@ -701,30 +678,6 @@
    "dgo-termine"
   ],
   "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "bau-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Start?Zuschuss!",
-  "start": "2027-01-10",
-  "ende": "2027-01-10",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/10/1/2027/startzuschuss-3",
-  "veranstalter": "",
-  "kurz": "Wettbewerb, 25.11.2026 bis 10.01.2027 (Fristende)",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|techbase.de/news-termine/events-termine/detail/10/1/2027/startzuschuss-3",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-11-28",
   "erfasst_als": "bau-2027",
   "entscheidung": ""
  },
@@ -803,54 +756,6 @@
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": "bau-2027",
   "entscheidung": ""
- },
- {
-  "titel": "Bauzentrum München",
-  "start": "2027-01-11",
-  "ende": "2027-01-11",
-  "ort": "hnen, Sanieren und Bauen?",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/verbraucherzentrale-bayern-online-veranstaltung-energie-sparen-im-alltag-tipps-und-tricks-3/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-11|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/verbraucherzentrale-bayern-online-veranstaltung-energie-sparen-im-alltag-tipps-und-tricks-3",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "energie-sparen-im-alltag-tipps-und-tricks-2027",
-  "entscheidung": "aufgenommen: energie-sparen-im-alltag-tipps-und-tricks-2027"
- },
- {
-  "titel": "Bauzentrum München",
-  "start": "2027-01-11",
-  "ende": "2027-01-11",
-  "ort": "hnen, Sanieren und Bauen?",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/verbraucherzentrale-bayern-online-veranstaltung-dynamische-stromtarife-wann-lohnen-sie-sich-5/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-11|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/verbraucherzentrale-bayern-online-veranstaltung-dynamische-stromtarife-wann-lohnen-sie-sich-5",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "dynamische-stromtarife-wann-lohnen-sie-sich-2027",
-  "entscheidung": "aufgenommen: dynamische-stromtarife-wann-lohnen-sie-sich-2027"
  },
  {
   "titel": "Island in Bewegung: Wie Vulkane und ein resilienter Geist eine weltweit erfolgreiche Tourismusdestination formen",
@@ -1111,30 +1016,6 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "baumetall-workshop-flugzeugmodell-aus-titanzink-2027",
   "entscheidung": "aufgenommen: baumetall-workshop-flugzeugmodell-aus-titanzink-2027"
- },
- {
-  "titel": "Bauzentrum München",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
-  "ort": "hnen, Sanieren und Bauen?",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-schimmel-vermeiden-und-beseitigen-wie-heize-und-luefte-ich-richtig-2/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-12|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-schimmel-vermeiden-und-beseitigen-wie-heize-und-luefte-ich-richtig-2",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-schimmel-vermeiden-und-beseitigen-richti-2027",
-  "entscheidung": "schon erfasst: bauzentrum-muenchen-schimmel-vermeiden-und-beseitigen-richti-2027"
  },
  {
   "titel": "Bayerische Businessplan Wettbewerbe 2027 – Abgabe Phase 1",
@@ -1983,30 +1864,6 @@
   "zuerst_gesehen": "2026-11-26",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "Bauzentrum München",
-  "start": "2027-01-13",
-  "ende": "2027-01-13",
-  "ort": "Münchner Volkshochschule West (Pasing), München",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-west-elektromobilitaet-in-wegs-sicher-laden-mit-der-norm-konform/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-13|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-west-elektromobilitaet-in-wegs-sicher-laden-mit-der-norm-konform",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-schimmel-vermeiden-und-beseitigen-richti-2027",
-  "entscheidung": "aufgenommen: bauzentrum-muenchen-elektromobilitaet-in-wohnungseigentuemer-2027"
  },
  {
   "titel": "Berufe im Profil: Teamplayerin gestaltet Zukunft: Leitung der Ko­or­dinationsstelle Klimaschutz der Stadt Köln (65015)",
@@ -2948,28 +2805,30 @@
   "entscheidung": "schon erfasst: bau-muenchen-2027-gih-messerundgang-2027"
  },
  {
-  "titel": "Bauzentrum München",
+  "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
   "start": "2027-01-15",
   "ende": "2027-01-15",
-  "ort": "hnen, Sanieren und Bauen?",
+  "ort": "",
   "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/stammtisch-solar2030-e-v-2/",
+  "online": false,
+  "url": "https://www.oth-regensburg.de/termine/detailansicht/berufsbegleitendes-hochschulzertifikat-ki-tech-2",
   "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-15|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/stammtisch-solar2030-e-v-2",
-  "quellen": [
-   "bauzentrum-muenchen"
+  "quelle_id": "oth-regensburg",
+  "quelle_name": "OTH Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
   ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-schimmel-vermeiden-und-beseitigen-richti-2027",
-  "entscheidung": "aufgenommen: stammtisch-solar2030-e-v-januar-2027"
+  "schluessel": "2027-01-15|oth-regensburg.de/termine/detailansicht/berufsbegleitendes-hochschulzertifikat-ki-tech-2",
+  "quellen": [
+   "oth-regensburg"
+  ],
+  "zuerst_gesehen": "2026-11-26",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
  },
  {
   "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
@@ -2993,32 +2852,6 @@
    "hwkno"
   ],
   "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
- },
- {
-  "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
-  "start": "2027-01-15",
-  "ende": "2027-01-15",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.oth-regensburg.de/termine/detailansicht/berufsbegleitendes-hochschulzertifikat-ki-tech-2",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "oth-regensburg",
-  "quelle_name": "OTH Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-15|oth-regensburg.de/termine/detailansicht/berufsbegleitendes-hochschulzertifikat-ki-tech-2",
-  "quellen": [
-   "oth-regensburg"
-  ],
-  "zuerst_gesehen": "2026-11-26",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
  },
@@ -3567,30 +3400,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
  },
  {
-  "titel": "Bauzentrum München",
-  "start": "2027-01-18",
-  "ende": "2027-01-18",
-  "ort": "hnen, Sanieren und Bauen?",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-vortrag-fuer-mvhs-ist-heizen-mit-holz-und-pellets-noch-zeitgemaess-2/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-18|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-vortrag-fuer-mvhs-ist-heizen-mit-holz-und-pellets-noch-zeitgemaess-2",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-ist-heizen-mit-holz-und-pellets-noch-zei-2027",
-  "entscheidung": "schon erfasst: bauzentrum-muenchen-ist-heizen-mit-holz-und-pellets-noch-zei-2027"
- },
- {
   "titel": "FAQs zu Aufenthalt und Arbeitserlaubnis",
   "start": "2027-01-18",
   "ende": "2027-01-18",
@@ -3788,30 +3597,6 @@
   "zuerst_gesehen": "2026-12-15",
   "erfasst_als": "154-austrianstartups-stammtisch-regulated-not-stuck-2027",
   "entscheidung": "aufgenommen: 154-austrianstartups-stammtisch-regulated-not-stuck-2027"
- },
- {
-  "titel": "Bauzentrum München",
-  "start": "2027-01-19",
-  "ende": "2027-01-19",
-  "ort": "hnen, Sanieren und Bauen?",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-gute-raumluft-im-gebaeude-schimmel-radon-und-andere-schadstoffe-2/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-19|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-gute-raumluft-im-gebaeude-schimmel-radon-und-andere-schadstoffe-2",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-ist-heizen-mit-holz-und-pellets-noch-zei-2027",
-  "entscheidung": "schon erfasst: bauzentrum-muenchen-raumluftqualitaet-schimmel-radon-und-wei-2027"
  },
  {
   "titel": "Formex January 2027",
@@ -4015,6 +3800,29 @@
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Einzelberatung bzw. Recruiting-Format ohne Branchenbezug"
+ },
+ {
+  "titel": "LES JOURNÉES OTP – PARIS 2027",
+  "start": "2027-01-19",
+  "ende": "2027-01-20",
+  "ort": "Espace Champerret, Paris",
+  "land": "FR",
+  "online": false,
+  "url": "https://www.viparis.com/en/news-events/events/les-journees-otp-paris-2027-1",
+  "veranstalter": "",
+  "kurz": "Celebrating their 5th anniversary, Les Journées OTP will bring together professionals from the promotional products, promotional textiles and print industri...",
+  "methode": "json-ld",
+  "quelle_id": "messe-viparis",
+  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-19|viparis.com/en/news-events/events/les-journees-otp-paris-2027-1",
+  "quellen": [
+   "messe-viparis"
+  ],
+  "zuerst_gesehen": "2027-01-02",
+  "erfasst_als": "hyvolution-paris-2027",
+  "entscheidung": ""
  },
  {
   "titel": "Lessons Learned from Coaching 250+ Life Sciences Startups",
@@ -4681,54 +4489,6 @@
   "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
  },
  {
-  "titel": "Bauzentrum München",
-  "start": "2027-01-20",
-  "ende": "2027-01-20",
-  "ort": "Ökologisches Bildungszentrum München (ÖBZ), München",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-im-oebz-speicherloesungen-fuer-strom-und-waerme-aktueller-stand-und-neue-entwicklungen/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-im-oebz-speicherloesungen-fuer-strom-und-waerme-aktueller-stand-und-neue-entwicklungen",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-ist-heizen-mit-holz-und-pellets-noch-zei-2027",
-  "entscheidung": "schon erfasst: bauzentrum-muenchen-speicherloesungen-fuer-strom-und-waerme-2027"
- },
- {
-  "titel": "Bauzentrum München",
-  "start": "2027-01-20",
-  "ende": "2027-01-20",
-  "ort": "Münchner Volkshochschule Ost (Bogenhausen)",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-ost-stadt-im-klimawandel-das-prinzip-schwammstadt-gebaeudebegruenung-gruenflaechen-und-wasserkreislaeufe/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-ost-stadt-im-klimawandel-das-prinzip-schwammstadt-gebaeudebegruenung-gruenflaechen-und-wasserkreislaeufe",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-ist-heizen-mit-holz-und-pellets-noch-zei-2027",
-  "entscheidung": "schon erfasst: bauzentrum-muenchen-schwammstadt-gebaeudebegruenung-und-wass-2027"
- },
- {
   "titel": "Crop Tec - Day 1",
   "start": "2027-01-20",
   "ende": "2027-01-20",
@@ -4872,6 +4632,29 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "HR TECHNOLOGIES FRANCE 2027",
+  "start": "2027-01-20",
+  "ende": "2027-01-21",
+  "ort": "Paris Expo Porte de Versailles, Paris",
+  "land": "FR",
+  "online": false,
+  "url": "https://www.viparis.com/en/news-events/events/hr-technologies-france-2027-1",
+  "veranstalter": "",
+  "kurz": "HR Technologies France is the leading event for Human Resources, talent management, recruitment and HR technology professionals. Co-organised with Parlons R...",
+  "methode": "json-ld",
+  "quelle_id": "messe-viparis",
+  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|viparis.com/en/news-events/events/hr-technologies-france-2027-1",
+  "quellen": [
+   "messe-viparis"
+  ],
+  "zuerst_gesehen": "2027-01-02",
+  "erfasst_als": "baumag-2027",
+  "entscheidung": ""
  },
  {
   "titel": "LAMMA - Day 1",
@@ -5078,30 +4861,6 @@
   "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
-  "veranstalter": "",
-  "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": "baumag-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Patent- und Markensprechtage 2027",
-  "start": "2027-01-20",
-  "ende": "2027-01-20",
-  "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
-  "land": "",
-  "online": true,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
   "veranstalter": "",
   "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
@@ -5114,6 +4873,30 @@
   "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
   "quellen": [
    "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": "baumag-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Patent- und Markensprechtage 2027",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
+  "veranstalter": "",
+  "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
+  "quellen": [
+   "dgo-termine"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "baumag-2027",
@@ -5226,30 +5009,6 @@
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
-  "veranstalter": "",
-  "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-12-08",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "Vernissage: FRAMED – Was der Rahmen [nicht] zeigt",
-  "start": "2027-01-20",
-  "ende": "2027-01-20",
-  "ort": "",
-  "land": "",
-  "online": true,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
   "veranstalter": "",
   "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
@@ -5262,6 +5021,30 @@
   "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
   "quellen": [
    "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-08",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "Vernissage: FRAMED – Was der Rahmen [nicht] zeigt",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
+  "veranstalter": "",
+  "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
+  "quellen": [
+   "dgo-termine"
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
@@ -5669,29 +5452,6 @@
   "zuerst_gesehen": "2026-12-03",
   "erfasst_als": "baumag-2027",
   "entscheidung": ""
- },
- {
-  "titel": "Green and Inclusive Future International Brokerage Event (Istanbul)",
-  "start": "2027-01-21",
-  "ende": "2027-01-21",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://ectp.info/event/green-and-inclusive-future-international-brokerage-event-istanbul/",
-  "veranstalter": "",
-  "kurz": "The Scientific and Technological Research Council of Türkiye (TÜBİTAK) is organising the Green and Inclusive Future International Brokerage Event on 21 January 2027 in Istanbul, within the Technical Assistance for Türkiy",
-  "methode": "ical",
-  "quelle_id": "ectp-events",
-  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-21|ectp.info/event/green-and-inclusive-future-international-brokerage-event-istanbul",
-  "quellen": [
-   "ectp-events"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
   "titel": "Grundlagen zur Anwendung der neuen Maschinenverordnung (EU) 2023/1230",
@@ -6286,30 +6046,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Ausstellung \"gefährdet leben. Queere Menschen 1933-1945\"",
-  "start": "2027-01-24",
-  "ende": "2027-01-24",
-  "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622576",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622576",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Grüne Woche 2027",
   "start": "2027-01-24",
   "ende": "2027-01-24",
@@ -6379,30 +6115,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
-  "titel": "Bauzentrum München",
-  "start": "2027-01-25",
-  "ende": "2027-01-25",
-  "ort": "hnen, Sanieren und Bauen?",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-live-talk-schimmel-vorbeugen-auch-bei-verringerten-raumtemperaturen-im-winter/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-25|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-live-talk-schimmel-vorbeugen-auch-bei-verringerten-raumtemperaturen-im-winter",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-schimmel-vorbeugen-bei-niedrigen-raumtem-2027",
-  "entscheidung": "aufgenommen: bauzentrum-muenchen-schimmel-vorbeugen-bei-niedrigen-raumtem-2027"
  },
  {
   "titel": "Fundraising & Investor Relations",
@@ -6864,30 +6576,6 @@
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
-  "titel": "Bauzentrum München",
-  "start": "2027-01-27",
-  "ende": "2027-01-27",
-  "ort": "hnen, Sanieren und Bauen?",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-elektromobile-marktueberblick-und-problematik-des-externen-ladens-in-der-stadt-2/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-27|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-online-infoabend-elektromobile-marktueberblick-und-problematik-des-externen-ladens-in-der-stadt-2",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-schimmel-vorbeugen-bei-niedrigen-raumtem-2027",
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Fahrzeugmarkt)"
- },
- {
   "titel": "Bestimmungsgemäßer Betrieb und Instandhaltung von Trinkwasserinstallationen",
   "start": "2027-01-27",
   "ende": "2027-01-27",
@@ -7242,30 +6930,6 @@
   "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
-  "veranstalter": "",
-  "kurz": "TechBase Neujahrsfest 2027",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-28|digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": "budma-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "New Year – New Connections: Das TechBase Neujahrsfest 2027",
-  "start": "2027-01-28",
-  "ende": "2027-01-28",
-  "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
-  "land": "",
-  "online": true,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
   "veranstalter": "",
   "kurz": "TechBase Neujahrsfest 2027",
@@ -7278,6 +6942,30 @@
   "schluessel": "2027-01-28|techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
   "quellen": [
    "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": "budma-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "New Year – New Connections: Das TechBase Neujahrsfest 2027",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
+  "veranstalter": "",
+  "kurz": "TechBase Neujahrsfest 2027",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-28|digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
+  "quellen": [
+   "dgo-termine"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "budma-2027",
@@ -7568,30 +7256,6 @@
   "zuerst_gesehen": "2026-12-18",
   "erfasst_als": "weiterbildungs-info-woche-zum-berufsbegleitenden-studium-und-2027",
   "entscheidung": "aufgenommen: weiterbildungs-info-woche-zum-berufsbegleitenden-studium-und-2027"
- },
- {
-  "titel": "Bauzentrum München",
-  "start": "2027-02-02",
-  "ende": "2027-02-02",
-  "ort": "hnen, Sanieren und Bauen?",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-vhs-suedost-elektrosmog-in-wohngebaeuden-tipps-zur-minimierung-in-neubau-und-bestand/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-02-02|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-vhs-suedost-elektrosmog-in-wohngebaeuden-tipps-zur-minimierung-in-neubau-und-bestand",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-elektrosmog-in-wohngebaeuden-2027",
-  "entscheidung": "aufgenommen: bauzentrum-muenchen-elektrosmog-in-wohngebaeuden-2027"
  },
  {
   "titel": "Munich Co-Founder Matching",
@@ -7966,32 +7630,6 @@
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
-  "veranstalter": "",
-  "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-03|digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": "bouwbeurs-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Tiger der TechBase – Winter 2027",
-  "start": "2027-02-03",
-  "ende": "2027-02-03",
-  "ort": "",
-  "land": "",
-  "online": true,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
   "veranstalter": "",
   "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
@@ -8012,28 +7650,30 @@
   "entscheidung": ""
  },
  {
-  "titel": "Bauzentrum München",
-  "start": "2027-02-04",
-  "ende": "2027-02-04",
-  "ort": "Münchner Volkshochschule Ost (Obergiesing), München",
+  "titel": "Tiger der TechBase – Winter 2027",
+  "start": "2027-02-03",
+  "ende": "2027-02-03",
+  "ort": "",
   "land": "",
   "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-ost-frei-von-schimmel-vorbeugen-und-sanieren-3/",
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
   "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
+  "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-02-04|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-ost-frei-von-schimmel-vorbeugen-und-sanieren-3",
-  "quellen": [
-   "bauzentrum-muenchen"
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
   ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-elektrosmog-in-wohngebaeuden-2027",
-  "entscheidung": "aufgenommen: bauzentrum-muenchen-frei-von-schimmel-vorbeugen-und-sanieren-2027"
+  "schluessel": "2027-02-03|digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-07",
+  "erfasst_als": "bouwbeurs-2027",
+  "entscheidung": ""
  },
  {
   "titel": "Bisutex",
@@ -9182,30 +8822,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Bauzentrum München",
-  "start": "2027-02-17",
-  "ende": "2027-02-17",
-  "ort": "Ökologisches Bildungszentrum München (ÖBZ), München",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-im-oebz-netzunabhaengigkeit-was-kostet-sie-und-ist-sie-sinnvoll/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-02-17|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-im-oebz-netzunabhaengigkeit-was-kostet-sie-und-ist-sie-sinnvoll",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-netzunabhaengigkeit-was-kostet-sie-und-i-2027",
-  "entscheidung": "aufgenommen: bauzentrum-muenchen-netzunabhaengigkeit-was-kostet-sie-und-i-2027"
- },
- {
   "titel": "Fördermittel kompakt: Forschungszulage I – Welche Projekte sind förderfähig?",
   "start": "2027-02-17",
   "ende": "2027-02-17",
@@ -9352,30 +8968,6 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "r-t-2027",
   "entscheidung": ""
- },
- {
-  "titel": "Bauzentrum München",
-  "start": "2027-02-18",
-  "ende": "2027-02-18",
-  "ort": "Münchner Volkshochschule Süd (Sendling), München",
-  "land": "",
-  "online": true,
-  "url": "https://veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-sued-dachgeschossausbau-wohnraum-schaffen-im-bestand-2/",
-  "veranstalter": "",
-  "kurz": "Anmeldung zu Veranstaltungen des RKU - Bauzentrum München",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bauzentrum-muenchen",
-  "quelle_name": "Bauzentrum München – Infoabende, Vorträge, Führungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-02-18|veranstaltungen.muenchen.de/bauzentrum/veranstaltungen/bauzentrum-praesenz-vortrag-in-der-mvhs-sued-dachgeschossausbau-wohnraum-schaffen-im-bestand-2",
-  "quellen": [
-   "bauzentrum-muenchen"
-  ],
-  "zuerst_gesehen": "2026-12-21",
-  "erfasst_als": "bauzentrum-muenchen-netzunabhaengigkeit-was-kostet-sie-und-i-2027",
-  "entscheidung": "schon erfasst: bauzentrum-muenchen-dachausbau-im-bestand-2027"
  },
  {
   "titel": "E-COMMERCE Berlin Expo",
@@ -10061,30 +9653,6 @@
   "zuerst_gesehen": "2026-11-27",
   "erfasst_als": "physical-ai-von-intelligenter-automation-bis-zur-robotik-von-2027",
   "entscheidung": "aufgenommen: physical-ai-von-intelligenter-automation-bis-zur-robotik-von-2027"
- },
- {
-  "titel": "14. Tag der Forschung der THD",
-  "start": "2027-02-25",
-  "ende": "2027-02-25",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.th-deg.de/de/veranstaltung?id=44257094",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "thd-events",
-  "quelle_name": "TH Deggendorf – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-02-25|th-deg.de/de/veranstaltung",
-  "quellen": [
-   "thd-events"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
-  "entscheidung": ""
  },
  {
   "titel": "BOS:EXPO 2027",
@@ -10815,32 +10383,6 @@
   "entscheidung": "aufgenommen: dynamo-forum-fuer-fahrdynamik-antriebsstrang-und-motortechni-2027"
  },
  {
-  "titel": "European Energy Efficiency Conference 2027 (Wels, Austria)",
-  "start": "2027-03-03",
-  "ende": "2027-03-05",
-  "ort": "Stadthalle Wels, Pollheimerstrasse 1, Wels, 4600, Austria",
-  "land": "",
-  "online": false,
-  "url": "https://ectp.info/event/european-energy-efficiency-conference-2027-wels-austria/",
-  "veranstalter": "",
-  "kurz": "Where the Energy Efficiency World Meets: European Energy Efficiency Conference 2027Energy Efficiency – ✓Affordable. ✓Secure. ✓Sustainable. This is the motto of the European Energy Efficiency Conference 2027 on 3 – 5 Marc",
-  "methode": "ical",
-  "quelle_id": "ectp-events",
-  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Energie & Solar",
-   "Material & Kreislauf"
-  ],
-  "schluessel": "2027-03-03|ectp.info/event/european-energy-efficiency-conference-2027-wels-austria",
-  "quellen": [
-   "ectp-events"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "energy-systems-expo-2027",
-  "entscheidung": ""
- },
- {
   "titel": "Green Angels Summit.NRW 2027",
   "start": "2027-03-03",
   "ende": "2027-03-03",
@@ -10872,30 +10414,6 @@
   "ort": "",
   "land": "",
   "online": false,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
-  "veranstalter": "",
-  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-03|digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-12-19",
-  "erfasst_als": "spaetschicht-goes-ikea-2027",
-  "entscheidung": "aufgenommen: spaetschicht-goes-ikea-2027"
- },
- {
-  "titel": "Spätschicht goes Ikea",
-  "start": "2027-03-03",
-  "ende": "2027-03-03",
-  "ort": "",
-  "land": "",
-  "online": false,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
   "veranstalter": "",
   "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
@@ -10912,6 +10430,30 @@
   "zuerst_gesehen": "2026-12-19",
   "erfasst_als": "spaetschicht-goes-ikea-2027",
   "entscheidung": "schon erfasst: spaetschicht-goes-ikea-2027"
+ },
+ {
+  "titel": "Spätschicht goes Ikea",
+  "start": "2027-03-03",
+  "ende": "2027-03-03",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
+  "veranstalter": "",
+  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-03|digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": "spaetschicht-goes-ikea-2027",
+  "entscheidung": "aufgenommen: spaetschicht-goes-ikea-2027"
  },
  {
   "titel": "32. Leipziger Fachseminar",
@@ -12311,31 +11853,6 @@
   "entscheidung": "abgelehnt: Publikumsmesse"
  },
  {
-  "titel": "BauZ! Congress 2027  (Vienna)",
-  "start": "2027-03-15",
-  "ende": "2027-03-17",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://ectp.info/event/bauz-congress-2027-vienna/",
-  "veranstalter": "",
-  "kurz": "Vienna Congress on Sustainable BuildingThe BauZ! congresses have been organised by the IBO together with Austrian and international partners since 2004. They offer two days of plenary lectures, panel discussions and exch",
-  "methode": "ical",
-  "quelle_id": "ectp-events",
-  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Material & Kreislauf"
-  ],
-  "schluessel": "2027-03-15|ectp.info/event/bauz-congress-2027-vienna",
-  "quellen": [
-   "ectp-events"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "bauz-kongress-2027",
-  "entscheidung": "aufgenommen: bauz-kongress-2027"
- },
- {
   "titel": "Data to Value: Bessere Entscheidungen für Agrartechnik und Co.",
   "start": "2027-03-15",
   "ende": "2027-03-15",
@@ -12593,30 +12110,6 @@
   "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
-  "veranstalter": "",
-  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-16|digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
-  "entscheidung": "aufgenommen: seminar-von-der-idee-zum-produkt-2027"
- },
- {
-  "titel": "Seminar: Von der Idee zum Produkt",
-  "start": "2027-03-16",
-  "ende": "2027-03-16",
-  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
-  "land": "",
-  "online": false,
   "url": "https://www.techbase.de/news-termine/events-termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
   "veranstalter": "",
   "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
@@ -12633,6 +12126,30 @@
   "zuerst_gesehen": "2026-11-06",
   "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
   "entscheidung": ""
+ },
+ {
+  "titel": "Seminar: Von der Idee zum Produkt",
+  "start": "2027-03-16",
+  "ende": "2027-03-16",
+  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
+  "veranstalter": "",
+  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-16|digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
+  "entscheidung": "aufgenommen: seminar-von-der-idee-zum-produkt-2027"
  },
  {
   "titel": "UnternehmerSchule Regensburg",
@@ -13808,32 +13325,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "BuildTech Week 2027 (Berlin)",
-  "start": "2027-04-06",
-  "ende": "2027-04-07",
-  "ort": "Park Inn by Radisson Berlin Alexanderplatz, Alexanderpl. 7, Berlin, 10178, Germany",
-  "land": "",
-  "online": false,
-  "url": "https://ectp.info/event/buildtech-week-2027/",
-  "veranstalter": "",
-  "kurz": "Under the theme “Future Built: Smart, Sustainable and Technology- Driven Environments”, the 5th World Conference on Construction & Building Technology (BuildTech Week 2027)  brings together architects, developers, constr",
-  "methode": "ical",
-  "quelle_id": "ectp-events",
-  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Bau & Immobilien",
-   "Material & Kreislauf"
-  ],
-  "schluessel": "2027-04-06|ectp.info/event/buildtech-week-2027",
-  "quellen": [
-   "ectp-events"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "siliconpv-2027",
-  "entscheidung": "aufgenommen: buildtech-week-2027"
- },
- {
   "titel": "Businessplan Wettbewerb 2027 | Phase 2: Q&A-Session",
   "start": "2027-04-06",
   "ende": "2027-04-06",
@@ -13885,30 +13376,6 @@
   "zuerst_gesehen": "2026-12-05",
   "erfasst_als": "digitale-kaffeepause-foerdermittel-1x1-was-sollten-sie-beach-2027",
   "entscheidung": "aufgenommen: digitale-kaffeepause-foerdermittel-1x1-was-sollten-sie-beach-2027"
- },
- {
-  "titel": "FIRSTCONTACT 2027",
-  "start": "2027-04-06",
-  "ende": "2027-04-06",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.th-deg.de/de/veranstaltung?id=44212019",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "thd-events",
-  "quelle_name": "TH Deggendorf – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-04-06|th-deg.de/de/veranstaltung",
-  "quellen": [
-   "thd-events"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
-  "entscheidung": ""
  },
  {
   "titel": "Legendary Rock Voices",
@@ -14917,31 +14384,6 @@
   "entscheidung": "schon erfasst: commercial-vehicle-show-2027"
  },
  {
-  "titel": "EU Energy Summit 2027 (Brussels)",
-  "start": "2027-04-21",
-  "ende": "2027-04-22",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://ectp.info/event/eu-energy-summit-2027-brussels/",
-  "veranstalter": "",
-  "kurz": "Europe enters 2027 after its second major energy shock in five years. The 2026 crisis showed how quickly disruption travels from energy markets to factories, transport and households. The focus is now on turning emergenc",
-  "methode": "ical",
-  "quelle_id": "ectp-events",
-  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Energie & Solar"
-  ],
-  "schluessel": "2027-04-21|ectp.info/event/eu-energy-summit-2027-brussels",
-  "quellen": [
-   "ectp-events"
-  ],
-  "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": "eu-energy-summit-2027-brussels-2027",
-  "entscheidung": "aufgenommen: eu-energy-summit-2027-brussels-2027"
- },
- {
   "titel": "Fachforum Handwerk, Beratung und Planung",
   "start": "2027-04-21",
   "ende": "2027-04-22",
@@ -15521,31 +14963,6 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
-  "titel": "Unternehmerreise nach Norditalien mit Staatssekretär Tobias Gotthardt",
-  "start": "2027-04-27",
-  "ende": "2027-04-30",
-  "ort": "Norditalien",
-  "land": "",
-  "online": false,
-  "url": "https://www.hwkno.de/termine/unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-gotthardt-76,0,evedetail.html?eve=1854",
-  "veranstalter": "Bayern International, Bayern Handwerk International",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "hwkno",
-  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Handwerk"
-  ],
-  "schluessel": "2027-04-27|hwkno.de/termine/unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-gotthardt-76,0,evedetail.html",
-  "quellen": [
-   "hwkno"
-  ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-2027",
-  "entscheidung": "aufgenommen: unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-2027"
- },
- {
   "titel": "National Cyber Security Show - Day 2",
   "start": "2027-04-28",
   "ende": "2027-04-28",
@@ -15997,6 +15414,31 @@
   "zuerst_gesehen": "2026-11-17",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
+ },
+ {
+  "titel": "Unternehmerreise nach Norditalien mit Staatssekretär Tobias Gotthardt",
+  "start": "2027-05-04",
+  "ende": "2027-05-07",
+  "ort": "Norditalien",
+  "land": "",
+  "online": false,
+  "url": "https://www.hwkno.de/termine/unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-gotthardt-76,0,evedetail.html?eve=1854",
+  "veranstalter": "Bayern International, Bayern Handwerk International",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwkno",
+  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Handwerk"
+  ],
+  "schluessel": "2027-05-04|hwkno.de/termine/unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-gotthardt-76,0,evedetail.html",
+  "quellen": [
+   "hwkno"
+  ],
+  "zuerst_gesehen": "2027-01-02",
+  "erfasst_als": "unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-2027",
+  "entscheidung": ""
  },
  {
   "titel": "The Baby Show - Day 1",
@@ -17625,32 +17067,6 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-11-21",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "European Sustainable Energy Week 2027 (Brussels & online)",
-  "start": "2027-06-23",
-  "ende": "2027-06-25",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://ectp.info/event/european-sustainable-energy-week-2027/",
-  "veranstalter": "",
-  "kurz": "As Europe continues to strengthen its energy security, competitiveness and resilience, the European Sustainable Energy Week (EUSEW) will bring the clean energy community together to discuss key policy trends and perspect",
-  "methode": "ical",
-  "quelle_id": "ectp-events",
-  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Energie & Solar",
-   "Material & Kreislauf"
-  ],
-  "schluessel": "2027-06-23|ectp.info/event/european-sustainable-energy-week-2027",
-  "quellen": [
-   "ectp-events"
-  ],
-  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "metec-2027",
   "entscheidung": ""
  },
@@ -20659,31 +20075,6 @@
   "zuerst_gesehen": "2026-11-28",
   "erfasst_als": "ifat-2028",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "TRA 2028 – Transport Research Arena (Milan)",
-  "start": "2028-06-05",
-  "ende": "2028-06-08",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://ectp.info/event/tra-2028-transport-research-arena-milan/",
-  "veranstalter": "",
-  "kurz": "The next Transport Research Arena (TRA), Europe’s foremost conference covering all transport modes and aspects of mobility, will take place in Milan, Italy, from 5 to 8 June 2028. It will bring together researchers, indu",
-  "methode": "ical",
-  "quelle_id": "ectp-events",
-  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2028-06-05|ectp.info/event/tra-2028-transport-research-arena-milan",
-  "quellen": [
-   "ectp-events"
-  ],
-  "zuerst_gesehen": "2026-12-16",
-  "erfasst_als": "tra-2028-transport-research-arena-2028",
-  "entscheidung": "aufgenommen: tra-2028-transport-research-arena-2028"
  },
  {
   "titel": "09. Stanztec",

@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2027-01-01",
+ "abgerufen": "2027-01-02",
  "koepfe": [
   "Top Beiträge",
+  "Die längsten Seilbahnen der Welt: Bis zu 12,5 km durch die Luft",
+  "290 Menschen an Bord: Ostsee-Fähre „Berlin“ läuft auf Grund",
   "30.000 t Ammoniak an Bord: Dieser Tanker verbrennt seine eigene Ladung",
   "Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt",
   "Diese 12 Technikpioniere haben wir 2026 verloren",
-  "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
-  "27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
+  "Die längsten Seilbahnen der Welt: Bis zu 12,5 km durch die Luft",
+  "290 Menschen an Bord: Ostsee-Fähre „Berlin“ läuft auf Grund",
   "30.000 t Ammoniak an Bord: Dieser Tanker verbrennt seine eigene Ladung",
   "Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt",
-  "Diese 12 Technikpioniere haben wir 2026 verloren",
-  "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -56,6 +56,26 @@
   {
    "text": "Digitalisierung Bau",
    "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "Die längsten Seilbahnen der Welt: Bis zu 12,5 km durch die Luft",
+   "url": "https://www.ingenieur.de/die-laengsten-seilbahnen-der-welt-bis-zu-12-5-km-durch-die-luft-66fde64d-3f48-404d-af2f-1d1311577027/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "290 Menschen an Bord: Ostsee-Fähre „Berlin“ läuft auf Grund",
+   "url": "https://www.ingenieur.de/290-menschen-an-bord-ostsee-faehre-berlin-laeuft-auf-grund-c48c35ba-b4a7-4418-9b21-eddd2c1a693d/",
    "extern": false
   },
   {
@@ -86,26 +106,6 @@
   {
    "text": "Diese 12 Technikpioniere haben wir 2026 verloren",
    "url": "https://www.ingenieur.de/diese-12-technikpioniere-haben-wir-2026-verloren-fc1f54bf-edf3-4501-81fc-b0b084be618a/",
-   "extern": false
-  },
-  {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
-   "extern": false
-  },
-  {
-   "text": "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
-   "url": "https://www.ingenieur.de/zwei-deutsche-tunnelbohrer-graben-auf-new-york-zu-so-weit-sind-sie-gekommen-eda4eb99-ef6f-4697-8e60-787def72cb3c/",
-   "extern": false
-  },
-  {
-   "text": "Architektur",
-   "url": "https://www.ingenieur.de/architektur/",
-   "extern": false
-  },
-  {
-   "text": "27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist",
-   "url": "https://www.ingenieur.de/27-000-m3-holz-was-aus-dem-groessten-holzbau-der-welt-geworden-ist-06d830c7-0c24-47b7-bce0-5a4beafb32a7/",
    "extern": false
   },
   {
@@ -194,51 +194,6 @@
    "extern": true
   },
   {
-   "text": "mehr zu Geschäftsbereichsleitung (w/m/d) Straßenplanung und Straßenentwurf – Außenstelle Hagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/geschaeftsbereichsleitung-w-m-d-strassenplanung-und-strassenentwurf-aussenstelle-hagen-065091545?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Verstärkung für technische Projekte im Bereich Engineering und IT (m/w/d) bei RHEINMETALL AG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/verstaerkung-fuer-technische-projekte-im-bereich-engineering-und-it-m-w-d-064616049?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Ingenieur*in Fachrichtung Bauingenieurwesen (3. Qualifikationsebene) (w/m/d) bei Landeshauptstadt München (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/ingenieur-in-fachrichtung-bauingenieurwesen-3-qualifikationsebene-w-m-d-065284393?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Abteilungsleitung Betriebsmittelmanagement (m/w/d) bei Jumo GmbH & Co. KG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/abteilungsleitung-betriebsmittelmanagement-m-w-d-065373783?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Gruppenleitung „Mechanik“ Palletizing (m/w/d) bei KHS GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/gruppenleitung-mechanik-palletizing-m-w-d-065380155?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Electrical, Instrumentation and Automation Project Engineer (m/w/d) bei Cargill Deutschland GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/electrical-instrumentation-and-automation-project-engineer-m-w-d-064908616?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Mitarbeiter Wohnungswirtschaft Technik (m/w/d) bei Wohnungsbaugenossenschaft Zukunft eG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/mitarbeiter-wohnungswirtschaft-technik-m-w-d-064908636?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Leiterin (all genders) IT-Security-Team (Security Operations & Governance) bei Stadtreinigung Hamburg Anstalt des öffentlichen Rechts (öffnet in neuem F",
-   "url": "https://jobs.ingenieur.de/job/leiterin-all-genders-it-security-team-security-operations-governance-064908873?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Sachbearbeiter Hochbau (m/w/d) bei Große Kreisstadt Radeberg (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/sachbearbeiter-hochbau-m-w-d-064909493?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
    "text": "mehr zu Technische Leitung – Geschäftsführung in spe (m/w/d) bei über ifp | Executive Search. Management Diagnostik. (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/technische-leitung-geschaeftsfuehrung-in-spe-m-w-d-065198402?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
@@ -249,13 +204,13 @@
    "extern": true
   },
   {
-   "text": "mehr zu Leadership Traineeprogramm für Ingenieure (all genders) – befristet für 24 Monate bei Sanofi-Aventis Deutschland GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/leadership-traineeprogramm-fuer-ingenieure-all-genders-befristet-fuer-24-monate-065304894?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu BIM-Management (m/w/d) für Bauprojekte bei Niedersächsische Landesbehörde für Straßenbau und Verkehr (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/bim-management-m-w-d-fuer-bauprojekte-065401651?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
-   "text": "mehr zu BIM-Management (m/w/d) für Bauprojekte bei Niedersächsische Landesbehörde für Straßenbau und Verkehr (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/bim-management-m-w-d-fuer-bauprojekte-065401651?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu Leadership Traineeprogramm für Ingenieure (all genders) – befristet für 24 Monate bei Sanofi-Aventis Deutschland GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/leadership-traineeprogramm-fuer-ingenieure-all-genders-befristet-fuer-24-monate-065304894?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -294,6 +249,51 @@
    "extern": true
   },
   {
+   "text": "mehr zu System Engineer Avionics & Electrical Systems (m/f/x) bei Aerologic GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/system-engineer-avionics-electrical-systems-m-f-x-065445092?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleiter Weather and Detect & Avoid Radar (w/m/d) bei HENSOLDT AG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleiter-weather-and-detect-avoid-radar-w-m-d-064971777?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektingenieur EMSR (m/w/d) bei INEOS Solvents Germany GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektingenieur-emsr-m-w-d-064971988?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Hauptabteilungsleitung Metering & Energiedatenmanagement (m/w/d) bei nvb Nordhorner Versorgungsbetriebe GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/hauptabteilungsleitung-metering-energiedatenmanagement-m-w-d-064972153?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Entwicklungsingenieure (m/w/d) im Bereich: Befestigungstechnik / Fertigteilindustrie / Bauphysikalische Produkte Konstruktiver Ingenieurbau / Massivbau ",
+   "url": "https://jobs.ingenieur.de/job/entwicklungsingenieure-m-w-d-im-bereich-befestigungstechnik-fertigteilindustrie-bauphysikalische-produkte-konstruktiver-ingenieurbau-massivbau-065056614?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleiter (m/w/d) Sicherheitstechnik – Düsseldorf bei Securiton GmbH Alarm- und Sicherheitssysteme (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleiter-m-w-d-sicherheitstechnik-duesseldorf-065137887?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Fachingenieur (w/m/d) Konstruktiver Ingenieurbau Bauwerkserhaltung bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/fachingenieur-w-m-d-konstruktiver-ingenieurbau-bauwerkserhaltung-065056712?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Teamleiter Fertigung / Teamlead Manufacturing Operations (m/w/d) bei pro beam GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/teamleiter-fertigung-teamlead-manufacturing-operations-m-w-d-065239907?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Bereichsleitung (w/m/d) Technische Infrastruktur – Schwerpunkt Technische Leitung (Doppelspitze) bei Deutsches Zentrum für Luft- und Raumfahrt e. V. (öf",
+   "url": "https://jobs.ingenieur.de/job/bereichsleitung-w-m-d-technische-infrastruktur-schwerpunkt-technische-leitung-doppelspitze-065240526?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
    "text": "Digitalisierung Bau",
    "url": "https://www.ingenieur.de/digitalisierung-bau/",
    "extern": false
@@ -319,6 +319,26 @@
    "extern": false
   },
   {
+   "text": "Die längsten Seilbahnen der Welt: Bis zu 12,5 km durch die Luft",
+   "url": "https://www.ingenieur.de/die-laengsten-seilbahnen-der-welt-bis-zu-12-5-km-durch-die-luft-66fde64d-3f48-404d-af2f-1d1311577027/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "290 Menschen an Bord: Ostsee-Fähre „Berlin“ läuft auf Grund",
+   "url": "https://www.ingenieur.de/290-menschen-an-bord-ostsee-faehre-berlin-laeuft-auf-grund-c48c35ba-b4a7-4418-9b21-eddd2c1a693d/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
    "text": "30.000 t Ammoniak an Bord: Dieser Tanker verbrennt seine eigene Ladung",
    "url": "https://www.ingenieur.de/ammoniak-statt-schwerol-das-sind-die-ersten-ammoniak-tanker-der-welt-8352a486-9023-4d3e-a116-c9bebc868686/",
    "extern": false
@@ -331,26 +351,6 @@
   {
    "text": "Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt",
    "url": "https://www.ingenieur.de/silvester-auf-der-iss-16-sonnenaufgaenge-und-kein-sekt-18f5a74b-f793-4f01-99c1-6a5b8bdba0d8/",
-   "extern": false
-  },
-  {
-   "text": "Naturwissenschaften",
-   "url": "https://www.ingenieur.de/naturwissenschaften/",
-   "extern": false
-  },
-  {
-   "text": "Diese 12 Technikpioniere haben wir 2026 verloren",
-   "url": "https://www.ingenieur.de/diese-12-technikpioniere-haben-wir-2026-verloren-fc1f54bf-edf3-4501-81fc-b0b084be618a/",
-   "extern": false
-  },
-  {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
-   "extern": false
-  },
-  {
-   "text": "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
-   "url": "https://www.ingenieur.de/zwei-deutsche-tunnelbohrer-graben-auf-new-york-zu-so-weit-sind-sie-gekommen-eda4eb99-ef6f-4697-8e60-787def72cb3c/",
    "extern": false
   },
   {
@@ -399,18 +399,23 @@
    "extern": false
   },
   {
-   "text": "BASF",
-   "url": "https://www.ingenieur.de/firmenprofile/basf/",
+   "text": "Festo AG & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/festo-ag-co-kg/",
    "extern": false
   },
   {
-   "text": "Ferrero",
-   "url": "https://www.ingenieur.de/firmenprofile/ferrero/",
+   "text": "Drees & Sommer",
+   "url": "https://www.ingenieur.de/firmenprofile/drees-sommer/",
    "extern": false
   },
   {
-   "text": "MPDV",
-   "url": "https://www.ingenieur.de/firmenprofile/mpdv/",
+   "text": "HTS TENTIQ GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/hts-tentiq-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "Flex Automotive GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/flex-automotive-gmbh/",
    "extern": false
   },
   {
@@ -419,43 +424,38 @@
    "extern": false
   },
   {
-   "text": "it’s OWL – Intelligente Technische Systeme OstWestfalenLippe",
-   "url": "https://www.ingenieur.de/firmenprofile/its-owl-intelligente-technische-systeme-ostwestfalenlippe/",
+   "text": "Baker Hughes",
+   "url": "https://www.ingenieur.de/firmenprofile/baker-hughes/",
    "extern": false
   },
   {
-   "text": "Salzgitter AG",
-   "url": "https://www.ingenieur.de/firmenprofile/salzgitter-ag/",
+   "text": "EPLAN Software & Service GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/eplan-software-service-gmbh-co-kg/",
    "extern": false
   },
   {
-   "text": "SKF Deutschland",
-   "url": "https://www.ingenieur.de/firmenprofile/skf-deutschland/",
+   "text": "NUKEM Technologies Engineering Services GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/nukem-technologies-engineering-services-gmbh/",
    "extern": false
   },
   {
-   "text": "BG ETEM Energie Textil Elektro Medienerzeugnisse",
-   "url": "https://www.ingenieur.de/firmenprofile/bg-etem-energie-textil-elektro-medienerzeugnisse/",
+   "text": "WIEGEL Verwaltung GmbH & Co KG",
+   "url": "https://www.ingenieur.de/firmenprofile/wiegel-verwaltung-gmbh-co-kg/",
    "extern": false
   },
   {
-   "text": "Rhein-Neckar-Verkehr GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/rhein-neckar-verkehr-gmbh/",
+   "text": "Jungheinrich AG",
+   "url": "https://www.ingenieur.de/firmenprofile/jungheinrich-ag/",
    "extern": false
   },
   {
-   "text": "ecb | energie.concept.bayern. GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/ecb-energie-concept-bayern-gmbh-co-kg/",
+   "text": "WOLFF & MÜLLER Holding GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/wolff-mueller-holding-gmbh-co-kg/",
    "extern": false
   },
   {
-   "text": "Beckhoff Automation",
-   "url": "https://www.ingenieur.de/firmenprofile/beckhoff-automation/",
-   "extern": false
-  },
-  {
-   "text": "Linde AG Engineering Division",
-   "url": "https://www.ingenieur.de/firmenprofile/linde-ag-engineering-division/",
+   "text": "Micro-Epsilon Messtechnik GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/micro-epsilon-messtechnik-gmbh-co-kg/",
    "extern": false
   }
  ],
